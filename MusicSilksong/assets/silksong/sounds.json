@@ -1,0 +1,267 @@
+{
+    "awakening": {
+        "sounds": [
+            "silksong:awakening"
+        ]
+    },
+    "bell_beast": {
+        "sounds": [
+            "silksong:bell_beast"
+        ]
+    },
+    "bellhart": {
+        "sounds": [
+            "silksong:bellhart"
+        ]
+    },
+    "bilewater": {
+        "sounds": [
+            "silksong:bilewater"
+        ]
+    },
+    "blasted_steps": {
+        "sounds": [
+            "silksong:blasted_steps"
+        ]
+    },
+    "bone_bottom": {
+        "sounds": [
+            "silksong:bone_bottom"
+        ]
+    },
+    "choral_chambers": {
+        "sounds": [
+            "silksong:choral_chambers"
+        ]
+    },
+    "clover_dancers": {
+        "sounds": [
+            "silksong:clover_dancers"
+        ]
+    },
+    "cogwork_core": {
+        "sounds": [
+            "silksong:cogwork_core"
+        ]
+    },
+    "cogwork_dancers": {
+        "sounds": [
+            "silksong:cogwork_dancers"
+        ]
+    },
+    "crust_king_khann": {
+        "sounds": [
+            "silksong:crust_king_khann"
+        ]
+    },
+    "cut_through": {
+        "sounds": [
+            "silksong:cut_through"
+        ]
+    },
+    "dark_descent": {
+        "sounds": [
+            "silksong:dark_descent"
+        ]
+    },
+    "deep_docks": {
+        "sounds": [
+            "silksong:deep_docks"
+        ]
+    },
+    "enter_pharloom": {
+        "sounds": [
+            "silksong:enter_pharloom"
+        ]
+    },
+    "far_fields": {
+        "sounds": [
+            "silksong:far_fields"
+        ]
+    },
+    "fleatopia": {
+        "sounds": [
+            "silksong:fleatopia"
+        ]
+    },
+    "fourth_chorus": {
+        "sounds": [
+            "silksong:fourth_chorus"
+        ]
+    },
+    "greymoor": {
+        "sounds": [
+            "silksong:greymoor"
+        ]
+    },
+    "high_halls": {
+        "sounds": [
+            "silksong:high_halls"
+        ]
+    },
+    "hunters_trail": {
+        "sounds": [
+            "silksong:hunters_trail"
+        ]
+    },
+    "incisive_battle": {
+        "sounds": [
+            "silksong:incisive_battle"
+        ]
+    },
+    "lace": {
+        "sounds": [
+            "silksong:lace"
+        ]
+    },
+    "last_dive": {
+        "sounds": [
+            "silksong:last_dive"
+        ]
+    },
+    "last_judge": {
+        "sounds": [
+            "silksong:last_judge"
+        ]
+    },
+    "lost_lace": {
+        "sounds": [
+            "silksong:lost_lace"
+        ]
+    },
+    "lost_verdania": {
+        "sounds": [
+            "silksong:lost_verdania"
+        ]
+    },
+    "moss_grotto": {
+        "sounds": [
+            "silksong:moss_grotto"
+        ]
+    },
+    "mount_fay": {
+        "sounds": [
+            "silksong:mount_fay"
+        ]
+    },
+    "nyleth": {
+        "sounds": [
+            "silksong:nyleth"
+        ]
+    },
+    "phantom": {
+        "sounds": [
+            "silksong:phantom"
+        ]
+    },
+    "red_maiden": {
+        "sounds": [
+            "silksong:red_maiden"
+        ]
+    },
+    "red_memory": {
+        "sounds": [
+            "silksong:red_memory"
+        ]
+    },
+    "repose": {
+        "sounds": [
+            "silksong:repose"
+        ]
+    },
+    "reprieve": {
+        "sounds": [
+            "silksong:reprieve"
+        ]
+    },
+    "sands_of_karak": {
+        "sounds": [
+            "silksong:sands_of_karak"
+        ]
+    },
+    "shellwood": {
+        "sounds": [
+            "silksong:shellwood"
+        ]
+    },
+    "silksong": {
+        "sounds": [
+            "silksong:silksong"
+        ]
+    },
+    "sinners_road": {
+        "sounds": [
+            "silksong:sinners_road"
+        ]
+    },
+    "sister_of_the_void": {
+        "sounds": [
+            "silksong:sister_of_the_void"
+        ]
+    },
+    "sister_splinter": {
+        "sounds": [
+            "silksong:sister_splinter"
+        ]
+    },
+    "skarrsinger_karmelita": {
+        "sounds": [
+            "silksong:skarrsinger_karmelita"
+        ]
+    },
+    "songclave": {
+        "sounds": [
+            "silksong:songclave"
+        ]
+    },
+    "strive": {
+        "sounds": [
+            "silksong:strive"
+        ]
+    },
+    "the_choir": {
+        "sounds": [
+            "silksong:the_choir"
+        ]
+    },
+    "the_marrow": {
+        "sounds": [
+            "silksong:the_marrow"
+        ]
+    },
+    "the_mist": {
+        "sounds": [
+            "silksong:the_mist"
+        ]
+    },
+    "the_slab": {
+        "sounds": [
+            "silksong:the_slab"
+        ]
+    },
+    "tormented_trobbio": {
+        "sounds": [
+            "silksong:tormented_trobbio"
+        ]
+    },
+    "trobbio": {
+        "sounds": [
+            "silksong:trobbio"
+        ]
+    },
+    "underworks": {
+        "sounds": [
+            "silksong:underworks"
+        ]
+    },
+    "whispering_vaults": {
+        "sounds": [
+            "silksong:whispering_vaults"
+        ]
+    },
+    "widow": {
+        "sounds": [
+            "silksong:widow"
+        ]
+    }
+}
