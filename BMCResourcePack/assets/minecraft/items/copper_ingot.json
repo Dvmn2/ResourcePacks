@@ -30,7 +30,7 @@
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_1_ui"
+                        "model": "random:item/poker/poker_chip_1_gui"
                     }
                 }
             },
@@ -61,7 +61,7 @@
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_5_ui"
+                        "model": "random:item/poker/poker_chip_5_gui"
                     }
                 }
             },
@@ -92,7 +92,7 @@
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_15_ui"
+                        "model": "random:item/poker/poker_chip_15_gui"
                     }
                 }
             },
@@ -104,6 +104,130 @@
                 "model": {
                     "type": "minecraft:model",
                     "model": "random:item/random/cave_fish"
+                }
+            },
+            {
+                "when": [
+                    "Surgical Tweezers",
+                    "Хирургический Пинцет"
+                ],
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                        {
+                            "when": [
+                                "firstperson_righthand",
+                                "thirdperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_lefthand",
+                                "head",
+                                "ground",
+                                "fixed"
+                            ],
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "random:item/medicine/surgical_weezers"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "random:item/medicine/surgical_weezers_gui"
+                    }
+                }
+            },
+            {
+                "when": [
+                    "Antiseptic",
+                    "Антисептик"
+                ],
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                        {
+                            "when": [
+                                "firstperson_righthand",
+                                "thirdperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_lefthand",
+                                "head",
+                                "ground",
+                                "fixed"
+                            ],
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "random:item/medicine/antiseptic"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "random:item/medicine/antiseptic_gui"
+                    }
+                }
+            },
+            {
+                "when": [
+                    "Surgical Sutures",
+                    "Хирургические Швы"
+                ],
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                        {
+                            "when": [
+                                "firstperson_righthand",
+                                "thirdperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_lefthand",
+                                "head",
+                                "ground",
+                                "fixed"
+                            ],
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "random:item/medicine/surgical_sutures"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "random:item/medicine/surgical_sutures_gui"
+                    }
+                }
+            },
+            {
+                "when": [
+                    "Ointment",
+                    "Мазь"
+                ],
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                        {
+                            "when": [
+                                "firstperson_righthand",
+                                "thirdperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_lefthand",
+                                "head",
+                                "ground",
+                                "fixed"
+                            ],
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "random:item/medicine/ointment"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "random:item/medicine/ointment_gui"
+                    }
                 }
             }
         ],
