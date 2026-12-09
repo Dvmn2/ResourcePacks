@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/melon_popsicle"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/melon_popsicle",
+    "particle": "ksepsp:item/melon_popsicle"
+  }
 }

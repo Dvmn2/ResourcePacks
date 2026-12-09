@@ -1,11 +1,16 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cigar_item"
-	},
-	"display": {
-		"gui": {
-			"translation": [0, 0, 0.1]
-		}
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cigar_item",
+    "particle": "ksepsp:item/cigar_item"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        0,
+        0.1
+      ]
+    }
+  }
 }

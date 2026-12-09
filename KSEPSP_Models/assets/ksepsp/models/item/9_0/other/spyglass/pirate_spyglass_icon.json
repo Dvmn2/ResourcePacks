@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pirate_spyglass_icon"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pirate_spyglass_icon",
+    "particle": "ksepsp:item/pirate_spyglass_icon"
+  }
 }

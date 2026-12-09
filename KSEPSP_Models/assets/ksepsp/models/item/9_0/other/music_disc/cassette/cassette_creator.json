@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cassette_creator"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cassette_creator",
+    "particle": "ksepsp:item/cassette_creator"
+  }
 }

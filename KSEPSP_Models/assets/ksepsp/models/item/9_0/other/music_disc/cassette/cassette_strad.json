@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cassette_strad"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cassette_strad",
+    "particle": "ksepsp:item/cassette_strad"
+  }
 }

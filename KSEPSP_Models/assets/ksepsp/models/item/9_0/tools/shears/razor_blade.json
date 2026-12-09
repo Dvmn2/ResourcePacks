@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/razor_blade"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/razor_blade",
+    "particle": "ksepsp:item/razor_blade"
+  }
 }

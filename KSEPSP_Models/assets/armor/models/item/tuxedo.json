@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/tuxedo"
+    "layer0": "armor:item/tuxedo",
+    "particle": "armor:item/tuxedo"
   }
 }

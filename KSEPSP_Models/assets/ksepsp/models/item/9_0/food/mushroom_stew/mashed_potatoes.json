@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/mashed_potatoes"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/mashed_potatoes",
+    "particle": "ksepsp:item/mashed_potatoes"
+  }
 }

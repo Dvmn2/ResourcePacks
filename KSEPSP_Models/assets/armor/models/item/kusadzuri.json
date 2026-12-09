@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/kusadzuri"
+    "layer0": "armor:item/kusadzuri",
+    "particle": "armor:item/kusadzuri"
   }
 }

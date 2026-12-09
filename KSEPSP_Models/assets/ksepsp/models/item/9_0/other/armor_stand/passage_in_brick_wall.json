@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/passage_in_brick_wall"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/passage_in_brick_wall",
+    "particle": "ksepsp:item/passage_in_brick_wall"
+  }
 }

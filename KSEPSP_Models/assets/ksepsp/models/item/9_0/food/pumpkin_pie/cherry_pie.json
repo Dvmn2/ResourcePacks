@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cherry_pie"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cherry_pie",
+    "particle": "ksepsp:item/cherry_pie"
+  }
 }

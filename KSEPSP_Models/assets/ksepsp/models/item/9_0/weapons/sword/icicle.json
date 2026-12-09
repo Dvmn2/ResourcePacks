@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/1xhand",
-	"textures": {
-		"layer0": "ksepsp:item/icicle"
-	}
+  "parent": "ksepsp:item/source_models/1xhand",
+  "textures": {
+    "layer0": "ksepsp:item/icicle",
+    "particle": "ksepsp:item/icicle"
+  }
 }

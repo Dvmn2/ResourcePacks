@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/flower_wreath"
+    "layer0": "armor:item/flower_wreath",
+    "particle": "armor:item/flower_wreath"
   }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "minecraft:item/handheld_rod",
-	"textures": {
-		"layer0": "ksepsp:item/drumstick"
-	}
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "ksepsp:item/drumstick",
+    "particle": "ksepsp:item/drumstick"
+  }
 }

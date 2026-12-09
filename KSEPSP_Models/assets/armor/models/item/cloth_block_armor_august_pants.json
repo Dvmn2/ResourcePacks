@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/cloth_block_armor_august_pants"
+    "layer0": "armor:item/cloth_block_armor_august_pants",
+    "particle": "armor:item/cloth_block_armor_august_pants"
   }
 }

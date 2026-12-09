@@ -1,11 +1,16 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "ksepsp:item/medpack_item_open_back"
-    },
-	"display": {
-		"gui": {
-			"translation": [0, 0, -5]
-		}
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/medpack_item_open_back",
+    "particle": "ksepsp:item/medpack_item_open_back"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        0,
+        -5
+      ]
+    }
+  }
 }

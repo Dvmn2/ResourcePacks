@@ -1,6 +1,7 @@
 {
-    "parent": "ksepsp:item/source_models/2xhand",
-	"textures": {
-        "layer0": "ksepsp:item/bone_pickaxe"
-    }
+  "parent": "ksepsp:item/source_models/2xhand",
+  "textures": {
+    "layer0": "ksepsp:item/bone_pickaxe",
+    "particle": "ksepsp:item/bone_pickaxe"
+  }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/gagarin_chest"
+    "layer0": "armor:item/gagarin_chest",
+    "particle": "armor:item/gagarin_chest"
   }
 }

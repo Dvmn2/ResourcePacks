@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/blood"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/blood",
+    "particle": "ksepsp:item/blood"
+  }
 }

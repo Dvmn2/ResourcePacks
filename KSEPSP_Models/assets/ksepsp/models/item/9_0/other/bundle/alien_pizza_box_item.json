@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "ksepsp:item/alien_pizza_box_item"
-    }
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/alien_pizza_box_item",
+    "particle": "ksepsp:item/alien_pizza_box_item"
+  }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/hand_band"
+    "layer0": "armor:item/hand_band",
+    "particle": "armor:item/hand_band"
   }
 }

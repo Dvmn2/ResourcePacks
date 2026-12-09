@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "armor:item/fartukl",
-    "layer1": "armor:item/fartukl_overlay"
+    "layer1": "armor:item/fartukl_overlay",
+    "particle": "armor:item/fartukl"
   }
 }

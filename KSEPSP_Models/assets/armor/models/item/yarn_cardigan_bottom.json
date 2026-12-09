@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/yarn_cardigan_bottom"
+    "layer0": "armor:item/yarn_cardigan_bottom",
+    "particle": "armor:item/yarn_cardigan_bottom"
   }
 }

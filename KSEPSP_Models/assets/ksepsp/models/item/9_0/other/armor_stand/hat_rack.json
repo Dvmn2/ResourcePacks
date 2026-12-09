@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/hat_rack"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/hat_rack",
+    "particle": "ksepsp:item/hat_rack"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/garlic_shawarma"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/garlic_shawarma",
+    "particle": "ksepsp:item/garlic_shawarma"
+  }
 }

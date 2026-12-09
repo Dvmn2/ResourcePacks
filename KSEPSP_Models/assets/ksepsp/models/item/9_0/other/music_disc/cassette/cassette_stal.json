@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cassette_stal"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cassette_stal",
+    "particle": "ksepsp:item/cassette_stal"
+  }
 }

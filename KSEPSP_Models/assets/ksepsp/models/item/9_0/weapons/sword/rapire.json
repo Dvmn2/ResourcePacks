@@ -1,6 +1,7 @@
 {
-    "parent": "ksepsp:item/source_models/2xhand",
-	"textures": {
-        "layer0": "ksepsp:item/rapire"
-    }
+  "parent": "ksepsp:item/source_models/2xhand",
+  "textures": {
+    "layer0": "ksepsp:item/rapire",
+    "particle": "ksepsp:item/rapire"
+  }
 }

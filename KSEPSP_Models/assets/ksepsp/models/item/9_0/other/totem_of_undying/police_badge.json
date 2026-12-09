@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/police_badge"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/police_badge",
+    "particle": "ksepsp:item/police_badge"
+  }
 }

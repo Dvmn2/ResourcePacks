@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/black_caviar"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/black_caviar",
+    "particle": "ksepsp:item/black_caviar"
+  }
 }

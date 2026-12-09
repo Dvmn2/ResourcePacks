@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/sniper_jacket"
+    "layer0": "armor:item/sniper_jacket",
+    "particle": "armor:item/sniper_jacket"
   }
 }

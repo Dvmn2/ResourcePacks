@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/cruss_pants_nth"
+    "layer0": "armor:item/cruss_pants_nth",
+    "particle": "armor:item/cruss_pants_nth"
   }
 }

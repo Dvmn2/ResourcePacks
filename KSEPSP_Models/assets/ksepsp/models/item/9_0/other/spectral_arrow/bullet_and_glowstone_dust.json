@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/bullet_and_glowstone_dust"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/bullet_and_glowstone_dust",
+    "particle": "ksepsp:item/bullet_and_glowstone_dust"
+  }
 }

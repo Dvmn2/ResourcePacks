@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/9_0/tools/goat_horn/goat_horn",
-	"textures": {
-		"layer0": "ksepsp:item/battalion_backup"
-	}
+  "parent": "ksepsp:item/9_0/tools/goat_horn/goat_horn",
+  "textures": {
+    "layer0": "ksepsp:item/battalion_backup",
+    "particle": "ksepsp:item/battalion_backup"
+  }
 }

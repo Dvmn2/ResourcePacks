@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/steel_pipes"
+    "layer0": "armor:item/steel_pipes",
+    "particle": "armor:item/steel_pipes"
   }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/bills_eye"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/bills_eye",
+    "particle": "ksepsp:item/bills_eye"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/camera_film"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/camera_film",
+    "particle": "ksepsp:item/camera_film"
+  }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/engineer_layer_1"
+    "layer0": "armor:item/engineer_layer_1",
+    "particle": "armor:item/engineer_layer_1"
   }
 }

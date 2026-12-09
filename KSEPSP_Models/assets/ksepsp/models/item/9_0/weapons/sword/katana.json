@@ -1,6 +1,7 @@
 {
-    "parent": "ksepsp:item/source_models/2xhand",
-	"textures": {
-        "layer0": "ksepsp:item/katana"
-    }
+  "parent": "ksepsp:item/source_models/2xhand",
+  "textures": {
+    "layer0": "ksepsp:item/katana",
+    "particle": "ksepsp:item/katana"
+  }
 }

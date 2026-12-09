@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/blast_helmet"
+    "layer0": "armor:item/blast_helmet",
+    "particle": "armor:item/blast_helmet"
   }
 }

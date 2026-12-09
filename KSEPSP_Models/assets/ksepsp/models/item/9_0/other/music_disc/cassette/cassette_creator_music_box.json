@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cassette_creator_music_box"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cassette_creator_music_box",
+    "particle": "ksepsp:item/cassette_creator_music_box"
+  }
 }

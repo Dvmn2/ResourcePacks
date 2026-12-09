@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/shoji_door"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/shoji_door",
+    "particle": "ksepsp:item/shoji_door"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/4xhand",
-	"textures": {
-		"layer0": "ksepsp:item/conscientious_objector"
-	}
+  "parent": "ksepsp:item/source_models/4xhand",
+  "textures": {
+    "layer0": "ksepsp:item/conscientious_objector",
+    "particle": "ksepsp:item/conscientious_objector"
+  }
 }

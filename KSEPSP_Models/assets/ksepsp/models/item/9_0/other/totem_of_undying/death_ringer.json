@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/death_ringer"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/death_ringer",
+    "particle": "ksepsp:item/death_ringer"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/quantum_cola_item"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/quantum_cola_item",
+    "particle": "ksepsp:item/quantum_cola_item"
+  }
 }

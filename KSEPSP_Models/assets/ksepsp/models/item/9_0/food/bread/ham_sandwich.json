@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/ham_sandwich"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/ham_sandwich",
+    "particle": "ksepsp:item/ham_sandwich"
+  }
 }

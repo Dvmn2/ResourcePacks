@@ -1,6 +1,7 @@
 {
-    "parent": "ksepsp:item/source_models/2xhand",
-	"textures": {
-        "layer0": "ksepsp:item/baseball_bat_with_nails"
-    }
+  "parent": "ksepsp:item/source_models/2xhand",
+  "textures": {
+    "layer0": "ksepsp:item/baseball_bat_with_nails",
+    "particle": "ksepsp:item/baseball_bat_with_nails"
+  }
 }

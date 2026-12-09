@@ -1554,19 +1554,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"gui",
-								"ground",
-								"fixed"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/furniture/furniture/portable_gramophone"
-							}
-						},
-						{
-							"when": [
 								"firstperson_lefthand",
 								"thirdperson_lefthand"
 							],
@@ -1578,7 +1565,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/iron_ingot"
+						"model": "ksepsp:item/9_0/furniture/furniture/portable_gramophone"
 					}
 				}
 			},
@@ -1613,19 +1600,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"gui",
-								"ground",
-								"fixed"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/furniture/furniture/laptop"
-							}
-						},
-						{
-							"when": [
 								"firstperson_lefthand",
 								"thirdperson_lefthand"
 							],
@@ -1637,7 +1611,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/iron_ingot"
+						"model": "ksepsp:item/9_0/furniture/furniture/laptop"
 					}
 				}
 			},
@@ -1652,19 +1626,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"gui",
-								"ground",
-								"fixed"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/furniture/furniture/old_laptop"
-							}
-						},
-						{
-							"when": [
 								"firstperson_lefthand",
 								"thirdperson_lefthand"
 							],
@@ -1676,7 +1637,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/iron_ingot"
+						"model": "ksepsp:item/9_0/furniture/furniture/old_laptop"
 					}
 				}
 			},

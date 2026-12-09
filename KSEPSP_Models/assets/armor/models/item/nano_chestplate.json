@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/nano_chestplate"
+    "layer0": "armor:item/nano_chestplate",
+    "particle": "armor:item/nano_chestplate"
   }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/fbi_boots"
+    "layer0": "armor:item/fbi_boots",
+    "particle": "armor:item/fbi_boots"
   }
 }

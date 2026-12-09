@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/glazed_porkchop"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/glazed_porkchop",
+    "particle": "ksepsp:item/glazed_porkchop"
+  }
 }

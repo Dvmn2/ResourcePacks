@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/buffalo_steak"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/buffalo_steak",
+    "particle": "ksepsp:item/buffalo_steak"
+  }
 }

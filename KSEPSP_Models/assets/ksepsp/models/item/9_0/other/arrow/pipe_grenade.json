@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pipe_grenade"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pipe_grenade",
+    "particle": "ksepsp:item/pipe_grenade"
+  }
 }

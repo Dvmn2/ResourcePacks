@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/honey_pot"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/honey_pot",
+    "particle": "ksepsp:item/honey_pot"
+  }
 }

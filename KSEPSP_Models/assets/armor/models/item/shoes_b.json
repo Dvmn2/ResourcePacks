@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/shoes_b"
+    "layer0": "armor:item/shoes_b",
+    "particle": "armor:item/shoes_b"
   }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/1xhand",
-	"textures": {
-		"layer0": "ksepsp:item/golden_mirror"
-	}
+  "parent": "ksepsp:item/source_models/1xhand",
+  "textures": {
+    "layer0": "ksepsp:item/golden_mirror",
+    "particle": "ksepsp:item/golden_mirror"
+  }
 }

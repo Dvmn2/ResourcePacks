@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/rack_with_hangers"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/rack_with_hangers",
+    "particle": "ksepsp:item/rack_with_hangers"
+  }
 }

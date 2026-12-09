@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/canned_food"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/canned_food",
+    "particle": "ksepsp:item/canned_food"
+  }
 }

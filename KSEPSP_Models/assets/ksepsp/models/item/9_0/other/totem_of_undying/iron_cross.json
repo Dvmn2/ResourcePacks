@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/iron_cross"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/iron_cross",
+    "particle": "ksepsp:item/iron_cross"
+  }
 }

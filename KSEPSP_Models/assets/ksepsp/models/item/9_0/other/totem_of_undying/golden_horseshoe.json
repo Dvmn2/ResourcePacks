@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/golden_horseshoe"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/golden_horseshoe",
+    "particle": "ksepsp:item/golden_horseshoe"
+  }
 }

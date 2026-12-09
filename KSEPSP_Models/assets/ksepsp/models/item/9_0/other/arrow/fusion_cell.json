@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/fusion_cell"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/fusion_cell",
+    "particle": "ksepsp:item/fusion_cell"
+  }
 }

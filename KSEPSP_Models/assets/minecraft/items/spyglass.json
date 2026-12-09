@@ -24,19 +24,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/telescope"
-							}
-						},
-						{
-							"when": [
 								"firstperson_lefthand",
 								"thirdperson_lefthand"
 							],
@@ -57,7 +44,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/telescope"
 					}
 				}
 			},
@@ -72,21 +59,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/binoculars"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -97,7 +69,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/binoculars"
 					}
 				}
 			},
@@ -112,21 +84,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/camera"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -137,7 +94,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/camera"
 					}
 				}
 			},
@@ -152,21 +109,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/lorgnette"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -177,7 +119,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/lorgnette"
 					}
 				}
 			},
@@ -192,21 +134,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/old_bottle"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -217,7 +144,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/old_bottle"
 					}
 				}
 			},
@@ -232,21 +159,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/photocamera"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -257,7 +169,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/photocamera"
 					}
 				}
 			},
@@ -272,21 +184,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/pirate_spyglass"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -297,7 +194,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/pirate_spyglass"
 					}
 				}
 			},
@@ -312,21 +209,6 @@
 					"cases": [
 						{
 							"when": [
-								"firstperson_righthand",
-								"thirdperson_righthand",
-								"ground",
-								"fixed",
-								"firstperson_lefthand",
-								"thirdperson_lefthand",
-								"head"
-							],
-							"model": {
-								"type": "minecraft:model",
-								"model": "ksepsp:item/9_0/other/spyglass/video_camera"
-							}
-						},
-						{
-							"when": [
 								"gui"
 							],
 							"model": {
@@ -337,7 +219,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "minecraft:item/spyglass"
+						"model": "ksepsp:item/9_0/other/spyglass/video_camera"
 					}
 				}
 			}

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cd_stal"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cd_stal",
+    "particle": "ksepsp:item/cd_stal"
+  }
 }

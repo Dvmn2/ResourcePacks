@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/sheriff"
+    "layer0": "armor:item/sheriff",
+    "particle": "armor:item/sheriff"
   }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/cloth_block_armor_winter_heat"
+    "layer0": "armor:item/cloth_block_armor_winter_heat",
+    "particle": "armor:item/cloth_block_armor_winter_heat"
   }
 }

@@ -1,6 +1,7 @@
 {
-    "parent": "ksepsp:item/source_models/2xhand",
-	"textures": {
-        "layer0": "ksepsp:item/your_eternal_reward"
-    }
+  "parent": "ksepsp:item/source_models/2xhand",
+  "textures": {
+    "layer0": "ksepsp:item/your_eternal_reward",
+    "particle": "ksepsp:item/your_eternal_reward"
+  }
 }

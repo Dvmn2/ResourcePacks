@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/galets"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/galets",
+    "particle": "ksepsp:item/galets"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/summer_honey"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/summer_honey",
+    "particle": "ksepsp:item/summer_honey"
+  }
 }

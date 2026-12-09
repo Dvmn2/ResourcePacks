@@ -2,7 +2,8 @@
   "credit": "Made with Blockbench",
   "textures": {
     "0": "ksepsp:item/mascott2",
-    "1": "ksepsp:item/old/back"
+    "1": "ksepsp:item/old/back",
+    "particle": "ksepsp:item/mascott2"
   },
   "elements": [
     {

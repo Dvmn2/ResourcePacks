@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "armor:item/chaps",
-    "layer1": "armor:item/chaps_overlay"
+    "layer1": "armor:item/chaps_overlay",
+    "particle": "armor:item/chaps"
   }
 }

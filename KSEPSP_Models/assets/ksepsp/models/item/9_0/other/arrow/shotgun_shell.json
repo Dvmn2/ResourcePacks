@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/shotgun_shell"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/shotgun_shell",
+    "particle": "ksepsp:item/shotgun_shell"
+  }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/medical_licence_robo"
+    "layer0": "armor:item/medical_licence_robo",
+    "particle": "armor:item/medical_licence_robo"
   }
 }

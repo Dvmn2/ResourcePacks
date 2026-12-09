@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/4xhand",
-	"textures": {
-		"layer0": "ksepsp:item/lightstaff"
-	}
+  "parent": "ksepsp:item/source_models/4xhand",
+  "textures": {
+    "layer0": "ksepsp:item/lightstaff",
+    "particle": "ksepsp:item/lightstaff"
+  }
 }

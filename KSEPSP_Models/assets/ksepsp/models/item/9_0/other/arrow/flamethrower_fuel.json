@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/flamethrower_fuel"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/flamethrower_fuel",
+    "particle": "ksepsp:item/flamethrower_fuel"
+  }
 }

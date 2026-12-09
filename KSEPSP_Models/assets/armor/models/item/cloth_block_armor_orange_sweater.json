@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/cloth_block_armor_orange_sweater"
+    "layer0": "armor:item/cloth_block_armor_orange_sweater",
+    "particle": "armor:item/cloth_block_armor_orange_sweater"
   }
 }

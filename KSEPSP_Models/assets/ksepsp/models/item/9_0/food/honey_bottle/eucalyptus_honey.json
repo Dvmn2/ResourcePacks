@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/eucalyptus_honey"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/eucalyptus_honey",
+    "particle": "ksepsp:item/eucalyptus_honey"
+  }
 }

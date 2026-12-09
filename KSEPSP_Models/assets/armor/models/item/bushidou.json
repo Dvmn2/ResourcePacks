@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/bushidou"
+    "layer0": "armor:item/bushidou",
+    "particle": "armor:item/bushidou"
   }
 }

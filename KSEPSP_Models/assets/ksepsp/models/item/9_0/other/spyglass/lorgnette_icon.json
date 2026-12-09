@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/lorgnette_icon"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/lorgnette_icon",
+    "particle": "ksepsp:item/lorgnette_icon"
+  }
 }

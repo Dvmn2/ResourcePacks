@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/1xhand",
-	"textures": {
-		"layer0": "ksepsp:item/screwdriver"
-	}
+  "parent": "ksepsp:item/source_models/1xhand",
+  "textures": {
+    "layer0": "ksepsp:item/screwdriver",
+    "particle": "ksepsp:item/screwdriver"
+  }
 }

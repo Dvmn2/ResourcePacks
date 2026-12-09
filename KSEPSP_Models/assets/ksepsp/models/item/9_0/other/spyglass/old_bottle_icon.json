@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/old_bottle_icon"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/old_bottle_icon",
+    "particle": "ksepsp:item/old_bottle_icon"
+  }
 }

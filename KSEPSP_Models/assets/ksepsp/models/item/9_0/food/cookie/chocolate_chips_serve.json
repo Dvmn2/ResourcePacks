@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/chocolate_chips_serve"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/chocolate_chips_serve",
+    "particle": "ksepsp:item/chocolate_chips_serve"
+  }
 }

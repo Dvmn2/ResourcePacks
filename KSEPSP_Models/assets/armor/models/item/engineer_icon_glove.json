@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/engineer_icon_glove"
+    "layer0": "armor:item/engineer_icon_glove",
+    "particle": "armor:item/engineer_icon_glove"
   }
 }

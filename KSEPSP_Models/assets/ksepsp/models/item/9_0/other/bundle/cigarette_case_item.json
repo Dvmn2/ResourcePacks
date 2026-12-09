@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "ksepsp:item/cigarette_case"
-    }
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cigarette_case",
+    "particle": "ksepsp:item/cigarette_case"
+  }
 }

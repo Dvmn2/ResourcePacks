@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "ksepsp:item/book_with_recess"
-    }
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/book_with_recess",
+    "particle": "ksepsp:item/book_with_recess"
+  }
 }

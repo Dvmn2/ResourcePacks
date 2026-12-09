@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/acacia_honey"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/acacia_honey",
+    "particle": "ksepsp:item/acacia_honey"
+  }
 }

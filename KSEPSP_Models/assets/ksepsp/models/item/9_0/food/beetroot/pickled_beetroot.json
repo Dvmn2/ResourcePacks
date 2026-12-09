@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pickled_beetroot"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pickled_beetroot",
+    "particle": "ksepsp:item/pickled_beetroot"
+  }
 }

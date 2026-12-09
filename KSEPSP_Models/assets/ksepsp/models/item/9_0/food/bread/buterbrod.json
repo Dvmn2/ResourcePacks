@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/buterbrod"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/buterbrod",
+    "particle": "ksepsp:item/buterbrod"
+  }
 }

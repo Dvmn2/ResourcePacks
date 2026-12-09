@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pickles"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pickles",
+    "particle": "ksepsp:item/pickles"
+  }
 }

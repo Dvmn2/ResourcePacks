@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/lullaby_medallion_cat"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/lullaby_medallion_cat",
+    "particle": "ksepsp:item/lullaby_medallion_cat"
+  }
 }

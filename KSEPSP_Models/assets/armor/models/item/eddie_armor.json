@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/eddie_armor"
+    "layer0": "armor:item/eddie_armor",
+    "particle": "armor:item/eddie_armor"
   }
 }

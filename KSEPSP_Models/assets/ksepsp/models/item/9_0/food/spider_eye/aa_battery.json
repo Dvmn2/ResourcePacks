@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/aa_battery"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/aa_battery",
+    "particle": "ksepsp:item/aa_battery"
+  }
 }

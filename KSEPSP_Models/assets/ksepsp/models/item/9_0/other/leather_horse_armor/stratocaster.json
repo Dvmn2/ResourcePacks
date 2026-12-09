@@ -1,7 +1,8 @@
 {
-	"parent": "ksepsp:item/9_0/other/leather_horse_armor/electric_guitar",
-	"textures": {
-		"layer0": "ksepsp:item/stratocaster_overlay",
-		"layer1": "ksepsp:item/stratocaster"
-	}
+  "parent": "ksepsp:item/9_0/other/leather_horse_armor/electric_guitar",
+  "textures": {
+    "layer0": "ksepsp:item/stratocaster_overlay",
+    "layer1": "ksepsp:item/stratocaster",
+    "particle": "ksepsp:item/stratocaster_overlay"
+  }
 }

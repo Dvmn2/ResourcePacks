@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/honeysuckle"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/honeysuckle",
+    "particle": "ksepsp:item/honeysuckle"
+  }
 }

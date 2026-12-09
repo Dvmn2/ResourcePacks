@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/fireweed_honey"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/fireweed_honey",
+    "particle": "ksepsp:item/fireweed_honey"
+  }
 }

@@ -1,7 +1,8 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "ksepsp:item/capsules",
-        "layer1": "ksepsp:item/capsules_overlay"
-    }
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/capsules",
+    "layer1": "ksepsp:item/capsules_overlay",
+    "particle": "ksepsp:item/capsules"
+  }
 }

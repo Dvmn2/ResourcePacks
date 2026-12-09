@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/trenchcoat_legs"
+    "layer0": "armor:item/trenchcoat_legs",
+    "particle": "armor:item/trenchcoat_legs"
   }
 }

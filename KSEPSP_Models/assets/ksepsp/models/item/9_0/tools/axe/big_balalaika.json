@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/9_0/tools/axe/guitar",
-	"textures": {
-		"layer0": "ksepsp:item/big_balalaika"
-	}
+  "parent": "ksepsp:item/9_0/tools/axe/guitar",
+  "textures": {
+    "layer0": "ksepsp:item/big_balalaika",
+    "particle": "ksepsp:item/big_balalaika"
+  }
 }

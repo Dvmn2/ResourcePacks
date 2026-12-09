@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cd_precipice"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cd_precipice",
+    "particle": "ksepsp:item/cd_precipice"
+  }
 }

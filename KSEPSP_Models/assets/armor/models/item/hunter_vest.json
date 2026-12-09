@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/hunter_vest"
+    "layer0": "armor:item/hunter_vest",
+    "particle": "armor:item/hunter_vest"
   }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/katusha"
+    "layer0": "armor:item/katusha",
+    "particle": "armor:item/katusha"
   }
 }

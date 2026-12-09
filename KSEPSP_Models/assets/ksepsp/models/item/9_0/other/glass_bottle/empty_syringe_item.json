@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/empty_syringe"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/empty_syringe",
+    "particle": "ksepsp:item/empty_syringe"
+  }
 }

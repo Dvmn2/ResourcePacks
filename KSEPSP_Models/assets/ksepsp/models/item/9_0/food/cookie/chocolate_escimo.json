@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/chocolate_escimo"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/chocolate_escimo",
+    "particle": "ksepsp:item/chocolate_escimo"
+  }
 }

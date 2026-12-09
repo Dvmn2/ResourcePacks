@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/platinum_chip"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/platinum_chip",
+    "particle": "ksepsp:item/platinum_chip"
+  }
 }

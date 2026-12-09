@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cream_serve"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cream_serve",
+    "particle": "ksepsp:item/cream_serve"
+  }
 }

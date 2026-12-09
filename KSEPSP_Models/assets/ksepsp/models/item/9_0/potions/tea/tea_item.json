@@ -1,7 +1,8 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/tea",
-        "layer1": "ksepsp:item/tea_overlay"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/tea",
+    "layer1": "ksepsp:item/tea_overlay",
+    "particle": "ksepsp:item/tea"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/1xhand",
-	"textures": {
-		"layer0": "ksepsp:item/paintbrush"
-	}
+  "parent": "ksepsp:item/source_models/1xhand",
+  "textures": {
+    "layer0": "ksepsp:item/paintbrush",
+    "particle": "ksepsp:item/paintbrush"
+  }
 }

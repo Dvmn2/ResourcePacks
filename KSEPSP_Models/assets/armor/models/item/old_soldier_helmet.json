@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/old_soldier_helmet"
+    "layer0": "armor:item/old_soldier_helmet",
+    "particle": "armor:item/old_soldier_helmet"
   }
 }

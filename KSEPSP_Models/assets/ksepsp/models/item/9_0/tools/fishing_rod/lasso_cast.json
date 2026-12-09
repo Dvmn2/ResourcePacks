@@ -1,6 +1,7 @@
 {
-	"parent": "minecraft:item/handheld_rod",
-	"textures": {
-		"layer0": "ksepsp:item/lasso_cast"
-	}
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "ksepsp:item/lasso_cast",
+    "particle": "ksepsp:item/lasso_cast"
+  }
 }

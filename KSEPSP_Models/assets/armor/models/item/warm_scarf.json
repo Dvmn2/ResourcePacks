@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/warm_scarf"
+    "layer0": "armor:item/warm_scarf",
+    "particle": "armor:item/warm_scarf"
   }
 }

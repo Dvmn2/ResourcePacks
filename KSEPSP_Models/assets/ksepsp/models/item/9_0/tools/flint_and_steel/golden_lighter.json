@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/golden_lighter"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/golden_lighter",
+    "particle": "ksepsp:item/golden_lighter"
+  }
 }

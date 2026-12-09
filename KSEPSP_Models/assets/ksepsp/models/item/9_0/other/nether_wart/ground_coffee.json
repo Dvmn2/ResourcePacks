@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/ground_coffee"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/ground_coffee",
+    "particle": "ksepsp:item/ground_coffee"
+  }
 }

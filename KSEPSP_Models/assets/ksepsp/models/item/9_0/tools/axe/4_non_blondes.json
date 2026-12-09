@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/9_0/tools/axe/guitar",
-	"textures": {
-		"layer0": "ksepsp:item/4_non_blondes"
-	}
+  "parent": "ksepsp:item/9_0/tools/axe/guitar",
+  "textures": {
+    "layer0": "ksepsp:item/4_non_blondes",
+    "particle": "ksepsp:item/4_non_blondes"
+  }
 }

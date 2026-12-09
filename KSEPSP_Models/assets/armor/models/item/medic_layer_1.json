@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/medic_layer_1"
+    "layer0": "armor:item/medic_layer_1",
+    "particle": "armor:item/medic_layer_1"
   }
 }

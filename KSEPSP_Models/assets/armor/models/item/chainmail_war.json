@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/chainmail_war"
+    "layer0": "armor:item/chainmail_war",
+    "particle": "armor:item/chainmail_war"
   }
 }

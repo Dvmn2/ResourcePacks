@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/shoulder_cloth"
+    "layer0": "armor:item/shoulder_cloth",
+    "particle": "armor:item/shoulder_cloth"
   }
 }

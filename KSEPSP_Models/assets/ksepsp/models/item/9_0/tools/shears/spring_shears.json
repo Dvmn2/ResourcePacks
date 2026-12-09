@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/spring_shears"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/spring_shears",
+    "particle": "ksepsp:item/spring_shears"
+  }
 }

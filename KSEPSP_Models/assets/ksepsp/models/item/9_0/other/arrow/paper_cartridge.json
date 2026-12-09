@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/paper_cartridge"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/paper_cartridge",
+    "particle": "ksepsp:item/paper_cartridge"
+  }
 }

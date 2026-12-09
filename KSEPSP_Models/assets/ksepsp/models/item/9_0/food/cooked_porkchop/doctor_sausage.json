@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/doctor_sausage"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/doctor_sausage",
+    "particle": "ksepsp:item/doctor_sausage"
+  }
 }

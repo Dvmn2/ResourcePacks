@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/buzuluks_sausage"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/buzuluks_sausage",
+    "particle": "ksepsp:item/buzuluks_sausage"
+  }
 }

@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/dead_bees_honey"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/dead_bees_honey",
+    "particle": "ksepsp:item/dead_bees_honey"
+  }
 }

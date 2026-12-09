@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pocket_watch"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pocket_watch",
+    "particle": "ksepsp:item/pocket_watch"
+  }
 }

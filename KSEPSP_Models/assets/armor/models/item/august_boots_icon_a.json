@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/august_boots_icon_a"
+    "layer0": "armor:item/august_boots_icon_a",
+    "particle": "armor:item/august_boots_icon_a"
   }
 }

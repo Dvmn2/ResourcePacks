@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/4xhand",
-	"textures": {
-		"layer0": "ksepsp:item/sacred_glaive"
-	}
+  "parent": "ksepsp:item/source_models/4xhand",
+  "textures": {
+    "layer0": "ksepsp:item/sacred_glaive",
+    "particle": "ksepsp:item/sacred_glaive"
+  }
 }

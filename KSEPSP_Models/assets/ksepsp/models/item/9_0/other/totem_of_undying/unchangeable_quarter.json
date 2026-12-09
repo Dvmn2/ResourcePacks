@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/unchangeable_quarter"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/unchangeable_quarter",
+    "particle": "ksepsp:item/unchangeable_quarter"
+  }
 }

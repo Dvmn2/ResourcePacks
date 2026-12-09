@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/nail"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/nail",
+    "particle": "ksepsp:item/nail"
+  }
 }

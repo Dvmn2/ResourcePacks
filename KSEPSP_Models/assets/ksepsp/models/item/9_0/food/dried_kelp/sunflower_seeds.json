@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/sunflower_seeds"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/sunflower_seeds",
+    "particle": "ksepsp:item/sunflower_seeds"
+  }
 }

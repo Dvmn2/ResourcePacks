@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/lighter_left_hand"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/lighter_left_hand",
+    "particle": "ksepsp:item/lighter_left_hand"
+  }
 }

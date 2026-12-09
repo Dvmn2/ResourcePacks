@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/bullet_and_gunpowder"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/bullet_and_gunpowder",
+    "particle": "ksepsp:item/bullet_and_gunpowder"
+  }
 }

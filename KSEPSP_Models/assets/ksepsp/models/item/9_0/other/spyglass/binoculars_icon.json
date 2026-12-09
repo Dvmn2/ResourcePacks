@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/binoculars_icon"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/binoculars_icon",
+    "particle": "ksepsp:item/binoculars_icon"
+  }
 }

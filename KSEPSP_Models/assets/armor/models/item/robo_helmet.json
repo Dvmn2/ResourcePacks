@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/robo_helmet"
+    "layer0": "armor:item/robo_helmet",
+    "particle": "armor:item/robo_helmet"
   }
 }

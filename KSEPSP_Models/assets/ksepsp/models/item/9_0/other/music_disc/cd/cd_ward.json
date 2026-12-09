@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/cd_ward"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/cd_ward",
+    "particle": "ksepsp:item/cd_ward"
+  }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/condom"
+    "layer0": "armor:item/condom",
+    "particle": "armor:item/condom"
   }
 }

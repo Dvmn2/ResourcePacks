@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/labaratory_door"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/labaratory_door",
+    "particle": "ksepsp:item/labaratory_door"
+  }
 }

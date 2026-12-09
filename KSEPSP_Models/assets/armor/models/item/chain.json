@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "armor:item/chain"
+    "layer0": "armor:item/chain",
+    "particle": "armor:item/chain"
   }
 }

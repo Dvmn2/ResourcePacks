@@ -1,6 +1,7 @@
 {
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "ksepsp:item/pizza_item"
-	}
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ksepsp:item/pizza_item",
+    "particle": "ksepsp:item/pizza_item"
+  }
 }

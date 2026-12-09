@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/gen_shield",
-	"textures": {
-		"layer0": "ksepsp:item/wheel_of_misfortune_broken"
-	}
+  "parent": "ksepsp:item/source_models/gen_shield",
+  "textures": {
+    "layer0": "ksepsp:item/wheel_of_misfortune_broken",
+    "particle": "ksepsp:item/wheel_of_misfortune_broken"
+  }
 }

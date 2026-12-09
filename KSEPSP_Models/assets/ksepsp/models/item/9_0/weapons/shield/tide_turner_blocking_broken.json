@@ -1,6 +1,7 @@
 {
-	"parent": "ksepsp:item/source_models/gen_shield_blocking",
-	"textures": {
-		"layer0": "ksepsp:item/tide_turner_broken"
-	}
+  "parent": "ksepsp:item/source_models/gen_shield_blocking",
+  "textures": {
+    "layer0": "ksepsp:item/tide_turner_broken",
+    "particle": "ksepsp:item/tide_turner_broken"
+  }
 }
