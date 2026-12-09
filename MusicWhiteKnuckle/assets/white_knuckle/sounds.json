@@ -1,0 +1,157 @@
+{
+    "acceptable_losses": {
+        "sounds": [
+            "white_knuckle:acceptable_losses"
+        ]
+    },
+    "ascent": {
+        "sounds": [
+            "white_knuckle:ascent"
+        ]
+    },
+    "break_room": {
+        "sounds": [
+            "white_knuckle:break_room"
+        ]
+    },
+    "core": {
+        "sounds": [
+            "white_knuckle:core"
+        ]
+    },
+    "crawlspace": {
+        "sounds": [
+            "white_knuckle:crawlspace"
+        ]
+    },
+    "crematorium": {
+        "sounds": [
+            "white_knuckle:crematorium"
+        ]
+    },
+    "deck_the_halls": {
+        "sounds": [
+            "white_knuckle:deck_the_halls"
+        ]
+    },
+    "ermitano_breach": {
+        "sounds": [
+            "white_knuckle:ermitano_breach"
+        ]
+    },
+    "ermitano_exit": {
+        "sounds": [
+            "white_knuckle:ermitano_exit"
+        ]
+    },
+    "ermitano_main": {
+        "sounds": [
+            "white_knuckle:ermitano_main"
+        ]
+    },
+    "habitat_inhumanity": {
+        "sounds": [
+            "white_knuckle:habitat_inhumanity"
+        ]
+    },
+    "hardcore_part_1": {
+        "sounds": [
+            "white_knuckle:hardcore_part_1"
+        ]
+    },
+    "hardcore_part_2": {
+        "sounds": [
+            "white_knuckle:hardcore_part_2"
+        ]
+    },
+    "hostile_architecture": {
+        "sounds": [
+            "white_knuckle:hostile_architecture"
+        ]
+    },
+    "hot_zone_start_cue": {
+        "sounds": [
+            "white_knuckle:hot_zone_start_cue"
+        ]
+    },
+    "lockdown": {
+        "sounds": [
+            "white_knuckle:lockdown"
+        ]
+    },
+    "not_a_place_of_honor": {
+        "sounds": [
+            "white_knuckle:not_a_place_of_honor"
+        ]
+    },
+    "quarantine_part_1": {
+        "sounds": [
+            "white_knuckle:quarantine_part_1"
+        ]
+    },
+    "quarantine_part_2": {
+        "sounds": [
+            "white_knuckle:quarantine_part_2"
+        ]
+    },
+    "rat_nest_part_1": {
+        "sounds": [
+            "white_knuckle:rat_nest_part_1"
+        ]
+    },
+    "rat_nest_part_2": {
+        "sounds": [
+            "white_knuckle:rat_nest_part_2"
+        ]
+    },
+    "substructure_17_reprise": {
+        "sounds": [
+            "white_knuckle:substructure_17_reprise"
+        ]
+    },
+    "survivor": {
+        "sounds": [
+            "white_knuckle:survivor"
+        ]
+    },
+    "symbiosis_start": {
+        "sounds": [
+            "white_knuckle:symbiosis_start"
+        ]
+    },
+    "symbiosis": {
+        "sounds": [
+            "white_knuckle:symbiosis"
+        ]
+    },
+    "tangled_sink_wip": {
+        "sounds": [
+            "white_knuckle:tangled_sink_wip"
+        ]
+    },
+    "tetanus": {
+        "sounds": [
+            "white_knuckle:tetanus"
+        ]
+    },
+    "the_abyss_stares_back": {
+        "sounds": [
+            "white_knuckle:the_abyss_stares_back"
+        ]
+    },
+    "the_bazaar": {
+        "sounds": [
+            "white_knuckle:the_bazaar"
+        ]
+    },
+    "the_mass": {
+        "sounds": [
+            "white_knuckle:the_mass"
+        ]
+    },
+    "white_knuckle": {
+        "sounds": [
+            "white_knuckle:white_knuckle"
+        ]
+    }
+}
