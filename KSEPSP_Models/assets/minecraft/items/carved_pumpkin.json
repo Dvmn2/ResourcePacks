@@ -2853,6 +2853,16 @@
 					"type": "minecraft:model",
 					"model": "ksepsp:item/8_0/hats/ysh"
 				}
+			},
+			{
+				"when": [
+					"VI Cap",
+					"Шапка Аромата"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "ksepsp:item/bmc/hats/cap_aromated"
+				}
 			}
 		],
 		"fallback": {
