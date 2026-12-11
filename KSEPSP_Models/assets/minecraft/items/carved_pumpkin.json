@@ -2863,6 +2863,26 @@
 					"type": "minecraft:model",
 					"model": "ksepsp:item/bmc/hats/cap_aromated"
 				}
+			},
+			{
+				"when": [
+					"DVMN2 Cap",
+					"Шапка Инжа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "ksepsp:item/bmc/hats/cap_dvmn2"
+				}
+			},
+			{
+				"when": [
+					"DVMN2 Up Cap",
+					"Поднятая Шапка Инжа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "ksepsp:item/bmc/hats/cap_dvmn2_up"
+				}
 			}
 		],
 		"fallback": {
