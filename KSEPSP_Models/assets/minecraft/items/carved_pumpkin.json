@@ -2883,6 +2883,16 @@
 					"type": "minecraft:model",
 					"model": "ksepsp:item/bmc/hats/cap_dvmn2_up"
 				}
+			},
+			{
+				"when": [
+					"QQ Cap",
+					"Шабка Кью"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "ksepsp:item/bmc/hats/cap_qq"
+				}
 			}
 		],
 		"fallback": {
