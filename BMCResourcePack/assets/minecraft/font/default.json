@@ -2,7 +2,7 @@
     "providers": [
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/pulse.png",
+            "file": "bmc:symbols/frames/pulse.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -11,7 +11,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/sculk.png",
+            "file": "bmc:symbols/frames/sculk.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -20,7 +20,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/technical.png",
+            "file": "bmc:symbols/frames/technical.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -29,7 +29,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/blood.png",
+            "file": "bmc:symbols/frames/blood.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -38,7 +38,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/cracks_1.png",
+            "file": "bmc:symbols/frames/cracks_1.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -47,7 +47,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/cracks_2.png",
+            "file": "bmc:symbols/frames/cracks_2.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -56,7 +56,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/eye_1.png",
+            "file": "bmc:symbols/frames/eye_1.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -65,7 +65,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/eye_2.png",
+            "file": "bmc:symbols/frames/eye_2.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -74,7 +74,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/line_1.png",
+            "file": "bmc:symbols/frames/line_1.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -83,7 +83,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/line_2.png",
+            "file": "bmc:symbols/frames/line_2.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -92,7 +92,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/love_1.png",
+            "file": "bmc:symbols/frames/love_1.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -101,7 +101,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/love_2.png",
+            "file": "bmc:symbols/frames/love_2.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -110,7 +110,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/scheme.png",
+            "file": "bmc:symbols/frames/scheme.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -119,7 +119,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/wave.png",
+            "file": "bmc:symbols/frames/wave.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -128,7 +128,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/wind_1.png",
+            "file": "bmc:symbols/frames/wind_1.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -137,7 +137,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/frames/wind_2.png",
+            "file": "bmc:symbols/frames/wind_2.png",
 	    "ascent": 7,
 	    "height": 14,
 	    "chars": [
@@ -149,7 +149,7 @@
 
 		{
             "type": "bitmap",
-            "file": "symbols:custom/lables/radio.png",
+            "file": "bmc:symbols/lables/radio.png",
 	    "ascent": 11,
 	    "height": 22,
 	    "chars": [
@@ -161,7 +161,7 @@
 
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/hearts_1.png",
+            "file": "bmc:symbols/emblems/hearts_1.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -170,7 +170,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/hearts_2.png",
+            "file": "bmc:symbols/emblems/hearts_2.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -179,7 +179,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/stars_1.png",
+            "file": "bmc:symbols/emblems/stars_1.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -188,7 +188,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/stars_2.png",
+            "file": "bmc:symbols/emblems/stars_2.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -197,7 +197,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/white_1.png",
+            "file": "bmc:symbols/emblems/white_1.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -206,7 +206,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/white_2.png",
+            "file": "bmc:symbols/emblems/white_2.png",
 	    "ascent": 32,
 	    "height": 64,
 	    "chars": [
@@ -215,7 +215,7 @@
         },
 		{
             "type": "bitmap",
-            "file": "symbols:custom/symbols/bmc.png",
+            "file": "bmc:symbols/emblems/bmc.png",
 	    "ascent": 10,
 	    "height": 21,
 	    "chars": [

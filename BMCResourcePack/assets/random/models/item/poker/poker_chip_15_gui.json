@@ -1,6 +1,0 @@
-{
-	"parent": "item/generated",
-	"textures": {
-		"layer0": "random:item/poker/poker_chip_15_gui"
-	}
-}

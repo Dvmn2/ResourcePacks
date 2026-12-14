@@ -24,13 +24,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/poker/poker_chip_1"
+                                "model": "bmc:custom_model_data/poker/poker_chip_1"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_1_gui"
+                        "model": "bmc:custom_model_data/poker/poker_chip_1_gui"
                     }
                 }
             },
@@ -55,13 +55,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/poker/poker_chip_5"
+                                "model": "bmc:custom_model_data/poker/poker_chip_5"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_5_gui"
+                        "model": "bmc:custom_model_data/poker/poker_chip_5_gui"
                     }
                 }
             },
@@ -86,24 +86,14 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/poker/poker_chip_15"
+                                "model": "bmc:custom_model_data/poker/poker_chip_15"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/poker/poker_chip_15_gui"
+                        "model": "bmc:custom_model_data/poker/poker_chip_15_gui"
                     }
-                }
-            },
-            {
-                "when": [
-                    "Cave Fish",
-                    "Пещерная рыба"
-                ],
-                "model": {
-                    "type": "minecraft:model",
-                    "model": "random:item/random/cave_fish"
                 }
             },
             {
@@ -127,13 +117,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/medicine/surgical_weezers"
+                                "model": "bmc:custom_model_data/medicine/surgical_weezers"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/medicine/surgical_weezers_gui"
+                        "model": "bmc:custom_model_data/medicine/surgical_weezers_gui"
                     }
                 }
             },
@@ -158,13 +148,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/medicine/antiseptic"
+                                "model": "bmc:custom_model_data/medicine/antiseptic"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/medicine/antiseptic_gui"
+                        "model": "bmc:custom_model_data/medicine/antiseptic_gui"
                     }
                 }
             },
@@ -189,13 +179,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/medicine/surgical_sutures"
+                                "model": "bmc:custom_model_data/medicine/surgical_sutures"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/medicine/surgical_sutures_gui"
+                        "model": "bmc:custom_model_data/medicine/surgical_sutures_gui"
                     }
                 }
             },
@@ -220,13 +210,13 @@
                             ],
                             "model": {
                                 "type": "minecraft:model",
-                                "model": "random:item/medicine/ointment"
+                                "model": "bmc:custom_model_data/medicine/ointment"
                             }
                         }
                     ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "random:item/medicine/ointment_gui"
+                        "model": "bmc:custom_model_data/medicine/ointment_gui"
                     }
                 }
             }
