@@ -1,0 +1,16 @@
+{
+  "resourcemanager": {
+    "type": "helmet",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:helmet/hood",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Anklave",
+  "icon": "resourcemanager:anklave_armor",
+  "items": [
+    "resourcemanager:anklave_armor",
+    "resourcemanager:anklave_boots",
+    "resourcemanager:anklave_pants"
+  ]
+}

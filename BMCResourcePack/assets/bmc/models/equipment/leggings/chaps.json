@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/leggings/chaps",
+    "layer1": "bmc:equipment/leggings/chaps_overlay",
+    "particle": "bmc:equipment/leggings/chaps"
+  }
+}

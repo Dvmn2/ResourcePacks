@@ -1,0 +1,16 @@
+{
+  "resourcemanager": {
+    "type": "chestplate",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:chestplate/shoulder_cloth",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      }
+    ]
+  }
+}

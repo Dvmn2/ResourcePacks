@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "chainmail"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:leggings/cruss_pants_ch"
+      }
+    ]
+  }
+}

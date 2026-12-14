@@ -1,0 +1,587 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Broken Door",
+					"Выбитая дверь"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/broken_door_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/broken_door"
+					}
+				}
+			},
+			{
+				"when": [
+					"Broken Iron Door",
+					"Выбитая железная дверь"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/broken_iron_door_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/broken_iron_door"
+					}
+				}
+			},
+			{
+				"when": [
+					"Cellphone",
+					"Мобильный телефон"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/cellphone_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/cellphone"
+					}
+				}
+			},
+			{
+				"when": [
+					"Energy Shield",
+					"Энергетический щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/energy_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/energy_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Golden Star",
+					"Золотая звезда"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/golden_star_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/golden_star"
+					}
+				}
+			},
+			{
+				"when": [
+					"Ice Shield",
+					"Ледяной щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/ice_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/ice_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Log Shield",
+					"Бревенчатый щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/log_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/log_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Police Shield",
+					"Полицейский щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/police_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/police_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Pot Lid",
+					"Крышка кастрюли"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/pot_lid_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/pot_lid"
+					}
+				}
+			},
+			{
+				"when": [
+					"Scute Shield",
+					"Хитиновый щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/scute_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/scute_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Spartan Shield",
+					"Спартанский щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/spartan_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/spartan_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Schellenbaum",
+					"Шелленбаум"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/schellenbaum_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/schellenbaum"
+					}
+				}
+			},
+			{
+				"when": [
+					"Valentine Amulet",
+					"Валентинов оберег"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/valentine_amulet_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/valentine_amulet"
+					}
+				}
+			},
+			{
+				"when": [
+					"Turtle Shield",
+					"Черепаший щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/turtle_shield_blocking"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/turtle_shield"
+					}
+				}
+			},
+			{
+				"when": [
+					"Chargin Targe",
+					"Штурмовой щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/chargin_targe_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/chargin_targe_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/chargin_targe_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/chargin_targe"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Heraldic Shield",
+					"Геральдический щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/heraldic_shield_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/heraldic_shield_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/heraldic_shield_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/heraldic_shield"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Razorback",
+					"Бронепанцирь"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/razorback_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/razorback_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/razorback_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/razorback"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Splendid Screen",
+					"Роскошное прикрытие"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/splendid_screen_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/splendid_screen_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/splendid_screen_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/splendid_screen"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Tide Turner",
+					"Верный штурвал"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/tide_turner_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/tide_turner_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/tide_turner_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/tide_turner"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Wheel Of Misfortune",
+					"Бывалый рулевой"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/wheel_of_misfortune_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/wheel_of_misfortune_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/wheel_of_misfortune_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/wheel_of_misfortune"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Wooden Shield",
+					"Деревянный щит"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/wooden_shield_blocking_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/wooden_shield_blocking"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:damage",
+						"entries": [
+							{
+								"threshold": 0.5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/wooden_shield_broken"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/wooden_shield"
+						}
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:condition",
+			"property": "minecraft:using_item",
+			"on_true": {
+				"type": "minecraft:special",
+				"model": {
+					"type": "minecraft:shield"
+				},
+				"base": "minecraft:item/shield_blocking"
+			},
+			"on_false": {
+				"type": "minecraft:special",
+				"model": {
+					"type": "minecraft:shield"
+				},
+				"base": "minecraft:item/shield"
+			}
+		}
+	}
+}

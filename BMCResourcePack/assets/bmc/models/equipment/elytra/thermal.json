@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/elytra/thermal",
+    "particle": "bmc:equipment/elytra/thermal"
+  }
+}

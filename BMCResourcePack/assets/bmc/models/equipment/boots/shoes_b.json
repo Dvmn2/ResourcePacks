@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/boots/shoes_b",
+    "particle": "bmc:equipment/boots/shoes_b"
+  }
+}

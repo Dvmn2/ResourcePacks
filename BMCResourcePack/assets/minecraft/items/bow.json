@@ -1,0 +1,1766 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": "Famas",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/famas_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/famas_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/famas_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/famas"
+					}
+				}
+			},
+			{
+				"when": [
+					"Gauss Gun",
+					"Гаусс пушка"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_0"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/gauss_gun"
+					}
+				}
+			},
+			{
+				"when": "TEC-9",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tec_9_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tec_9_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tec_9_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/tec_9"
+					}
+				}
+			},
+			{
+				"when": "Обидно да?",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher"
+					}
+				}
+			},
+			{
+				"when": [
+					"Stickybomb Launcher",
+					"Липучкомёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/stickybomb_launcher"
+					}
+				}
+			},
+			{
+				"when": [
+					"Minigun",
+					"Пулемёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/minigun_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/minigun_pulling_1"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/minigun"
+					}
+				}
+			},
+			{
+				"when": [
+					"Flamethrower",
+					"Огнемёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_0"
+							}
+						},
+						{
+							"threshold": 7,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_1"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/flamethrower"
+					}
+				}
+			},
+			{
+				"when": [
+					"Pistol",
+					"Пистолет"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pistol_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pistol_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pistol_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/pistol"
+					}
+				}
+			},
+			{
+				"when": [
+					"Impulse Rifle",
+					"Импульсная винтовка"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/76gunn_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/76gunn_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/76gunn_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/76gunn"
+					}
+				}
+			},
+			{
+				"when": [
+					"AK-46",
+					"АК-46"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/ak"
+					}
+				}
+			},
+			{
+				"when": [
+					"AK-74",
+					"АК-74"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak74_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak74_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ak74_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/ak74"
+					}
+				}
+			},
+			{
+				"when": [
+					"Lewis Gun",
+					"Пулемёт Льюиса"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lewis_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lewis_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lewis_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lewis"
+					}
+				}
+			},
+			{
+				"when": [
+					"Chauchat",
+					"Пулемёт Шоша"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shausha_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shausha_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shausha_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/shausha"
+					}
+				}
+			},
+			{
+				"when": [
+					"Desert Eagle",
+					"Пустынный орёл"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/deagle"
+					}
+				}
+			},
+			{
+				"when": [
+					"Malorian Arms",
+					"Малориан"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/malorian_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/malorian_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/malorian_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/malorian"
+					}
+				}
+			},
+			{
+				"when": [
+					"Quantum Destabilizer",
+					"Квантовый Дестабилизатор"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/exp_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/exp_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/exp_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/exp"
+					}
+				}
+			},
+			{
+				"when": [
+					"Backburner",
+					"Дожигатель"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethr_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethr_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flamethr_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/flamethr"
+					}
+				}
+			},
+			{
+				"when": [
+					"Flintlock Pistol",
+					"Кремневый пистолет"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/flint_pistol"
+					}
+				}
+			},
+			{
+				"when": [
+					"Quickiebomb Launcher",
+					"Быстромёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quick_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quick_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quick_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/quick"
+					}
+				}
+			},
+			{
+				"when": [
+					"Gravity Gun",
+					"Гравитационная пушка"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/gravitygun"
+					}
+				}
+			},
+			{
+				"when": [
+					"Grey Mauser",
+					"Серый Маузер"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/gray_mouser"
+					}
+				}
+			},
+			{
+				"when": [
+					"Tactical Luger Pistol",
+					"Тактический люгер"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tact_luger_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/tact_luger"
+					}
+				}
+			},
+			{
+				"when": [
+					"Luger Pistol",
+					"Люгер"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/luger_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/luger"
+					}
+				}
+			},
+			{
+				"when": [
+					"M16",
+					"М16"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/m16_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/m16_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/m16_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/m16"
+					}
+				}
+			},
+			{
+				"when": [
+					"Magnetic Pistol",
+					"Магнитный пистолет"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/magnet_pistol"
+					}
+				}
+			},
+			{
+				"when": [
+					"Laser Pistol",
+					"Лазерный пистолет"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/laser_pistol"
+					}
+				}
+			},
+			{
+				"when": [
+					"Mauser",
+					"Маузер"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/mauser"
+					}
+				}
+			},
+			{
+				"when": [
+					"Megashark",
+					"Мега-акула"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/megashark_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/megashark"
+					}
+				}
+			},
+			{
+				"when": "MP-18",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp18_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp18_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp18_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/mp18"
+					}
+				}
+			},
+			{
+				"when": "MP-40",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp40_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp40_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mp40_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/mp40"
+					}
+				}
+			},
+			{
+				"when": "STEN",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/sten_pr"
+					}
+				}
+			},
+			{
+				"when": [
+					"Silenced STEN",
+					"STEN с глушителем"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/sten_gluh2"
+					}
+				}
+			},
+			{
+				"when": [
+					"Portal Gun",
+					"Портальная пушка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"ground",
+								"head",
+								"fixed",
+								"gui"
+							],
+							"model": {
+								"type": "minecraft:range_dispatch",
+								"property": "minecraft:use_duration",
+								"entries": [
+									{
+										"threshold": 1,
+										"model": {
+											"type": "minecraft:model",
+											"model": "bmc:custom_model_data/weapons/portal_gun_pulling"
+										}
+									}
+								],
+								"fallback": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/portal_gun"
+								}
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:use_duration",
+						"entries": [
+							{
+								"threshold": 1,
+								"model": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/portal_gun_pulling_off"
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/portal_gun_off"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"PPS-41",
+					"ППШ-41"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pps_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pps_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pps_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/pps"
+					}
+				}
+			},
+			{
+				"when": [
+					"Colt M1911",
+					"Кольт M1911"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/colt_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/colt"
+					}
+				}
+			},
+			{
+				"when": [
+					"Pocket Pistol",
+					"Карманный пистолет"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/pbpp_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/pbpp"
+					}
+				}
+			},
+			{
+				"when": [
+					"PM Makarov",
+					"Пистолет Макарова"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/makarov_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/makarov_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/makarov_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/makarov"
+					}
+				}
+			},
+			{
+				"when": [
+					"Silencer Pistol",
+					"Пистолет с глушителем"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/usp_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/usp"
+					}
+				}
+			},
+			{
+				"when": [
+					"Nail Gun",
+					"Гвоздомёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gvozd_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gvozd_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gvozd_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/gvozd"
+					}
+				}
+			},
+			{
+				"when": [
+					"Drill",
+					"Дрель"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/drel_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/drel_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/drel_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/drel"
+					}
+				}
+			},
+			{
+				"when": [
+					"Short Circuit",
+					"Короткое замыкание"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/short_circuit"
+					}
+				}
+			},
+			{
+				"when": [
+					"MAT-49",
+					"МАТ-49"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/smg_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/smg_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/smg_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/smg"
+					}
+				}
+			},
+			{
+				"when": [
+					"Blutsauger",
+					"Кровопийца"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/bloods_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/bloods"
+					}
+				}
+			},
+			{
+				"when": [
+					"Overdose",
+					"Передоз"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/overdose_pulling"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/overdose"
+					}
+				}
+			},
+			{
+				"when": [
+					"Syringe Gun",
+					"Шприцемёт"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/syr_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/syr_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/syr_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/syr"
+					}
+				}
+			},
+			{
+				"when": [
+					"M1A1",
+					"М1А1"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/moneaona_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/moneaona_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/moneaona_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/moneaona"
+					}
+				}
+			},
+			{
+				"when": [
+					"Peacemaker",
+					"Миротворец"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/monenineoseven"
+					}
+				}
+			},
+			{
+				"when": [
+					"Thompson",
+					"Томпсон"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tommy_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tommy_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/tommy_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/tommy"
+					}
+				}
+			},
+			{
+				"when": "MAC-10",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mac10_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mac10_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mac10_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/mac10"
+					}
+				}
+			},
+			{
+				"when": "WX18",
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:use_duration",
+					"entries": [
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/wx18n_pulling_0"
+							}
+						},
+						{
+							"threshold": 13,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/wx18n_pulling_1"
+							}
+						},
+						{
+							"threshold": 18,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/wx18n_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/wx18n"
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:range_dispatch",
+			"property": "minecraft:use_duration",
+			"entries": [
+				{
+					"threshold": 1,
+					"model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/bow_pulling_0"
+					}
+				},
+				{
+					"threshold": 13,
+					"model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/bow_pulling_1"
+					}
+				},
+				{
+					"threshold": 18,
+					"model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/bow_pulling_2"
+					}
+				}
+			],
+			"fallback": {
+				"type": "minecraft:model",
+				"model": "minecraft:item/bow"
+			}
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Bastion 2",
+  "icon": "resourcemanager:bastion2_body",
+  "items": [
+    "resourcemanager:bastion2_body",
+    "resourcemanager:bastion2_boots",
+    "resourcemanager:bastion2_head"
+  ]
+}

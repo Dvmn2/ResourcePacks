@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/tools/guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/tools/4_non_blondes",
+    "particle": "bmc:custom_model_data/tools/4_non_blondes"
+  }
+}

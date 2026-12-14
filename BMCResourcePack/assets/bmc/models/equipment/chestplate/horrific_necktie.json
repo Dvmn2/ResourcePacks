@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/chestplate/horrific_necktie",
+    "particle": "bmc:equipment/chestplate/horrific_necktie"
+  }
+}

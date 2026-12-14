@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/food/chocolate_chips_serve",
+    "particle": "bmc:custom_model_data/food/chocolate_chips_serve"
+  }
+}

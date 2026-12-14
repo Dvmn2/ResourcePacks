@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/source_models/1xhand",
+  "textures": {
+    "layer0": "bmc:custom_model_data/weapons/plastic_knife",
+    "particle": "bmc:custom_model_data/weapons/plastic_knife"
+  }
+}

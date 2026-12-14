@@ -1,0 +1,19 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:leggings/fartukl",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "bmc:leggings/fartukl_overlay"
+      }
+    ]
+  }
+}

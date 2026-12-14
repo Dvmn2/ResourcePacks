@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/chestplate/hand_band",
+    "particle": "bmc:equipment/chestplate/hand_band"
+  }
+}

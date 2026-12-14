@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "elytra"
+  },
+  "layers": {
+    "wings": [
+      {
+        "texture": "bmc:elytra/yellow_scarf_armor",
+        "use_player_texture": true
+      }
+    ]
+  }
+}

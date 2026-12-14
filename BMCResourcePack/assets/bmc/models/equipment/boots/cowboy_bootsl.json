@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/boots/cowboy_bootsl",
+    "layer1": "bmc:equipment/boots/cowboy_bootsl_overlay",
+    "particle": "bmc:equipment/boots/cowboy_bootsl"
+  }
+}

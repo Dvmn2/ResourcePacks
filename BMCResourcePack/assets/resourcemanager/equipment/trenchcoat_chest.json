@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "chestplate",
+    "material": "iron"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:chestplate/trenchcoat_chest"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/source_models/gen_shield",
+  "textures": {
+    "layer0": "bmc:custom_model_data/weapons/wheel_of_misfortune_broken",
+    "particle": "bmc:custom_model_data/weapons/wheel_of_misfortune_broken"
+  }
+}

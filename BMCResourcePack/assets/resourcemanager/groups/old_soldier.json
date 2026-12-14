@@ -1,0 +1,11 @@
+{
+  "name": "Old soldier",
+  "icon": "resourcemanager:old_soldier",
+  "items": [
+    "resourcemanager:old_soldier",
+    "resourcemanager:old_soldier_helmet",
+    "resourcemanager:old_soldier_jacketl",
+    "resourcemanager:old_soldier_pants",
+    "resourcemanager:old_soldier_pantsl"
+  ]
+}

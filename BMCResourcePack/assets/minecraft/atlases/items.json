@@ -1,0 +1,8 @@
+{
+  "sources": [
+    { "type": "minecraft:directory", "source": "custom_model_data", "prefix": "custom_model_data/" },
+    { "type": "minecraft:directory", "source": "custom_name", "prefix": "custom_name/" },
+    { "type": "minecraft:directory", "source": "item_model", "prefix": "item_model/" },
+    { "type": "minecraft:directory", "source": "equipment", "prefix": "equipment/" }
+  ]
+}

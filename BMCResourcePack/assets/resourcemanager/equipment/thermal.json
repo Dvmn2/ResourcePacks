@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "elytra"
+  },
+  "layers": {
+    "wings": [
+      {
+        "texture": "bmc:elytra/thermal",
+        "use_player_texture": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/source_models/gen_shield",
+  "textures": {
+    "layer0": "bmc:custom_model_data/weapons/tide_turner",
+    "particle": "bmc:custom_model_data/weapons/tide_turner"
+  }
+}

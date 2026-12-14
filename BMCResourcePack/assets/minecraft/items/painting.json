@@ -1,0 +1,423 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Дружба",
+					"Friendship"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/mascott2"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"100 Делегатов\"",
+					"Poster \"100 Delegates\""
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/100"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"2018\"",
+					"\"2018\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/2018"
+				}
+			},
+			{
+				"when": [
+					"Вождь следит за тобой!",
+					"Leader Is Watching You!"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/andrej"
+				}
+			},
+			{
+				"when": [
+					"Лаврентий Берия",
+					"Lavrentiy Beria"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/bebria"
+				}
+			},
+			{
+				"when": [
+					"Карл Маркс",
+					"Karl Marx"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/carl_marx"
+				}
+			},
+			{
+				"when": [
+					"Настенный ковёр",
+					"Wall Carpet"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/carpet"
+				}
+			},
+			{
+				"when": [
+					"Данила Мопс",
+					"Danila Mops"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/dmops2"
+				}
+			},
+			{
+				"when": [
+					"Фридрих Энгельс",
+					"Freidrich Engels"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/engels"
+				}
+			},
+			{
+				"when": [
+					"Отец",
+					"Father"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/father_2"
+				}
+			},
+			{
+				"when": [
+					"Броневик",
+					"Armored Car"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/finch2"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Голосуй за счастливый город\"",
+					"\"Vote for Happy City!\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/gzsg"
+				}
+			},
+			{
+				"when": [
+					"Фюрер",
+					"Fuhrer"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/hitler"
+				}
+			},
+			{
+				"when": [
+					"Дом Августа",
+					"August's Home"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/home"
+				}
+			},
+			{
+				"when": [
+					"Гипер и Интроверт",
+					"Hyper and Introvert"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/hyper"
+				}
+			},
+			{
+				"when": [
+					"Феликс Дзержинский",
+					"Felix Dzerzhinsky"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/iron_felix"
+				}
+			},
+			{
+				"when": [
+					"Дэви Джонс нашего времени",
+					"Modern Davy Jones"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/jones"
+				}
+			},
+			{
+				"when": [
+					"Матросы Кронштадта",
+					"Kronstadt's Sailors"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/kronschtadt"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Слава КСЭПСП\"",
+					"\"Glory to KSEPSP\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/ksepsp"
+				}
+			},
+			{
+				"when": [
+					"Владимир Ленин",
+					"Vladimir Lenin"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/lenin"
+				}
+			},
+			{
+				"when": [
+					"Вождь Октября",
+					"October Leader"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/megalenin"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Пролетарии всех стран, соединяйтесь!\"",
+					"\"Proletarians of All Countries, Unite!\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/megamarx"
+				}
+			},
+			{
+				"when": [
+					"Феликс Дзержинский 1x1",
+					"Felix Dzerzhinsky 1x1"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/minifelix"
+				}
+			},
+			{
+				"when": [
+					"Владимир Ленин 1x1",
+					"Vladimir Lenin 1x1"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/minilenin"
+				}
+			},
+			{
+				"when": [
+					"Наполеон",
+					"Napoleon"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/napoleonpaint"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"КСЭПСП\"",
+					"\"KSEPSP\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/party"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Политбюро\"",
+					"\"Politburo\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/pb2"
+				}
+			},
+			{
+				"when": [
+					"Властный диктатор",
+					"Tyrannical Dictator"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/reddnum"
+				}
+			},
+			{
+				"when": [
+					"Революция",
+					"Revolution"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/revolut"
+				}
+			},
+			{
+				"when": [
+					"Иосиф Сталин",
+					"Joseph Stalin"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/stalin"
+				}
+			},
+			{
+				"when": [
+					"Троцкий, Ленин и Дзержинский",
+					"Trotsky, Lenin, Dzerzhinsky"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/tld"
+				}
+			},
+			{
+				"when": [
+					"Лев Троцкий",
+					"Leon Trotsky"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/trozkiy"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Ты!\"",
+					"\"You!\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/tzd"
+				}
+			},
+			{
+				"when": [
+					"Шадоу",
+					"Shadow"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/uporov"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Жители наш оплот!\"",
+					"\"Villagers Are Our Stronghold\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/vod"
+				}
+			},
+			{
+				"when": [
+					"Валидола",
+					"Validola"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/waidelos"
+				}
+			},
+			{
+				"when": [
+					"Сталин и Ворошилов",
+					"Stalin and Voroshilov"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/walk"
+				}
+			},
+			{
+				"when": [
+					"Плакат \"Не унесут фашиста ноги\"",
+					"\"Fascist Won't Run Away\" Poster"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/war"
+				}
+			},
+			{
+				"when": [
+					"Август",
+					"August"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/wunderbar"
+				}
+			},
+			{
+				"when": [
+					"Чертёж Зибсиса",
+					"Zibsis' Blueprint"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/ziba"
+				}
+			},
+			{
+				"when": [
+					"Кремневый всадник",
+					"Flint Rider"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/furniture/zibonapart"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/painting"
+		}
+	}
+}

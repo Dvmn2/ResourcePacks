@@ -1,0 +1,93 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Jackhammer",
+					"Отбойный молоток"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/jackhammer"
+				}
+			},
+			{
+				"when": [
+					"Plastic Spoon",
+					"Пластиковая ложка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/plastic_spoon"
+				}
+			},
+			{
+				"when": [
+					"Snow Shovel",
+					"Снегоуборочная лопата"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/snow_shovel"
+				}
+			},
+			{
+				"when": [
+					"Spade Shovel",
+					"Штыковая лопата"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/spade_shovel"
+				}
+			},
+			{
+				"when": [
+					"Spatula",
+					"Шпатель"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/spatula"
+				}
+			},
+			{
+				"when": [
+					"Square Shovel",
+					"Совковая лопата"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/square_shovel"
+				}
+			},
+			{
+				"when": [
+					"Trench Shovel",
+					"Траншейная лопата"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/trench_shovel"
+				}
+			},
+			{
+				"when": [
+					"Trowel",
+					"Мастерок"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/trowel"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/iron_shovel"
+		}
+	}
+}

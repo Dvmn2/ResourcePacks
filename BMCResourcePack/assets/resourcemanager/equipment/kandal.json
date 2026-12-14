@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "chestplate",
+    "material": "chainmail"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:chestplate/kandal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/tools/goat_horn",
+  "textures": {
+    "layer0": "bmc:custom_model_data/tools/fanfare",
+    "particle": "bmc:custom_model_data/tools/fanfare"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/helmet/kaskader",
+    "particle": "bmc:equipment/helmet/kaskader"
+  }
+}

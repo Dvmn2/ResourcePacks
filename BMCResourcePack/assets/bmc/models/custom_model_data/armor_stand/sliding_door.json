@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/armor_stand/sliding_door",
+    "particle": "bmc:custom_model_data/armor_stand/sliding_door"
+  }
+}

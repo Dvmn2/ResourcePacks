@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/arrow/rifle_cartridge",
+    "particle": "bmc:custom_model_data/arrow/rifle_cartridge"
+  }
+}

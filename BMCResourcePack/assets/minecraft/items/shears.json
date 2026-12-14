@@ -1,0 +1,113 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Cutters",
+					"Кусачки"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/cutters"
+				}
+			},
+			{
+				"when": [
+					"Golden Sickle",
+					"Золотой серп"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/golden_sickle"
+				}
+			},
+			{
+				"when": [
+					"Pruners",
+					"Секаторы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/pruners"
+				}
+			},
+			{
+				"when": [
+					"Razor",
+					"Бритва"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/razor"
+				}
+			},
+			{
+				"when": [
+					"Razor Blade",
+					"Лезвие бритвы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/razor_blade"
+				}
+			},
+			{
+				"when": [
+					"Scissors",
+					"Канцелярские ножницы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/scissors"
+				}
+			},
+			{
+				"when": [
+					"Sickle",
+					"Серп"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/sickle"
+				}
+			},
+			{
+				"when": [
+					"Smithing Tongs",
+					"Кузнечные щипцы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/smithing_tongs"
+				}
+			},
+			{
+				"when": [
+					"Spindle Spoon",
+					"Ложка-веретено"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/spindle_spoon"
+				}
+			},
+			{
+				"when": [
+					"Spring Shears",
+					"Пружинные ножницы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/spring_shears"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/shears"
+		}
+	}
+}

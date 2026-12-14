@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "bmc:custom_model_data/stick/drumstick",
+    "particle": "bmc:custom_model_data/stick/drumstick"
+  }
+}

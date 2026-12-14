@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/chestplate/medic_layer_1",
+    "particle": "bmc:equipment/chestplate/medic_layer_1"
+  }
+}

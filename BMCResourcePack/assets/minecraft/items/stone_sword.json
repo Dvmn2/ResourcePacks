@@ -1,0 +1,1657 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Dagger",
+					"Кинжал"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/stone_dagger"
+				}
+			},
+			{
+				"when": [
+					"Frying Pan",
+					"Сковорода"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/frying_pan"
+				}
+			},
+			{
+				"when": [
+					"Wrench",
+					"Гаечный ключ"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/wrench"
+				}
+			},
+			{
+				"when": [
+					"Flail",
+					"Кистень"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"ground",
+								"head",
+								"fixed",
+								"firstperson_lefthand",
+								"thirdperson_lefthand"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flail"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/flail_item"
+					}
+				}
+			},
+			{
+				"when": [
+					"Mace",
+					"Булава"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"ground",
+								"head",
+								"fixed",
+								"firstperson_lefthand",
+								"thirdperson_lefthand"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mace"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/mace_item"
+					}
+				}
+			},
+			{
+				"when": [
+					"Fist Of Steel",
+					"Стальной кулак"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/fist_of_steel"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/fist_of_steel_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Icicle",
+					"Сосулька"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/icicle"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/icicle_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Sharp Razor",
+					"Острая бритва"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sharp_razor"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/sharp_razor_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Warrior Gauntlet",
+					"Рукавица воина"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/warrior_gauntlet"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/warrior_gauntlet_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Gunslinger",
+					"Оружейник"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gunslinger"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/gunslinger_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Electroshock Baton",
+					"Электрошоковая дубинка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/electroshock_baton"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/electroshock_baton_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Police Baton",
+					"Полицейская дубинка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/police_baton"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/police_baton_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Swordstick",
+					"Меч-трость"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/swordstick"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/swordstick_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Blue Lightsaber",
+					"Голубой световой меч"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/blue_lightsaber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightsaber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Green Lightsaber",
+					"Зелёный световой меч"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/green_lightsaber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightsaber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Red Lightsaber",
+					"Красный световой меч"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/red_lightsaber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightsaber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Violet Lightsaber",
+					"Фиолетовый световой меч"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/violet_lightsaber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightsaber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Yellow Lightsaber",
+					"Жёлтый световой меч"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/yellow_lightsaber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightsaber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Lightstaff",
+					"Световой посох"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lightstaff"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/lightstaff_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Cossack Saber",
+					"Казачья шашка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/cossack_saber"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/cossack_saber_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Hot Hand",
+					"Горячая рука"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/hot_hand"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/hot_hand_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Blue Boxing Glove",
+					"Синяя боксёрская перчатка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/blue_boxing_glove"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/blue_boxing_glove_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Red Boxing Glove",
+					"Красная боксёрская перчатка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/red_boxing_glove"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/red_boxing_glove_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Katana",
+					"Катана"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/katana"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/katana_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Murasama",
+					"Мурасама"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/murasama"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/murasama_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Butterfly Knife",
+					"Нож-бабочка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/butterfly_knife"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/butterfly_knife_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Flip Knife",
+					"Складной нож"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flip_knife"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/flip_knife_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Kunai",
+					"Кунай"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/kunai"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/kunai_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Broken Bottle",
+					"Разбитая бутылка"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:damage",
+					"entries": [
+						{
+							"threshold": 0.01,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/broken_bottle1"
+							}
+						},
+						{
+							"threshold": 0.25,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/broken_bottle2"
+							}
+						},
+						{
+							"threshold": 0.5,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/broken_bottle3"
+							}
+						},
+						{
+							"threshold": 0.75,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/broken_bottle4"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/broken_bottle"
+					}
+				}
+			},
+			{
+				"when": [
+					"Ubersyringe",
+					"Убер-шприц"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:damage",
+					"entries": [
+						{
+							"threshold": 0.01,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/uber_syringe1"
+							}
+						},
+						{
+							"threshold": 0.25,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/uber_syringe2"
+							}
+						},
+						{
+							"threshold": 0.5,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/uber_syringe3"
+							}
+						},
+						{
+							"threshold": 0.75,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/uber_syringe4"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/uber_syringe"
+					}
+				}
+			},
+			{
+				"when": [
+					"Golden Mirror",
+					"Золотое зеркало"
+				],
+				"model": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:damage",
+					"entries": [
+						{
+							"threshold": 0.01,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/golden_mirror_cracked"
+							}
+						},
+						{
+							"threshold": 0.49,
+							"model": {
+								"type": "minecraft:condition",
+								"property": "minecraft:selected",
+								"on_true": {
+									"type": "minecraft:condition",
+									"property": "minecraft:keybind_down",
+									"keybind": "key.attack",
+									"on_true": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/golden_mirror_broken_using"
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/golden_mirror_broken"
+									}
+								},
+								"on_false": {
+									"type": "minecraft:model",
+									"model": "bmc:custom_model_data/weapons/golden_mirror_broken"
+								}
+							}
+						},
+						{
+							"threshold": 0.5,
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/golden_mirror_broken"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/weapons/golden_mirror"
+					}
+				}
+			},
+			{
+				"when": [
+					"Aluminium Baseball Bat",
+					"Алюминиевая бейсбольная бита"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/aluminium_baseball_bat"
+				}
+			},
+			{
+				"when": [
+					"Baseball Bat",
+					"Бейсбольная бита"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/baseball_bat"
+				}
+			},
+			{
+				"when": [
+					"Baseball Bat With Nails",
+					"Бейсбольная бита с гвоздями"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/baseball_bat_with_nails"
+				}
+			},
+			{
+				"when": [
+					"Club",
+					"Палица"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/club"
+				}
+			},
+			{
+				"when": [
+					"Stone Club",
+					"Каменная дубина"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/stone_club"
+				}
+			},
+			{
+				"when": [
+					"Trench Club",
+					"Траншейная дубина"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/trench_club"
+				}
+			},
+			{
+				"when": [
+					"Back Scratcher",
+					"Спиночёс"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/back_scratcher"
+				}
+			},
+			{
+				"when": [
+					"Bamboo Staff",
+					"Бамбуковый посох"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bamboo_staff"
+				}
+			},
+			{
+				"when": [
+					"Battlestaff",
+					"Боевой посох"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/battlestaff"
+				}
+			},
+			{
+				"when": [
+					"Bo",
+					"Бо"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bo"
+				}
+			},
+			{
+				"when": [
+					"Candy Cane",
+					"Карамельная трость"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/candy_cane"
+				}
+			},
+			{
+				"when": [
+					"Mop",
+					"Швабра"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/mop"
+				}
+			},
+			{
+				"when": [
+					"Pool Cue",
+					"Бильярдный кий"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/pool_cue"
+				}
+			},
+			{
+				"when": [
+					"Battle Sickle",
+					"Боевой серп"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/battle_sickle"
+				}
+			},
+			{
+				"when": [
+					"Bio Blade",
+					"Био-клинок"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bio_blade"
+				}
+			},
+			{
+				"when": [
+					"Boneyard",
+					"Могильник"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/boneyard"
+				}
+			},
+			{
+				"when": [
+					"Bone Sword",
+					"Костяной меч"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bone_sword"
+				}
+			},
+			{
+				"when": [
+					"Brass Knuckles",
+					"Кастет"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/brass_knuckles"
+				}
+			},
+			{
+				"when": [
+					"Buzzy Nest",
+					"Шумный улей"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/buzzy_nest"
+				}
+			},
+			{
+				"when": [
+					"Claymore",
+					"Клеймор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/claymore"
+				}
+			},
+			{
+				"when": [
+					"Cleaver",
+					"Тесак"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/cleaver"
+				}
+			},
+			{
+				"when": [
+					"Coal Iron",
+					"Угольный утюг"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/coal_iron"
+				}
+			},
+			{
+				"when": [
+					"Coiled Sword",
+					"Витой меч"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/coiled_sword"
+				}
+			},
+			{
+				"when": [
+					"Crowbar",
+					"Лом"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/crowbar"
+				}
+			},
+			{
+				"when": [
+					"Double-Blade Sword",
+					"Двух-клинковый меч"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/double_blade_sword"
+				}
+			},
+			{
+				"when": [
+					"Fan O War",
+					"Веер войны"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/fan_o_war"
+				}
+			},
+			{
+				"when": [
+					"Fighter Wraps",
+					"Бойцовские бинты"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/fighter_wraps"
+				}
+			},
+			{
+				"when": [
+					"Flamberge",
+					"Фламберг"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/flamberge"
+				}
+			},
+			{
+				"when": [
+					"Gladius",
+					"Гладиус"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/gladius"
+				}
+			},
+			{
+				"when": [
+					"Glaive",
+					"Глефа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/glaive"
+				}
+			},
+			{
+				"when": [
+					"Sacred Glaive",
+					"Священная глефа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/sacred_glaive"
+				}
+			},
+			{
+				"when": [
+					"Golem Fist",
+					"Кулак голема"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/golem_fist"
+				}
+			},
+			{
+				"when": [
+					"Golf Club",
+					"Клюшка для гольфа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/golf_club"
+				}
+			},
+			{
+				"when": [
+					"Guitar Pick",
+					"Медиатор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/guitar_pick"
+				}
+			},
+			{
+				"when": [
+					"Ham Bat",
+					"Мясная дубина"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/ham_bat"
+				}
+			},
+			{
+				"when": [
+					"Heartstealer",
+					"Кровосос"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/heartstealer"
+				}
+			},
+			{
+				"when": [
+					"Heated Knife",
+					"Раскалённый нож"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/heated_knife"
+				}
+			},
+			{
+				"when": [
+					"Hedgehog Stick",
+					"Ежепалка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/hedgehog_stick"
+				}
+			},
+			{
+				"when": [
+					"Hockey Stick",
+					"Хоккейная клюшка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/hockey_stick"
+				}
+			},
+			{
+				"when": [
+					"Jousting Lance",
+					"Состязательный ланс"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/jousting_lance"
+				}
+			},
+			{
+				"when": [
+					"Muramasa",
+					"Мурамаса"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/muramasa"
+				}
+			},
+			{
+				"when": [
+					"Bayonet",
+					"Штык-нож"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bayonet"
+				}
+			},
+			{
+				"when": [
+					"Bowie Knife",
+					"Нож боуи"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/bowie_knife"
+				}
+			},
+			{
+				"when": [
+					"Karambit",
+					"Керамбит"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/karambit"
+				}
+			},
+			{
+				"when": [
+					"Kitchen Knife",
+					"Кухонный нож"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/kitchen_knife"
+				}
+			},
+			{
+				"when": [
+					"Surgical Knife",
+					"Скальпель"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/surgical_knife"
+				}
+			},
+			{
+				"when": [
+					"Your Eternal Reward",
+					"Вечный покой"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/your_eternal_reward"
+				}
+			},
+			{
+				"when": [
+					"Ladle",
+					"Черпак"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/ladle"
+				}
+			},
+			{
+				"when": [
+					"Lead Pipe",
+					"Кусок трубы"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/lead_pipe"
+				}
+			},
+			{
+				"when": [
+					"Machete",
+					"Мачете"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/machete"
+				}
+			},
+			{
+				"when": [
+					"Mantis Blades",
+					"Клинки богомола"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/mantis_blades"
+				}
+			},
+			{
+				"when": [
+					"Pirate Hook",
+					"Пиратский крюк"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/pirate_hook"
+				}
+			},
+			{
+				"when": [
+					"Plastic Knife",
+					"Пластиковый нож"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/plastic_knife"
+				}
+			},
+			{
+				"when": [
+					"Pufferfist",
+					"Фугулак"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/pufferfist"
+				}
+			},
+			{
+				"when": [
+					"Rapire",
+					"Рапира"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/rapire"
+				}
+			},
+			{
+				"when": [
+					"Rolling Pin",
+					"Скалка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/rolling_pin"
+				}
+			},
+			{
+				"when": [
+					"Cutlass",
+					"Абордажная сабля"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/cutlass"
+				}
+			},
+			{
+				"when": [
+					"Salmon",
+					"Лосось"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/salmon"
+				}
+			},
+			{
+				"when": [
+					"Sawblade",
+					"Пиломеч"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/sawblade"
+				}
+			},
+			{
+				"when": [
+					"Exotic Scimitar",
+					"Диковинный скимитар"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/exotic_scimitar"
+				}
+			},
+			{
+				"when": [
+					"Scimitar",
+					"Скимитар"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/scimitar"
+				}
+			},
+			{
+				"when": [
+					"Tempest Knife",
+					"Нож бури"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/tempest_knife"
+				}
+			},
+			{
+				"when": [
+					"Violin Bow",
+					"Смычок"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/violin_bow"
+				}
+			},
+			{
+				"when": [
+					"Whip",
+					"Хлыст"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/whip"
+				}
+			},
+			{
+				"when": [
+					"Tiger Paw",
+					"Тигровая лапа"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/tiger_paw"
+				}
+			},
+			{
+				"when": [
+					"Pipe Wrench",
+					"Разводной ключ"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/pipe_wrench"
+				}
+			},
+			{
+				"when": [
+					"Southern Hospitality",
+					"Южное гостеприимство"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/southern_hospitality"
+				}
+			},
+			{
+				"when": [
+					"Zweihander",
+					"Цвайхендер"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/zweihander"
+				}
+			},
+			{
+				"when": [
+					"Conscientious Objector",
+					"Идейный уклонист"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/conscientious_objector"
+				}
+			},
+			{
+				"when": [
+					"Eviction Notice",
+					"С вещами на выход"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/eviction_notice"
+				}
+			},
+			{
+				"when": [
+					"Claw Fist",
+					"Коготь"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/claw_fist"
+				}
+			},
+			{
+				"when": [
+					"Glass Shard",
+					"Осколок стекла"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/weapons/glass_shard"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/stone_sword"
+		}
+	}
+}

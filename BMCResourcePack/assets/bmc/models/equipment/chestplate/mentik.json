@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/chestplate/mentik",
+    "particle": "bmc:equipment/chestplate/mentik"
+  }
+}

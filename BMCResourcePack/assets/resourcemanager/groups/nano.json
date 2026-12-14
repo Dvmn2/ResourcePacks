@@ -1,0 +1,10 @@
+{
+  "name": "Nano",
+  "icon": "resourcemanager:nano_chestplate",
+  "items": [
+    "resourcemanager:nano_boots",
+    "resourcemanager:nano_chestplate",
+    "resourcemanager:nano_helmet",
+    "resourcemanager:nano_leggings"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Adjika",
+					"Аджика"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/adjika"
+				}
+			},
+			{
+				"when": [
+					"Banana",
+					"Банан"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/banana"
+				}
+			},
+			{
+				"when": [
+					"Candy Apple",
+					"Карамельное Яблоко"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/candy_apple"
+				}
+			},
+			{
+				"when": [
+					"Honey Candy Apple",
+					"Медовое Яблоко"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/honey_candy_apple"
+				}
+			},
+			{
+				"when": [
+					"Pickled Tomatoes",
+					"Маринованные помидоры"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/pickled_tomatoes"
+				}
+			},
+			{
+				"when": [
+					"Tomato",
+					"Помидор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/food/tomato"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/apple"
+		}
+	}
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "bmc:custom_model_data/leather_horse_armor/electric_guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/leather_horse_armor/firebird_overlay",
+    "layer1": "bmc:custom_model_data/leather_horse_armor/firebird",
+    "particle": "bmc:custom_model_data/leather_horse_armor/firebird_overlay"
+  }
+}

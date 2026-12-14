@@ -1,0 +1,16 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/hats/cigar_item",
+    "particle": "bmc:custom_model_data/hats/cigar_item"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        0,
+        0.1
+      ]
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Battle Hammer",
+					"Боевой молот"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/iron_battle_hammer"
+				}
+			},
+			{
+				"when": [
+					"Spear",
+					"Копьё"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/iron_spear"
+				}
+			},
+			{
+				"when": [
+					"Halberd",
+					"Алебарда"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/iron_halberd"
+				}
+			},
+			{
+				"when": [
+					"Axeblade",
+					"Меч-секира"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/axeblade"
+				}
+			},
+			{
+				"when": [
+					"Axe Of Thousand Metals",
+					"Топор тысячи металлов"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/axe_of_thousand_metals"
+				}
+			},
+			{
+				"when": [
+					"Battle Axe",
+					"Боевой топор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/battle_axe"
+				}
+			},
+			{
+				"when": [
+					"Chainsaw",
+					"Бензопила"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/chainsaw"
+				}
+			},
+			{
+				"when": [
+					"Crash Axe",
+					"Аварийный топор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/crash_axe"
+				}
+			},
+			{
+				"when": [
+					"Fire Axe",
+					"Пожарный топор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/fire_axe"
+				}
+			},
+			{
+				"when": [
+					"Fortune Spear",
+					"Копьё удачи"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/fortune_spear"
+				}
+			},
+			{
+				"when": [
+					"Whisper Of Death",
+					"Шёпот смерти"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/whisper_of_death"
+				}
+			},
+			{
+				"when": [
+					"4 Non Blondes Guitar",
+					"Гитара не для блондинов"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/4_non_blondes"
+				}
+			},
+			{
+				"when": [
+					"Acoustic Guitar",
+					"Акустическая гитара"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/acoustic_guitar"
+				}
+			},
+			{
+				"when": [
+					"Balalaika",
+					"Балалайка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/balalaika"
+				}
+			},
+			{
+				"when": [
+					"Banjo",
+					"Банджо"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/banjo"
+				}
+			},
+			{
+				"when": [
+					"Big Balalayka",
+					"Большая балалайка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/big_balalaika"
+				}
+			},
+			{
+				"when": [
+					"Classical Guitar",
+					"Классическая гитара"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/classical_guitar"
+				}
+			},
+			{
+				"when": [
+					"Curie Electric Guitar",
+					"Электрогитара Curie"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/curie"
+				}
+			},
+			{
+				"when": [
+					"Dean ML Electric Guitar",
+					"Электрогитара Dean ML"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/dean_ml"
+				}
+			},
+			{
+				"when": [
+					"The True Axe Electric Guitar",
+					"Электрогитара The True Axe"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/the_true_axe"
+				}
+			},
+			{
+				"when": [
+					"Ural Electric Guitar",
+					"Электрогитара Урал"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/ural"
+				}
+			},
+			{
+				"when": [
+					"Headtaker",
+					"Головорез"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/headtaker"
+				}
+			},
+			{
+				"when": [
+					"Highland Axe",
+					"Топор горца"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/highland_axe"
+				}
+			},
+			{
+				"when": [
+					"Infested Spear",
+					"Заражённое копьё"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/infested_spear"
+				}
+			},
+			{
+				"when": [
+					"Lollichop",
+					"Кледенец"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/lollichop"
+				}
+			},
+			{
+				"when": [
+					"Poleaxe",
+					"Секира"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/poleaxe"
+				}
+			},
+			{
+				"when": [
+					"Amputator",
+					"Ампутатор"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/amputator"
+				}
+			},
+			{
+				"when": [
+					"Bonesaw",
+					"Медицинская пила"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/bonesaw"
+				}
+			},
+			{
+				"when": [
+					"Jigsaw",
+					"Лобзик"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/jigsaw"
+				}
+			},
+			{
+				"when": [
+					"Saw",
+					"Пила"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/saw"
+				}
+			},
+			{
+				"when": [
+					"Bone Scythe",
+					"Костяная коса"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/bone_scythe"
+				}
+			},
+			{
+				"when": [
+					"Harvest Scythe",
+					"Жатвенная коса"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/harvest_scythe"
+				}
+			},
+			{
+				"when": [
+					"Scythe",
+					"Коса"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/scythe"
+				}
+			},
+			{
+				"when": [
+					"Whirlwind",
+					"Вихрь"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/whirlwind"
+				}
+			},
+			{
+				"when": [
+					"Ubersaw",
+					"Убер-пила"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/ubersaw"
+				}
+			},
+			{
+				"when": [
+					"Vita-Saw",
+					"Вита-пила"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/vita_saw"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/iron_axe"
+		}
+	}
+}

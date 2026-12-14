@@ -1,0 +1,2317 @@
+{
+	"oversized_in_gui": true,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Grenade Launcher",
+					"Гранатомёт"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/granade_launcher_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/granade_launcher_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/granade_launcher_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/granade_launcher_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/granade_launcher_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/granade_launcher"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Scattergun",
+					"Обрез Разведчика"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/scout_scat_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/scout_scat_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/scout_scat_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/scout_scat_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/scout_scat_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/scout_scat"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Rocket Jumper",
+					"Тренировочный ракетомёт"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_jumper_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_jumper_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/rocket_jumper_pulling"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/rocket_jumper_pulling"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_jumper_pulling"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/rocket_jumper"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Rocket Launcher",
+					"Ракетомёт"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_launcher_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_launcher_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/rocket_launcher_pulling"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/rocket_launcher_pulling"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/rocket_launcher_pulling"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/rocket_launcher"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Shotgun",
+					"Дробовик"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shotgun_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shotgun_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/shotgun_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/shotgun_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/shotgun_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/shotgun"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Medieval Crossbow",
+					"Средневековый арбалет"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/arbal_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/arbal_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/arbal_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/arbal_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/arbal_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/arbal"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Crusaders Crossbow",
+					"Арбалет крестоносца"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/crussbow_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/crussbow_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/crussbow_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/crussbow_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/crussbow_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/crussbow"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Beggar's Bazooka",
+					"Базука бродяги"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/beggars_bazooka_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/beggars_bazooka_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/beggars_bazooka_pulling"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/beggars_bazooka_pulling"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/beggars_bazooka_pulling"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/beggars_bazooka"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Combat Shotgun",
+					"Боевой дробовик"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/battle_shot_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/battle_shot_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/battle_shot_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/battle_shot_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/battle_shot_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/battle_shot"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"KS-23",
+					"КС-23"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/cs23_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/cs23_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/cs23_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/cs23_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/cs23_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/cs23"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Double Barrel",
+					"Двустволка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/db_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/db_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/db_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/db_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/db_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/db"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Frontier Justice",
+					"Самосуд"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/frontier_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/frontier_charge_fw"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/frontier_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/frontier_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/frontier_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/frontier"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Sawed-Off",
+					"Обрез"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sawed_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sawed_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/sawed_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/sawed_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sawed_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/sawed"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Tactical Shotgun",
+					"Тактический дробовик"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/spas_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/spas_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/spas_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/spas_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/spas_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/spas"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Trench Gun",
+					"Траншейное ружьё"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trench_gun_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trench_gun_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/trench_gun_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/trench_gun_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trench_gun_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/trench_gun"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Winchester",
+					"Винчестер"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/winchester_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/winchester_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/winchester_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/winchester_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/winchester_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/winchester"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Flare Gun",
+					"Сигнальная ракетница"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flare_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flare_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/flare_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/flare_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/flare_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/flare"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Bazaar Bargain",
+					"Базарная безделушка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/bazaar_bargain_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/bazaar_bargain_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/bazaar_bargain_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/bazaar_bargain_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/bazaar_bargain_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/bazaar_bargain"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Laser Musket",
+					"Лазерный мушкет"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_musket_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_musket_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/laser_musket_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/laser_musket_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/laser_musket_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/laser_musket"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Musket",
+					"Мушкет"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/musket_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/musket_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/musket_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/musket_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/musket_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/musket"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Loch-n-Load",
+					"Подкидыш"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lochnload_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lochnload_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/lochnload_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/lochnload_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/lochnload_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/lochnload"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Faustpatrone",
+					"Фаустпатрон"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/panzerfaust_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/panzerfaust_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/panzerfaust_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/panzerfaust_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/panzerfaust_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/panzerfaust"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Black Box",
+					"Чёрный ящик"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/black_box_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/black_box_charge_loaded"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/black_box_pulling"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/black_box_pulling"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/black_box_pulling"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/black_box"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Original",
+					"Прародитель"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quake_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quake_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/quake_pulling"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/quake_pulling"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/quake_pulling"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/quake"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Mauser Rifle",
+					"Винтовка Маузера"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser98_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser98_arrow"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/mauser98_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/mauser98_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mauser98_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/mauser98"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Mosin Rifle",
+					"Винтовка Мосина"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mosin_arrow"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mosin_firework"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/mosin_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/mosin_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/mosin_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/mosin"
+						}
+					}
+				}
+			},
+			{
+				"when": "HK G36",
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/classic_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/classic_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/classic_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/classic_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/classic_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/classic"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Sniper Rifle",
+					"Снайперская винтовка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sniper_rifle_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sniper_rifle_charge_fire"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/sniper_rifle_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/sniper_rifle_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/sniper_rifle_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/sniper_rifle"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Heavy Duty",
+					"Тяжёлая ноша"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/svk_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/svk_charge_firework"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/svk_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/svk_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/svk_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/svk"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"AWPer Hand",
+					"Слонобой"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/awped_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/awped_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/awped_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/awped_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/awped_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/awped"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"VSS Vintorez",
+					"Винторез"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/vss_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/vss_charge_firework"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/vss_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/vss_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/vss_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/vss"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"44-special",
+					"44-ый специальный"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/38sp_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/38sp_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/38sp_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/38sp_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/38sp_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/38sp"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Ambassador",
+					"Амбассадор"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ambas_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ambas_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/ambas_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/ambas_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/ambas_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/ambas"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Colt 1851",
+					"Кольт 1851"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/coltrev_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/coltrev_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/coltrev_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/coltrev_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/coltrev_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/coltrev"
+						}
+					}
+				}
+			},
+			{
+				"when": "Tool Gun",
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gm_toolgun_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gm_toolgun_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/gm_toolgun"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/gm_toolgun"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/gm_toolgun"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/gm_toolgun"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Revolver",
+					"Револьвер"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnum_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnum_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/magnum_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/magnum_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/magnum_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/magnum"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Nagant M1895",
+					"Наган"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/nagan_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/nagan_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/nagan_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/nagan_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/nagan_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/nagan"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Ol' Sheriff",
+					"Старый шериф"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/olsheriff_charge"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/olsheriff_charge"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/olsheriff_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/olsheriff_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/olsheriff_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/olsheriff"
+						}
+					}
+				}
+			},
+			{
+				"when": [
+					"Tranquilizer",
+					"Транквилизатор"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:charge_type",
+					"cases": [
+						{
+							"when": "arrow",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trank_charged"
+							}
+						},
+						{
+							"when": "rocket",
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trank_charged"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:condition",
+						"property": "minecraft:using_item",
+						"on_true": {
+							"type": "minecraft:range_dispatch",
+							"property": "minecraft:crossbow/pull",
+							"entries": [
+								{
+									"threshold": 0.58,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/trank_pulling_1"
+									}
+								},
+								{
+									"threshold": 1,
+									"model": {
+										"type": "minecraft:model",
+										"model": "bmc:custom_model_data/weapons/trank_pulling_2"
+									}
+								}
+							],
+							"fallback": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/weapons/trank_pulling_0"
+							}
+						},
+						"on_false": {
+							"type": "minecraft:model",
+							"model": "bmc:custom_model_data/weapons/trank"
+						}
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:select",
+			"property": "minecraft:charge_type",
+			"cases": [
+				{
+					"when": "arrow",
+					"model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/crossbow_arrow"
+					}
+				},
+				{
+					"when": "rocket",
+					"model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/crossbow_firework"
+					}
+				}
+			],
+			"fallback": {
+				"type": "minecraft:condition",
+				"property": "minecraft:using_item",
+				"on_true": {
+					"type": "minecraft:range_dispatch",
+					"property": "minecraft:crossbow/pull",
+					"entries": [
+						{
+							"threshold": 0.58,
+							"model": {
+								"type": "minecraft:model",
+								"model": "minecraft:item/crossbow_pulling_1"
+							}
+						},
+						{
+							"threshold": 1,
+							"model": {
+								"type": "minecraft:model",
+								"model": "minecraft:item/crossbow_pulling_2"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/crossbow_pulling_0"
+					}
+				},
+				"on_false": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/crossbow"
+				}
+			}
+		}
+	}
+}

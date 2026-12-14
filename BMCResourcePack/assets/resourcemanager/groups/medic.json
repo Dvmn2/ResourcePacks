@@ -1,0 +1,9 @@
+{
+  "name": "Medic",
+  "icon": "resourcemanager:medic_layer_1",
+  "items": [
+    "resourcemanager:medic_hat",
+    "resourcemanager:medic_layer_1",
+    "resourcemanager:medic_layer_2"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/leggings/hunter_vest",
+    "particle": "bmc:equipment/leggings/hunter_vest"
+  }
+}

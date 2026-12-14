@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/boots/cloth_block_armor_winter_heat_down",
+    "particle": "bmc:equipment/boots/cloth_block_armor_winter_heat_down"
+  }
+}

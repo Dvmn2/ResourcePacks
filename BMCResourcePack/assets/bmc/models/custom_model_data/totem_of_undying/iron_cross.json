@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/totem_of_undying/iron_cross",
+    "particle": "bmc:custom_model_data/totem_of_undying/iron_cross"
+  }
+}

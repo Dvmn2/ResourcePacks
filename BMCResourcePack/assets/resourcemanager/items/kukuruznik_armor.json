@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:broken",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "bmc:equipment/elytra/kukuruznik"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "bmc:equipment/elytra/kukuruznik_broken"
+    }
+  }
+}

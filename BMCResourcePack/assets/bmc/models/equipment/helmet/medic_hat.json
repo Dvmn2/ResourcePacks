@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/helmet/medic_hat",
+    "particle": "bmc:equipment/helmet/medic_hat"
+  }
+}

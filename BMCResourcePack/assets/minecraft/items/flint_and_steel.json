@@ -1,0 +1,102 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": [
+					"Matches",
+					"Спички"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/matches"
+				}
+			},
+			{
+				"when": [
+					"Petrol Canister",
+					"Канистра с бензином"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/petrol_canister"
+				}
+			},
+			{
+				"when": [
+					"Cheap Lighter",
+					"Дешёвая зажигалка"
+				],
+				"model": {
+					"type": "minecraft:model",
+					"model": "bmc:custom_model_data/tools/cheap_lighter"
+				}
+			},
+			{
+				"when": [
+					"Golden Lighter",
+					"Золотая зажигалка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/tools/golden_lighter"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/tools/golden_lighter_left_hand"
+					}
+				}
+			},
+			{
+				"when": [
+					"Lighter",
+					"Зажигалка"
+				],
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:display_context",
+					"cases": [
+						{
+							"when": [
+								"firstperson_righthand",
+								"thirdperson_righthand",
+								"gui",
+								"head",
+								"ground",
+								"fixed"
+							],
+							"model": {
+								"type": "minecraft:model",
+								"model": "bmc:custom_model_data/tools/lighter"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "bmc:custom_model_data/tools/lighter_left_hand"
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/flint_and_steel"
+		}
+	}
+}
