@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/nano_helmet",
-    "particle": "armor:item/nano_helmet"
-  }
-}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/historical/kiltbl",
+    "particle": "bmc:equipment/historical/kiltbl"
+  }
+}

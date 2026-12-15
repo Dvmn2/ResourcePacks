@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/smoking/pack_of_cigarettes_item_open_back",
+    "particle": "bmc:custom_model_data/smoking/pack_of_cigarettes_item_open_back"
+  }
+}

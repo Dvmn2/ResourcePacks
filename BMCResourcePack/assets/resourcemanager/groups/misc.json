@@ -1,0 +1,11 @@
+{
+  "name": "Misc",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:shulker_box",
+    "custom_model_data": "Present"
+  },
+  "items": [
+    "bmc:custom_model_data/misc/*"
+  ]
+}

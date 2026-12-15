@@ -11,7 +11,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/skateboard"
+					"model": "bmc:custom_model_data/sport/skateboard"
 				}
 			},
 			{
@@ -21,7 +21,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/cruiser"
+					"model": "bmc:custom_model_data/sport/cruiser"
 				}
 			},
 			{
@@ -31,7 +31,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/longboard"
+					"model": "bmc:custom_model_data/sport/longboard"
 				}
 			},
 			{
@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/trashed_skateboard"
+					"model": "bmc:custom_model_data/sport/trashed_skateboard"
 				}
 			},
 			{
@@ -66,18 +66,18 @@
 								"keybind": "key.use",
 								"on_true": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/stick/scooter_using"
+									"model": "bmc:custom_model_data/sport/scooter_using"
 								},
 								"on_false": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/stick/scooter"
+									"model": "bmc:custom_model_data/sport/scooter"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/stick/scooter"
+						"model": "bmc:custom_model_data/sport/scooter"
 					}
 				}
 			},
@@ -88,7 +88,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/crutch"
+					"model": "bmc:custom_model_data/accessories/crutch"
 				}
 			},
 			{
@@ -98,7 +98,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/double_bass"
+					"model": "bmc:custom_model_data/music/instruments/double_bass"
 				}
 			},
 			{
@@ -108,7 +108,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/drumstick"
+					"model": "bmc:custom_model_data/music/instruments/drumstick"
 				}
 			},
 			{
@@ -118,7 +118,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/hobbyhorse"
+					"model": "bmc:custom_model_data/sport/hobbyhorse"
 				}
 			},
 			{
@@ -128,7 +128,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/old_umbrella"
+					"model": "bmc:custom_model_data/accessories/old_umbrella"
 				}
 			},
 			{
@@ -138,7 +138,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/pirate_bipod"
+					"model": "bmc:custom_model_data/accessories/pirate_bipod"
 				}
 			},
 			{
@@ -148,7 +148,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/rolled_up_old_umbrella"
+					"model": "bmc:custom_model_data/accessories/rolled_up_old_umbrella"
 				}
 			},
 			{
@@ -158,7 +158,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/rolled_up_umbrella"
+					"model": "bmc:custom_model_data/accessories/rolled_up_umbrella"
 				}
 			},
 			{
@@ -168,7 +168,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/skeleton_hobbyhorse"
+					"model": "bmc:custom_model_data/sport/skeleton_hobbyhorse"
 				}
 			},
 			{
@@ -178,7 +178,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/skull_walking_cane"
+					"model": "bmc:custom_model_data/accessories/skull_walking_cane"
 				}
 			},
 			{
@@ -188,7 +188,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/tropical_umbrella"
+					"model": "bmc:custom_model_data/accessories/tropical_umbrella"
 				}
 			},
 			{
@@ -198,7 +198,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/umbrella"
+					"model": "bmc:custom_model_data/accessories/umbrella"
 				}
 			},
 			{
@@ -208,7 +208,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/violin"
+					"model": "bmc:custom_model_data/music/instruments/violin"
 				}
 			},
 			{
@@ -218,7 +218,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/walking_cane"
+					"model": "bmc:custom_model_data/accessories/walking_cane"
 				}
 			},
 			{
@@ -228,7 +228,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/stick/zombie_hobbyhorse"
+					"model": "bmc:custom_model_data/sport/zombie_hobbyhorse"
 				}
 			}
 		],

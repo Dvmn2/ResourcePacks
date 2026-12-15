@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/casual/cloth_block_armor_scout_jacket",
+    "particle": "bmc:equipment/casual/cloth_block_armor_scout_jacket"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "iron"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:casual/cloth_block_armor_august_pants"
+      }
+    ]
+  }
+}

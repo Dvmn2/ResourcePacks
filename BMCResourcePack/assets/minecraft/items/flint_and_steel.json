@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/matches"
+					"model": "bmc:custom_model_data/smoking/matches"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/cheap_lighter"
+					"model": "bmc:custom_model_data/smoking/cheap_lighter"
 				}
 			},
 			{
@@ -53,13 +53,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/tools/golden_lighter"
+								"model": "bmc:custom_model_data/smoking/golden_lighter"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/golden_lighter_left_hand"
+						"model": "bmc:custom_model_data/smoking/golden_lighter_left_hand"
 					}
 				}
 			},
@@ -83,13 +83,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/tools/lighter"
+								"model": "bmc:custom_model_data/smoking/lighter"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/lighter_left_hand"
+						"model": "bmc:custom_model_data/smoking/lighter_left_hand"
 					}
 				}
 			}

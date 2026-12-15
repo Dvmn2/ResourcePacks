@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/engineer_cap_icon_robo",
-    "particle": "armor:item/engineer_cap_icon_robo"
-  }
-}

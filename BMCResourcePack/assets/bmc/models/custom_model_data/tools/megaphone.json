@@ -1,5 +1,5 @@
 {
-  "parent": "bmc:custom_model_data/tools/goat_horn",
+  "parent": "bmc:custom_model_data/music/instruments/goat_horn",
   "textures": {
     "layer0": "bmc:custom_model_data/tools/megaphone",
     "particle": "bmc:custom_model_data/tools/megaphone"

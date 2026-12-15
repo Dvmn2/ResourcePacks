@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/western/cowboy_boots",
+    "particle": "bmc:equipment/western/cowboy_boots"
+  }
+}

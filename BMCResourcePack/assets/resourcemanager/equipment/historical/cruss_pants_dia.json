@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "diamond"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:historical/cruss_pants_dia"
+      }
+    ]
+  }
+}

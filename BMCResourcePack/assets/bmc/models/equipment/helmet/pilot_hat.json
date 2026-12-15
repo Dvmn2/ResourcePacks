@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/helmet/pilot_hat",
-    "layer1": "bmc:equipment/helmet/pilot_hat_overlay",
-    "particle": "bmc:equipment/helmet/pilot_hat"
-  }
-}

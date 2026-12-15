@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/music/discs/lullaby_medallion_chirp",
+    "particle": "bmc:custom_model_data/music/discs/lullaby_medallion_chirp"
+  }
+}

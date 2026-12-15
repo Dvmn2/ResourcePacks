@@ -1,8 +1,0 @@
-{
-  "parent": "ksepsp:item/9_0/other/leather_horse_armor/electric_guitar",
-  "textures": {
-    "layer0": "ksepsp:item/star_overlay",
-    "layer1": "ksepsp:item/star",
-    "particle": "ksepsp:item/star_overlay"
-  }
-}

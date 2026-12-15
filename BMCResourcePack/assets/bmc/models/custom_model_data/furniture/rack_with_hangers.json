@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/furniture/rack_with_hangers",
+    "particle": "bmc:custom_model_data/furniture/rack_with_hangers"
+  }
+}

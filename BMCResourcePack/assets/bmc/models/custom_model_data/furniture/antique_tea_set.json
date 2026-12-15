@@ -4,8 +4,8 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/potions/antique_teapot",
-		"particle": "bmc:custom_model_data/potions/antique_teapot"
+		"0": "bmc:custom_model_data/drinks/antique_teapot",
+		"particle": "bmc:custom_model_data/drinks/antique_teapot"
 	},
 	"elements": [
 		{

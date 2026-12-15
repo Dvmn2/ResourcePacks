@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/nether_wart/ground_coffee"
+					"model": "bmc:custom_model_data/food/ground_coffee"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/nether_wart/teabag"
+					"model": "bmc:custom_model_data/food/teabag"
 				}
 			}
 		],

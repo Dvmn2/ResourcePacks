@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/furniture/passage_in_brick_wall",
+    "particle": "bmc:custom_model_data/furniture/passage_in_brick_wall"
+  }
+}

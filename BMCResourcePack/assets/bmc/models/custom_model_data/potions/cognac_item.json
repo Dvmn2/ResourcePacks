@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/potions/transparent",
-    "layer1": "bmc:custom_model_data/potions/cognac",
-    "particle": "bmc:custom_model_data/potions/transparent"
-  }
-}

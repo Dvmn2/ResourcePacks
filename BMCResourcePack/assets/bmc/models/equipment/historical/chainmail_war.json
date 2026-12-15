@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/historical/chainmail_war",
+    "particle": "bmc:equipment/historical/chainmail_war"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/pills",
-    "layer1": "ksepsp:item/transparent",
-    "particle": "ksepsp:item/pills"
-  }
-}

@@ -1,0 +1,11 @@
+{
+  "name": "Ammo",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:arrow",
+    "custom_model_data": "Rifle Cartridge"
+  },
+  "items": [
+    "bmc:custom_model_data/ammo/*"
+  ]
+}

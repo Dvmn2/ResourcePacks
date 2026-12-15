@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/western/chaps_icon_ar",
+    "particle": "bmc:equipment/western/chaps_icon_ar"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/bags/wallet_item_open_back",
+    "particle": "bmc:custom_model_data/bags/wallet_item_open_back"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        0,
+        -5
+      ]
+    }
+  }
+}

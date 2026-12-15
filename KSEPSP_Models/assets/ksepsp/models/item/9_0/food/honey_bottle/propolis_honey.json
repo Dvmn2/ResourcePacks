@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/propolis_honey",
-    "particle": "ksepsp:item/propolis_honey"
-  }
-}

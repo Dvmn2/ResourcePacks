@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/bullet_and_gunpowder"
+					"model": "bmc:custom_model_data/ammo/bullet_and_gunpowder"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/cartridge"
+					"model": "bmc:custom_model_data/ammo/cartridge"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/paper_cartridge"
+					"model": "bmc:custom_model_data/ammo/paper_cartridge"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/flamethrower_fuel"
+					"model": "bmc:custom_model_data/ammo/flamethrower_fuel"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/fusion_cell"
+					"model": "bmc:custom_model_data/ammo/fusion_cell"
 				}
 			},
 			{
@@ -60,7 +60,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/nail"
+					"model": "bmc:custom_model_data/ammo/nail"
 				}
 			},
 			{
@@ -70,7 +70,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/pipe_grenade"
+					"model": "bmc:custom_model_data/ammo/pipe_grenade"
 				}
 			},
 			{
@@ -80,7 +80,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/rifle_cartridge"
+					"model": "bmc:custom_model_data/ammo/rifle_cartridge"
 				}
 			},
 			{
@@ -90,7 +90,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/shotgun_shell"
+					"model": "bmc:custom_model_data/ammo/shotgun_shell"
 				}
 			},
 			{
@@ -100,7 +100,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/arrow/salt"
+					"model": "bmc:custom_model_data/ammo/salt"
 				}
 			}
 		],

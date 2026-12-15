@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/anklave_boots",
-    "particle": "armor:item/anklave_boots"
-  }
-}

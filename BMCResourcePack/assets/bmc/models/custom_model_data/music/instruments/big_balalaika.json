@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/music/instruments/guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/music/instruments/big_balalaika",
+    "particle": "bmc:custom_model_data/music/instruments/big_balalaika"
+  }
+}

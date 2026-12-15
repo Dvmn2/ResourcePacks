@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/scifi/engineer_cap_icon_robo",
+    "particle": "bmc:equipment/scifi/engineer_cap_icon_robo"
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/cruss_pants_nth",
-    "particle": "bmc:equipment/leggings/cruss_pants_nth"
-  }
-}

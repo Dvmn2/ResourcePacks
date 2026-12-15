@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/cd_mall",
-    "particle": "ksepsp:item/cd_mall"
-  }
-}

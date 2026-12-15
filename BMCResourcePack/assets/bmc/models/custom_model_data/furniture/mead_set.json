@@ -7,7 +7,7 @@
   ],
   "textures": {
     "1": "bmc:custom_model_data/furniture/beer_set",
-    "2": "bmc:custom_model_data/potions/glass_of_beer_on_table",
+    "2": "bmc:custom_model_data/drinks/glass_of_beer_on_table",
     "particle": "bmc:custom_model_data/furniture/beer_set"
   },
   "elements": [

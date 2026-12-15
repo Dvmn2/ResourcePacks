@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/uniforms/old_soldier_jacketl",
+    "layer1": "bmc:equipment/uniforms/old_soldier_jacketl_overlay",
+    "particle": "bmc:equipment/uniforms/old_soldier_jacketl"
+  }
+}

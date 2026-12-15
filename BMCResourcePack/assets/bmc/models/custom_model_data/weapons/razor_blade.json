@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/weapons/razor_blade",
+    "particle": "bmc:custom_model_data/weapons/razor_blade"
+  }
+}

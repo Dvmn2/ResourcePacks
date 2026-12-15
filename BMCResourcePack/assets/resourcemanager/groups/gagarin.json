@@ -1,9 +1,0 @@
-{
-  "name": "Gagarin",
-  "icon": "resourcemanager:gagarin_chest",
-  "items": [
-    "resourcemanager:gagarin_boots",
-    "resourcemanager:gagarin_chest",
-    "resourcemanager:gagarin_pants"
-  ]
-}

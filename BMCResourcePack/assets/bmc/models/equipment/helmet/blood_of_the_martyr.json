@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/helmet/blood_of_the_martyr",
-    "particle": "bmc:equipment/helmet/blood_of_the_martyr"
-  }
-}

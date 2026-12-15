@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/pumpkin_seeds",
-    "particle": "ksepsp:item/pumpkin_seeds"
-  }
-}

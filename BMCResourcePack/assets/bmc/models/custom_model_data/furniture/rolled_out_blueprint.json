@@ -4,8 +4,8 @@
 		48
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/written_book/blueprint",
-		"particle": "bmc:custom_model_data/written_book/blueprint"
+		"0": "bmc:custom_model_data/documents/blueprint",
+		"particle": "bmc:custom_model_data/documents/blueprint"
 	},
 	"elements": [
 		{

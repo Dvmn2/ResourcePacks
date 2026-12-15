@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/sniper_jacketl",
-    "layer1": "bmc:equipment/leggings/sniper_jacketl_overlay",
-    "particle": "bmc:equipment/leggings/sniper_jacketl"
-  }
-}

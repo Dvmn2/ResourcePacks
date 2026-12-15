@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/source_models/1xhand",
+  "textures": {
+    "layer0": "bmc:custom_model_data/accessories/golden_guitar_pick",
+    "particle": "bmc:custom_model_data/accessories/golden_guitar_pick"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Books",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:writable_book",
+    "custom_model_data": "Grimoire"
+  },
+  "items": [
+    "bmc:custom_model_data/books/*"
+  ]
+}

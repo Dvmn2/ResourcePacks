@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "bmc:custom_model_data/potions/jarate_on_table",
-		"1": "bmc:custom_model_data/potions/cocktail",
-		"particle": "bmc:custom_model_data/potions/jarate_on_table"
+		"0": "bmc:custom_model_data/drinks/jarate_on_table",
+		"1": "bmc:custom_model_data/drinks/cocktail",
+		"particle": "bmc:custom_model_data/drinks/jarate_on_table"
 	},
 	"elements": [
 		{

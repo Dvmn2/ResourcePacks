@@ -1,7 +1,0 @@
-{
-  "parent": "bmc:custom_model_data/tools/goat_horn",
-  "textures": {
-    "layer0": "bmc:custom_model_data/tools/battalion_backup",
-    "particle": "bmc:custom_model_data/tools/battalion_backup"
-  }
-}

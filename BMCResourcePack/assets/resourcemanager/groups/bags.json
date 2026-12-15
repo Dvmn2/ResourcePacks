@@ -1,0 +1,11 @@
+{
+  "name": "Bags",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:bundle",
+    "custom_model_data": "Backpack"
+  },
+  "items": [
+    "bmc:custom_model_data/bags/*"
+  ]
+}

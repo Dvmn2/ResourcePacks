@@ -1,0 +1,11 @@
+{
+  "name": "Music",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:music_disc_11",
+    "custom_model_data": "CD"
+  },
+  "items": [
+    "bmc:custom_model_data/music/*"
+  ]
+}

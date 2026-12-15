@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/ammo_box"
+					"model": "bmc:custom_model_data/ammo/ammo_box"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/small_ammo_box"
+					"model": "bmc:custom_model_data/ammo/small_ammo_box"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/briefcase"
+					"model": "bmc:custom_model_data/bags/briefcase"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/case"
+					"model": "bmc:custom_model_data/bags/case"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/diplomat"
+					"model": "bmc:custom_model_data/bags/diplomat"
 				}
 			},
 			{
@@ -60,7 +60,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/metal_case"
+					"model": "bmc:custom_model_data/bags/metal_case"
 				}
 			},
 			{
@@ -70,7 +70,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/suitcase"
+					"model": "bmc:custom_model_data/bags/suitcase"
 				}
 			},
 			{
@@ -80,7 +80,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/handbag"
+					"model": "bmc:custom_model_data/bags/handbag"
 				}
 			},
 			{
@@ -90,7 +90,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/hiking_backpack"
+					"model": "bmc:custom_model_data/bags/hiking_backpack"
 				}
 			},
 			{
@@ -111,13 +111,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/shulker_box/sport_bag"
+								"model": "bmc:custom_model_data/bags/sport_bag"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/shulker_box/sport_bag_left_hand"
+						"model": "bmc:custom_model_data/bags/sport_bag_left_hand"
 					}
 				}
 			},
@@ -128,7 +128,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/big_present"
+					"model": "bmc:custom_model_data/misc/big_present"
 				}
 			},
 			{
@@ -138,7 +138,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/present"
+					"model": "bmc:custom_model_data/misc/present"
 				}
 			},
 			{
@@ -148,7 +148,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/toolbox"
+					"model": "bmc:custom_model_data/tools/toolbox"
 				}
 			},
 			{
@@ -158,7 +158,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/parcel"
+					"model": "bmc:custom_model_data/bags/parcel"
 				}
 			},
 			{
@@ -168,7 +168,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/medkit"
+					"model": "bmc:custom_model_data/medicine/medkit"
 				}
 			},
 			{
@@ -178,7 +178,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/cigarette_carton"
+					"model": "bmc:custom_model_data/smoking/cigarette_carton"
 				}
 			},
 			{
@@ -188,7 +188,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/shulker_box/sport_bag_with_money"
+					"model": "bmc:custom_model_data/bags/sport_bag_with_money"
 				}
 			}
 		],

@@ -1,0 +1,11 @@
+{
+  "name": "Accessories",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:potion",
+    "custom_model_data": "Cologne"
+  },
+  "items": [
+    "bmc:custom_model_data/accessories/*"
+  ]
+}

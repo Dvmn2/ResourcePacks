@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/potions/shot_set",
-    "layer1": "bmc:custom_model_data/potions/shot_set_overlay",
-    "particle": "bmc:custom_model_data/potions/shot_set"
-  }
-}

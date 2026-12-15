@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/green_scarf",
-    "particle": "bmc:equipment/chestplate/green_scarf"
-  }
-}

@@ -4,8 +4,8 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"0": "bmc:custom_model_data/furniture/shelf",
-		"2": "bmc:custom_model_data/potions/liqueur_on_table",
-		"4": "bmc:custom_model_data/potions/rum_on_table",
+		"2": "bmc:custom_model_data/drinks/liqueur_on_table",
+		"4": "bmc:custom_model_data/drinks/rum_on_table",
 		"particle": "bmc:custom_model_data/furniture/shelf"
 	},
 	"elements": [

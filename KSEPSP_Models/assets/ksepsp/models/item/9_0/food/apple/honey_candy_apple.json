@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/honey_candy_apple",
-    "particle": "ksepsp:item/honey_candy_apple"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/helmet/ear_ring",
-    "particle": "bmc:equipment/helmet/ear_ring"
-  }
-}

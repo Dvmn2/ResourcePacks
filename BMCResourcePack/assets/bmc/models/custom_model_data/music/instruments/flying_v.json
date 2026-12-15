@@ -1,0 +1,8 @@
+{
+  "parent": "bmc:custom_model_data/music/instruments/electric_guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/music/instruments/flying_v_overlay",
+    "layer1": "bmc:custom_model_data/music/instruments/flying_v",
+    "particle": "bmc:custom_model_data/music/instruments/flying_v_overlay"
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/cloth_block_armor_august_pants",
-    "particle": "bmc:equipment/leggings/cloth_block_armor_august_pants"
-  }
-}

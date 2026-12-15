@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/smoking/golden_lighter_left_hand",
+    "particle": "bmc:custom_model_data/smoking/golden_lighter_left_hand"
+  }
+}

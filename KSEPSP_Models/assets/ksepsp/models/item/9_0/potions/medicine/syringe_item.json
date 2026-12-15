@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/syringe",
-    "layer1": "ksepsp:item/syringe_overlay",
-    "particle": "ksepsp:item/syringe"
-  }
-}

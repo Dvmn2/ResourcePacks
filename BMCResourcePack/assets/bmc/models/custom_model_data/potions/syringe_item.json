@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/potions/syringe",
-    "layer1": "bmc:custom_model_data/potions/syringe_overlay",
-    "particle": "bmc:custom_model_data/potions/syringe"
-  }
-}

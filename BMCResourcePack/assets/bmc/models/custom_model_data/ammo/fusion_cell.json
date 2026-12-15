@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bmc:custom_model_data/ammo/fusion_cell",
+    "particle": "bmc:custom_model_data/ammo/fusion_cell"
+  }
+}

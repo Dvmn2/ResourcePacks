@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/fish_cake",
-    "particle": "ksepsp:item/fish_cake"
-  }
-}

@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/razor"
+					"model": "bmc:custom_model_data/weapons/razor"
 				}
 			},
 			{
@@ -51,7 +51,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/razor_blade"
+					"model": "bmc:custom_model_data/weapons/razor_blade"
 				}
 			},
 			{
@@ -91,7 +91,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/spindle_spoon"
+					"model": "bmc:custom_model_data/music/instruments/spindle_spoon"
 				}
 			},
 			{

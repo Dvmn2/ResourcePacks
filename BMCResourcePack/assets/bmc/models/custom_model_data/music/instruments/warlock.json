@@ -1,0 +1,8 @@
+{
+  "parent": "bmc:custom_model_data/music/instruments/electric_guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/music/instruments/warlock_overlay",
+    "layer1": "bmc:custom_model_data/music/instruments/warlock",
+    "particle": "bmc:custom_model_data/music/instruments/warlock_overlay"
+  }
+}

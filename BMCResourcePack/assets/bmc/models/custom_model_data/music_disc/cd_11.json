@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/music_disc/cd_11",
-    "particle": "bmc:custom_model_data/music_disc/cd_11"
-  }
-}

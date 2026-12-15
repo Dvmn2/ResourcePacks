@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/red_mercury",
-    "particle": "ksepsp:item/red_mercury"
-  }
-}

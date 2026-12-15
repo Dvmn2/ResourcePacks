@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/scifi/gagarinl_chest",
+    "layer1": "bmc:equipment/scifi/gagarinl_chest_overlay",
+    "particle": "bmc:equipment/scifi/gagarinl_chest"
+  }
+}

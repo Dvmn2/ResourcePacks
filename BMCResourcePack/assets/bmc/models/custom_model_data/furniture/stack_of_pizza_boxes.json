@@ -4,8 +4,8 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/bundle/pizza_box",
-		"particle": "bmc:custom_model_data/bundle/pizza_box"
+		"0": "bmc:custom_model_data/food/pizza_box",
+		"particle": "bmc:custom_model_data/food/pizza_box"
 	},
 	"elements": [
 		{

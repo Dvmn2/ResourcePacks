@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/transparent",
-    "layer1": "ksepsp:item/jarate",
-    "particle": "ksepsp:item/transparent"
-  }
-}

@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "gold"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:historical/demoking_blu"
+      }
+    ]
+  }
+}

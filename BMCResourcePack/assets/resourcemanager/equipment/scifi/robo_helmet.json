@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "helmet",
+    "material": "iron"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:scifi/robo_helmet"
+      }
+    ]
+  }
+}

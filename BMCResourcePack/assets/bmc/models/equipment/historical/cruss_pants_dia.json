@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/historical/cruss_pants_dia",
+    "particle": "bmc:equipment/historical/cruss_pants_dia"
+  }
+}

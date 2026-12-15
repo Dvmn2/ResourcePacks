@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/historical/demoman_layer_1",
+    "particle": "bmc:equipment/historical/demoman_layer_1"
+  }
+}

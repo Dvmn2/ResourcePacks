@@ -11,7 +11,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/acoustic_electric_guitar",
+					"model": "bmc:custom_model_data/music/instruments/acoustic_electric_guitar",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -27,7 +27,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/bass",
+					"model": "bmc:custom_model_data/music/instruments/bass",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -43,7 +43,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/explorer",
+					"model": "bmc:custom_model_data/music/instruments/explorer",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -59,7 +59,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/firebird",
+					"model": "bmc:custom_model_data/music/instruments/firebird",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -75,7 +75,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/flying_v",
+					"model": "bmc:custom_model_data/music/instruments/flying_v",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -91,7 +91,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/headless_guitar",
+					"model": "bmc:custom_model_data/music/instruments/headless_guitar",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -107,7 +107,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/les_paul",
+					"model": "bmc:custom_model_data/music/instruments/les_paul",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -123,7 +123,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/mockingbird",
+					"model": "bmc:custom_model_data/music/instruments/mockingbird",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -139,7 +139,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/rr",
+					"model": "bmc:custom_model_data/music/instruments/rr",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -155,7 +155,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/sg",
+					"model": "bmc:custom_model_data/music/instruments/sg",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -171,7 +171,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/star",
+					"model": "bmc:custom_model_data/music/instruments/star",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -187,7 +187,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/stratocaster",
+					"model": "bmc:custom_model_data/music/instruments/stratocaster",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -203,7 +203,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/telecaster",
+					"model": "bmc:custom_model_data/music/instruments/telecaster",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -219,7 +219,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/warlock",
+					"model": "bmc:custom_model_data/music/instruments/warlock",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -235,7 +235,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/rolled_up_stained_umbrella",
+					"model": "bmc:custom_model_data/accessories/rolled_up_stained_umbrella",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -251,7 +251,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/stained_striped_umbrella",
+					"model": "bmc:custom_model_data/accessories/stained_striped_umbrella",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -267,7 +267,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/leather_horse_armor/stained_umbrella",
+					"model": "bmc:custom_model_data/accessories/stained_umbrella",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -295,7 +295,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/leather_horse_armor/body_drum",
+								"model": "bmc:custom_model_data/music/instruments/body_drum",
 								"tints": [
 									{
 										"type": "minecraft:dye",
@@ -307,7 +307,7 @@
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/leather_horse_armor/body_drum_left_hand",
+						"model": "bmc:custom_model_data/music/instruments/body_drum_left_hand",
 						"tints": [
 							{
 								"type": "minecraft:dye",

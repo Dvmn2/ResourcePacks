@@ -23,13 +23,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/potions/jarate"
+								"model": "bmc:custom_model_data/weapons/jarate"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/potions/jarate_item"
+						"model": "bmc:custom_model_data/weapons/jarate_item"
 					}
 				}
 			},
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/potions/frag_grenade"
+					"model": "bmc:custom_model_data/weapons/frag_grenade"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/potions/stielhandgranate"
+					"model": "bmc:custom_model_data/weapons/stielhandgranate"
 				}
 			}
 		],

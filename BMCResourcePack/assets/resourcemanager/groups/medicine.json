@@ -1,0 +1,11 @@
+{
+  "name": "Medicine",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:bundle",
+    "custom_model_data": "Medpack"
+  },
+  "items": [
+    "bmc:custom_model_data/medicine/*"
+  ]
+}

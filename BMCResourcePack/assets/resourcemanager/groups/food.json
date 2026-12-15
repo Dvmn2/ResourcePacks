@@ -1,0 +1,11 @@
+{
+  "name": "Food",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:apple",
+    "custom_model_data": "Banana"
+  },
+  "items": [
+    "bmc:custom_model_data/food/*"
+  ]
+}

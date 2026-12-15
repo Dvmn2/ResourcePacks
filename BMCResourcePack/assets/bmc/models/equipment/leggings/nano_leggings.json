@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/nano_leggings",
-    "particle": "bmc:equipment/leggings/nano_leggings"
-  }
-}

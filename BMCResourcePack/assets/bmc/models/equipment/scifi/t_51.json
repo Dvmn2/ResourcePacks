@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/scifi/t_51",
+    "particle": "bmc:equipment/scifi/t_51"
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/tea_mushroom_item",
-    "particle": "ksepsp:item/tea_mushroom_item"
-  }
-}

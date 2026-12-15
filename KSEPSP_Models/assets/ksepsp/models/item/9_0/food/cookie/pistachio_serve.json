@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/pistachio_serve",
-    "particle": "ksepsp:item/pistachio_serve"
-  }
-}

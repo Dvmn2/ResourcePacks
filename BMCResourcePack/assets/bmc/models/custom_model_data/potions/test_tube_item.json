@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/potions/test_tube",
-    "layer1": "bmc:custom_model_data/potions/test_tube_overlay",
-    "particle": "bmc:custom_model_data/potions/test_tube"
-  }
-}

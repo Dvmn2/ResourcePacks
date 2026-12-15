@@ -4,8 +4,8 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/written_book/enchanted_book",
-		"particle": "bmc:custom_model_data/written_book/enchanted_book"
+		"0": "bmc:custom_model_data/books/enchanted_book",
+		"particle": "bmc:custom_model_data/books/enchanted_book"
 	},
 	"elements": [
 		{

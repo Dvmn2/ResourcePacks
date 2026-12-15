@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/armour_nkvd",
-    "particle": "armor:item/armour_nkvd"
-  }
-}

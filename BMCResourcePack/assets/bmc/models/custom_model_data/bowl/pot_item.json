@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/bowl/pot_item",
-    "particle": "bmc:custom_model_data/bowl/pot_item"
-  }
-}

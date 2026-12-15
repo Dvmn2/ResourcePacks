@@ -1,0 +1,19 @@
+{
+  "resourcemanager": {
+    "type": "helmet",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:uniforms/pilot_hat_armor",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "bmc:uniforms/pilot_hat_armor_overlay"
+      }
+    ]
+  }
+}

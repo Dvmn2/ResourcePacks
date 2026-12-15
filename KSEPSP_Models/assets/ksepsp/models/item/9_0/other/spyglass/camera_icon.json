@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/camera_icon",
-    "particle": "ksepsp:item/camera_icon"
-  }
-}

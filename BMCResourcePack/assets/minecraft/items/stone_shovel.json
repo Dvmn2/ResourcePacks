@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/spade_shovel"
+					"model": "bmc:custom_model_data/weapons/spade_shovel"
 				}
 			},
 			{
@@ -61,7 +61,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/square_shovel"
+					"model": "bmc:custom_model_data/weapons/square_shovel"
 				}
 			},
 			{

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/scifi/gagarin_pants",
+    "particle": "bmc:equipment/scifi/gagarin_pants"
+  }
+}

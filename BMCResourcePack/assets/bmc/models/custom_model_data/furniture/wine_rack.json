@@ -1,9 +1,9 @@
 {
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "bmc:custom_model_data/potions/wine_on_table",
+		"0": "bmc:custom_model_data/drinks/wine_on_table",
 		"1": "bmc:custom_model_data/furniture/wine_shelf",
-		"particle": "bmc:custom_model_data/potions/wine_on_table"
+		"particle": "bmc:custom_model_data/drinks/wine_on_table"
 	},
 	"elements": [
 		{

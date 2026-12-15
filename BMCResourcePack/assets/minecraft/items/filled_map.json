@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/map/playing_card"
+					"model": "bmc:custom_model_data/poker/playing_card"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/map/taro_card"
+					"model": "bmc:custom_model_data/misc/taro_card"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/map/camera_film"
+					"model": "bmc:custom_model_data/optics/camera_film"
 				}
 			}
 		],

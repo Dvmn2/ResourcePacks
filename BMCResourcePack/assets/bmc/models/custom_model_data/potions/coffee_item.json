@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/potions/coffee",
-    "layer1": "bmc:custom_model_data/potions/coffee_overlay",
-    "particle": "bmc:custom_model_data/potions/coffee"
-  }
-}

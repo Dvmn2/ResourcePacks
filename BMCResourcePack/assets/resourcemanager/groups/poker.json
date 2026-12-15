@@ -1,0 +1,11 @@
+{
+  "name": "Poker",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:copper_ingot",
+    "custom_model_data": "Poker Chip 5"
+  },
+  "items": [
+    "bmc:custom_model_data/poker/*"
+  ]
+}

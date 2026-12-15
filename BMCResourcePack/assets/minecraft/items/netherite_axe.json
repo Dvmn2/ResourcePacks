@@ -11,7 +11,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/netherite_battle_hammer"
+					"model": "bmc:custom_model_data/weapons/netherite_battle_hammer"
 				}
 			},
 			{
@@ -21,7 +21,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/netherite_spear"
+					"model": "bmc:custom_model_data/weapons/netherite_spear"
 				}
 			},
 			{
@@ -31,7 +31,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/netherite_halberd"
+					"model": "bmc:custom_model_data/weapons/netherite_halberd"
 				}
 			},
 			{
@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/axeblade"
+					"model": "bmc:custom_model_data/weapons/axeblade"
 				}
 			},
 			{
@@ -51,7 +51,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/axe_of_thousand_metals"
+					"model": "bmc:custom_model_data/weapons/axe_of_thousand_metals"
 				}
 			},
 			{
@@ -61,7 +61,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/battle_axe"
+					"model": "bmc:custom_model_data/weapons/battle_axe"
 				}
 			},
 			{
@@ -81,7 +81,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/crash_axe"
+					"model": "bmc:custom_model_data/weapons/crash_axe"
 				}
 			},
 			{
@@ -91,7 +91,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/fire_axe"
+					"model": "bmc:custom_model_data/weapons/fire_axe"
 				}
 			},
 			{
@@ -101,7 +101,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/fortune_spear"
+					"model": "bmc:custom_model_data/weapons/fortune_spear"
 				}
 			},
 			{
@@ -111,7 +111,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/whisper_of_death"
+					"model": "bmc:custom_model_data/weapons/whisper_of_death"
 				}
 			},
 			{
@@ -121,7 +121,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/4_non_blondes"
+					"model": "bmc:custom_model_data/music/instruments/4_non_blondes"
 				}
 			},
 			{
@@ -131,7 +131,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/acoustic_guitar"
+					"model": "bmc:custom_model_data/music/instruments/acoustic_guitar"
 				}
 			},
 			{
@@ -141,7 +141,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/balalaika"
+					"model": "bmc:custom_model_data/music/instruments/balalaika"
 				}
 			},
 			{
@@ -151,7 +151,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/banjo"
+					"model": "bmc:custom_model_data/music/instruments/banjo"
 				}
 			},
 			{
@@ -161,7 +161,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/big_balalaika"
+					"model": "bmc:custom_model_data/music/instruments/big_balalaika"
 				}
 			},
 			{
@@ -171,7 +171,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/classical_guitar"
+					"model": "bmc:custom_model_data/music/instruments/classical_guitar"
 				}
 			},
 			{
@@ -181,7 +181,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/curie"
+					"model": "bmc:custom_model_data/weapons/curie"
 				}
 			},
 			{
@@ -201,7 +201,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/the_true_axe"
+					"model": "bmc:custom_model_data/weapons/the_true_axe"
 				}
 			},
 			{
@@ -211,7 +211,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/ural"
+					"model": "bmc:custom_model_data/weapons/ural"
 				}
 			},
 			{
@@ -221,7 +221,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/headtaker"
+					"model": "bmc:custom_model_data/weapons/headtaker"
 				}
 			},
 			{
@@ -231,7 +231,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/highland_axe"
+					"model": "bmc:custom_model_data/weapons/highland_axe"
 				}
 			},
 			{
@@ -241,7 +241,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/infested_spear"
+					"model": "bmc:custom_model_data/weapons/infested_spear"
 				}
 			},
 			{
@@ -251,7 +251,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/lollichop"
+					"model": "bmc:custom_model_data/weapons/lollichop"
 				}
 			},
 			{
@@ -261,7 +261,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/poleaxe"
+					"model": "bmc:custom_model_data/weapons/poleaxe"
 				}
 			},
 			{
@@ -271,7 +271,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/amputator"
+					"model": "bmc:custom_model_data/weapons/amputator"
 				}
 			},
 			{
@@ -281,7 +281,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/bonesaw"
+					"model": "bmc:custom_model_data/weapons/bonesaw"
 				}
 			},
 			{
@@ -311,7 +311,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/bone_scythe"
+					"model": "bmc:custom_model_data/weapons/bone_scythe"
 				}
 			},
 			{
@@ -321,7 +321,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/harvest_scythe"
+					"model": "bmc:custom_model_data/weapons/harvest_scythe"
 				}
 			},
 			{
@@ -331,7 +331,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/scythe"
+					"model": "bmc:custom_model_data/weapons/scythe"
 				}
 			},
 			{
@@ -341,7 +341,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/whirlwind"
+					"model": "bmc:custom_model_data/weapons/whirlwind"
 				}
 			},
 			{
@@ -351,7 +351,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/ubersaw"
+					"model": "bmc:custom_model_data/weapons/ubersaw"
 				}
 			},
 			{
@@ -361,7 +361,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/vita_saw"
+					"model": "bmc:custom_model_data/weapons/vita_saw"
 				}
 			}
 		],

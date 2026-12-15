@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/rifle_cartridge",
-    "particle": "ksepsp:item/rifle_cartridge"
-  }
-}

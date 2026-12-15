@@ -31,7 +31,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/anchor"
+					"model": "bmc:custom_model_data/weapons/anchor"
 				}
 			},
 			{
@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/cooper_anchor"
+					"model": "bmc:custom_model_data/weapons/cooper_anchor"
 				}
 			},
 			{
@@ -51,7 +51,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/encrusted_anchor"
+					"model": "bmc:custom_model_data/weapons/encrusted_anchor"
 				}
 			},
 			{
@@ -61,7 +61,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/lost_anchor"
+					"model": "bmc:custom_model_data/weapons/lost_anchor"
 				}
 			},
 			{
@@ -151,7 +151,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/infested_pickaxe"
+					"model": "bmc:custom_model_data/weapons/infested_pickaxe"
 				}
 			},
 			{
@@ -171,7 +171,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/mountaineer_pick"
+					"model": "bmc:custom_model_data/weapons/mountaineer_pick"
 				}
 			},
 			{
@@ -221,7 +221,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/thaw"
+					"model": "bmc:custom_model_data/weapons/thaw"
 				}
 			},
 			{
@@ -231,7 +231,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/equalizer"
+					"model": "bmc:custom_model_data/weapons/equalizer"
 				}
 			}
 		],

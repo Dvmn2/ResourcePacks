@@ -1,0 +1,11 @@
+{
+  "name": "Tools",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:brush",
+    "custom_model_data": "Broom"
+  },
+  "items": [
+    "bmc:custom_model_data/tools/*"
+  ]
+}

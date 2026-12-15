@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/demoking_l",
-    "layer1": "bmc:equipment/leggings/demoking_l_overlay",
-    "particle": "bmc:equipment/leggings/demoking_l"
-  }
-}

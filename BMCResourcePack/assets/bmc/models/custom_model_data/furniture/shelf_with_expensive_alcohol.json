@@ -4,8 +4,8 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"0": "bmc:custom_model_data/furniture/shelf",
-		"2": "bmc:custom_model_data/potions/brandy_on_table",
-		"3": "bmc:custom_model_data/potions/whiskey_on_table",
+		"2": "bmc:custom_model_data/drinks/brandy_on_table",
+		"3": "bmc:custom_model_data/drinks/whiskey_on_table",
 		"particle": "bmc:custom_model_data/furniture/shelf"
 	},
 	"elements": [

@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/apocalyptic_tire"
+					"model": "bmc:custom_model_data/accessories/apocalyptic_tire"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/balloonicorn"
+					"model": "bmc:custom_model_data/accessories/balloonicorn"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/bills_eye"
+					"model": "bmc:custom_model_data/accessories/bills_eye"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/copper_cup"
+					"model": "bmc:custom_model_data/trophies/copper_cup"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/death_ringer"
+					"model": "bmc:custom_model_data/accessories/death_ringer"
 				}
 			},
 			{
@@ -60,7 +60,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/enchanted_walking_stick"
+					"model": "bmc:custom_model_data/accessories/enchanted_walking_stick"
 				}
 			},
 			{
@@ -70,7 +70,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/epaulette"
+					"model": "bmc:custom_model_data/accessories/epaulette"
 				}
 			},
 			{
@@ -80,7 +80,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/flying_buddy"
+					"model": "bmc:custom_model_data/accessories/flying_buddy"
 				}
 			},
 			{
@@ -90,7 +90,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/gold_trophy"
+					"model": "bmc:custom_model_data/trophies/gold_trophy"
 				}
 			},
 			{
@@ -100,7 +100,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/golden_battery"
+					"model": "bmc:custom_model_data/accessories/golden_battery"
 				}
 			},
 			{
@@ -110,7 +110,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/golden_cup"
+					"model": "bmc:custom_model_data/trophies/golden_cup"
 				}
 			},
 			{
@@ -120,7 +120,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/golden_guitar_pick"
+					"model": "bmc:custom_model_data/accessories/golden_guitar_pick"
 				}
 			},
 			{
@@ -130,7 +130,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/golden_horseshoe"
+					"model": "bmc:custom_model_data/accessories/golden_horseshoe"
 				}
 			},
 			{
@@ -140,7 +140,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/interuniverse_watch"
+					"model": "bmc:custom_model_data/accessories/interuniverse_watch"
 				}
 			},
 			{
@@ -150,7 +150,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/iron_cross"
+					"model": "bmc:custom_model_data/accessories/iron_cross"
 				}
 			},
 			{
@@ -160,7 +160,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/iron_cup"
+					"model": "bmc:custom_model_data/trophies/iron_cup"
 				}
 			},
 			{
@@ -170,7 +170,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/netherite_mitten"
+					"model": "bmc:custom_model_data/accessories/netherite_mitten"
 				}
 			},
 			{
@@ -180,7 +180,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/piglin_shield"
+					"model": "bmc:custom_model_data/accessories/piglin_shield"
 				}
 			},
 			{
@@ -190,7 +190,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/platinum_chip"
+					"model": "bmc:custom_model_data/accessories/platinum_chip"
 				}
 			},
 			{
@@ -200,7 +200,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/police_badge"
+					"model": "bmc:custom_model_data/accessories/police_badge"
 				}
 			},
 			{
@@ -210,7 +210,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/pocket_watch"
+					"model": "bmc:custom_model_data/accessories/pocket_watch"
 				}
 			},
 			{
@@ -220,7 +220,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/prayer_card"
+					"model": "bmc:custom_model_data/accessories/prayer_card"
 				}
 			},
 			{
@@ -230,7 +230,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/reanimator"
+					"model": "bmc:custom_model_data/accessories/reanimator"
 				}
 			},
 			{
@@ -240,7 +240,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/scapular"
+					"model": "bmc:custom_model_data/accessories/scapular"
 				}
 			},
 			{
@@ -250,7 +250,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/small_watch"
+					"model": "bmc:custom_model_data/accessories/small_watch"
 				}
 			},
 			{
@@ -260,7 +260,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/terracotta_ankh"
+					"model": "bmc:custom_model_data/accessories/terracotta_ankh"
 				}
 			},
 			{
@@ -270,7 +270,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/unchangeable_quarter"
+					"model": "bmc:custom_model_data/accessories/unchangeable_quarter"
 				}
 			},
 			{
@@ -280,7 +280,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/totem_of_undying/watch"
+					"model": "bmc:custom_model_data/accessories/watch"
 				}
 			},
 			{
@@ -306,20 +306,20 @@
 										],
 										"model": {
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/totem_of_undying/red_mercury_special"
+											"model": "bmc:custom_model_data/accessories/red_mercury_special"
 										}
 									}
 								],
 								"fallback": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/totem_of_undying/red_mercury"
+									"model": "bmc:custom_model_data/accessories/red_mercury"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/red_mercury"
+						"model": "bmc:custom_model_data/accessories/red_mercury"
 					}
 				}
 			},
@@ -343,13 +343,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/totem_of_undying/aglet"
+								"model": "bmc:custom_model_data/accessories/aglet"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/aglet_left_hand"
+						"model": "bmc:custom_model_data/accessories/aglet_left_hand"
 					}
 				}
 			},
@@ -373,13 +373,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/totem_of_undying/enchanted_mantle"
+								"model": "bmc:custom_model_data/accessories/enchanted_mantle"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/enchanted_mantle_left_hand"
+						"model": "bmc:custom_model_data/accessories/enchanted_mantle_left_hand"
 					}
 				}
 			},
@@ -403,13 +403,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/totem_of_undying/fairweather_gauntlet"
+								"model": "bmc:custom_model_data/accessories/fairweather_gauntlet"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/fairweather_gauntlet_left_hand"
+						"model": "bmc:custom_model_data/accessories/fairweather_gauntlet_left_hand"
 					}
 				}
 			},
@@ -433,13 +433,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/totem_of_undying/nanomachines"
+								"model": "bmc:custom_model_data/accessories/nanomachines"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/nanomachines_left_hand"
+						"model": "bmc:custom_model_data/accessories/nanomachines_left_hand"
 					}
 				}
 			},
@@ -463,13 +463,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/totem_of_undying/pip_boy"
+								"model": "bmc:custom_model_data/accessories/pip_boy"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/totem_of_undying/pip_boy_left_hand"
+						"model": "bmc:custom_model_data/accessories/pip_boy_left_hand"
 					}
 				}
 			}

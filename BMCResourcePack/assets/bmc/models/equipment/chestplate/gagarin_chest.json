@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/gagarin_chest",
-    "particle": "bmc:equipment/chestplate/gagarin_chest"
-  }
-}

@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/hat_rack"
+					"model": "bmc:custom_model_data/furniture/hat_rack"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/labaratory_door"
+					"model": "bmc:custom_model_data/furniture/labaratory_door"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/passage_in_brick_wall"
+					"model": "bmc:custom_model_data/furniture/passage_in_brick_wall"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/rack_with_hangers"
+					"model": "bmc:custom_model_data/furniture/rack_with_hangers"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/shoji_door"
+					"model": "bmc:custom_model_data/furniture/shoji_door"
 				}
 			},
 			{
@@ -60,7 +60,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/armor_stand/sliding_door"
+					"model": "bmc:custom_model_data/furniture/sliding_door"
 				}
 			}
 		],

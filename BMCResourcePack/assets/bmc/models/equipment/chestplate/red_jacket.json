@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/red_jacket",
-    "layer1": "bmc:equipment/chestplate/red_jacket_overlay",
-    "particle": "bmc:equipment/chestplate/red_jacket"
-  }
-}

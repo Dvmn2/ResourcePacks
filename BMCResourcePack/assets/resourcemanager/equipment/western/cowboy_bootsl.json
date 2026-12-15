@@ -1,0 +1,19 @@
+{
+  "resourcemanager": {
+    "type": "boots",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:western/cowboy_bootsl",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "bmc:western/cowboy_bootsl_overlay"
+      }
+    ]
+  }
+}

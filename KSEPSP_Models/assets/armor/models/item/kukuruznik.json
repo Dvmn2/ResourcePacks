@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/kukuruznik",
-    "particle": "armor:item/kukuruznik"
-  }
-}

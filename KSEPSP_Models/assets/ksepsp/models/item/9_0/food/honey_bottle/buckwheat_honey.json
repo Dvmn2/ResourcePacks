@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/buckwheat_honey",
-    "particle": "ksepsp:item/buckwheat_honey"
-  }
-}

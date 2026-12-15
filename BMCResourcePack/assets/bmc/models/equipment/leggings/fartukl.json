@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/leggings/fartukl",
-    "layer1": "bmc:equipment/leggings/fartukl_overlay",
-    "particle": "bmc:equipment/leggings/fartukl"
-  }
-}

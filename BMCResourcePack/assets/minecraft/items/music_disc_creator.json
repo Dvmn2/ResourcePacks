@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/cassette_creator"
+					"model": "bmc:custom_model_data/music/discs/cassette_creator"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/cd_creator"
+					"model": "bmc:custom_model_data/music/discs/cd_creator"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/lullaby_medallion_creator"
+					"model": "bmc:custom_model_data/music/discs/lullaby_medallion_creator"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/key_11"
+					"model": "bmc:custom_model_data/music/discs/key_11"
 				}
 			}
 		],

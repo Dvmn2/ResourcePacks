@@ -1,8 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/shot",
-    "layer1": "ksepsp:item/shot_overlay",
-    "particle": "ksepsp:item/shot"
-  }
-}

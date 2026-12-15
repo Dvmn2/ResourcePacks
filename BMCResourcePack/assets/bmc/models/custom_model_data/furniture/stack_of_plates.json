@@ -5,9 +5,9 @@
     32
   ],
   "textures": {
-    "0": "bmc:custom_model_data/potions/teapot",
-    "1": "bmc:custom_model_data/bundle/cloche",
-    "particle": "bmc:custom_model_data/potions/teapot"
+    "0": "bmc:custom_model_data/drinks/teapot",
+    "1": "bmc:custom_model_data/food/cloche",
+    "particle": "bmc:custom_model_data/drinks/teapot"
   },
   "elements": [
     {

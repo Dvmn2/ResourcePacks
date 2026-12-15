@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/bindle_item",
-    "particle": "ksepsp:item/bindle_item"
-  }
-}

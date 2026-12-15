@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/uniforms/steel_pipes",
+    "particle": "bmc:equipment/uniforms/steel_pipes"
+  }
+}

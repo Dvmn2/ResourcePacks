@@ -1,0 +1,11 @@
+{
+  "name": "Hats",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:carved_pumpkin",
+    "custom_model_data": "Red Baron"
+  },
+  "items": [
+    "bmc:custom_model_data/hats/*"
+  ]
+}

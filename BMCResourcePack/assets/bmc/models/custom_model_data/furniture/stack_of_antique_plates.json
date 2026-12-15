@@ -2,9 +2,9 @@
 	"render_type": "minecraft:cutout",
 	"texture_size": [32, 32],
 	"textures": {
-		"1": "bmc:custom_model_data/bundle/cloche",
-		"2": "bmc:custom_model_data/potions/antique_teapot",
-		"particle": "bmc:custom_model_data/potions/antique_teapot"
+		"1": "bmc:custom_model_data/food/cloche",
+		"2": "bmc:custom_model_data/drinks/antique_teapot",
+		"particle": "bmc:custom_model_data/drinks/antique_teapot"
 	},
 	"elements": [
 		{

@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/wooden_tablet_with_papers"
+					"model": "bmc:custom_model_data/documents/wooden_tablet_with_papers"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/pass"
+					"model": "bmc:custom_model_data/documents/pass"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/notes"
+					"model": "bmc:custom_model_data/documents/notes"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/document"
+					"model": "bmc:custom_model_data/documents/document"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/letter"
+					"model": "bmc:custom_model_data/documents/letter"
 				}
 			},
 			{
@@ -60,7 +60,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/written_book/old_letter"
+					"model": "bmc:custom_model_data/documents/old_letter"
 				}
 			},
 			{
@@ -82,13 +82,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/atlas"
+								"model": "bmc:custom_model_data/books/atlas"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/atlas_left_hand"
+						"model": "bmc:custom_model_data/books/atlas_left_hand"
 					}
 				}
 			},
@@ -111,13 +111,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/blueprint"
+								"model": "bmc:custom_model_data/documents/blueprint"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/blueprint_left_hand"
+						"model": "bmc:custom_model_data/documents/blueprint_left_hand"
 					}
 				}
 			},
@@ -140,13 +140,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/document_folder"
+								"model": "bmc:custom_model_data/documents/document_folder"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/document_folder_left_hand"
+						"model": "bmc:custom_model_data/documents/document_folder_left_hand"
 					}
 				}
 			},
@@ -169,13 +169,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/enchanted_book"
+								"model": "bmc:custom_model_data/books/enchanted_book"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/enchanted_book_left_hand"
+						"model": "bmc:custom_model_data/books/enchanted_book_left_hand"
 					}
 				}
 			},
@@ -198,13 +198,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/enchanter_tome"
+								"model": "bmc:custom_model_data/books/enchanter_tome"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/enchanter_tome_left_hand"
+						"model": "bmc:custom_model_data/books/enchanter_tome_left_hand"
 					}
 				}
 			},
@@ -227,13 +227,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/folder"
+								"model": "bmc:custom_model_data/documents/folder"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/folder_left_hand"
+						"model": "bmc:custom_model_data/documents/folder_left_hand"
 					}
 				}
 			},
@@ -256,13 +256,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/grimoire"
+								"model": "bmc:custom_model_data/books/grimoire"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/grimoire_left_hand"
+						"model": "bmc:custom_model_data/books/grimoire_left_hand"
 					}
 				}
 			},
@@ -285,13 +285,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/hologram_note"
+								"model": "bmc:custom_model_data/documents/hologram_note"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/hologram_note_left_hand"
+						"model": "bmc:custom_model_data/documents/hologram_note_left_hand"
 					}
 				}
 			},
@@ -314,13 +314,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/holy_bible"
+								"model": "bmc:custom_model_data/books/holy_bible"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/holy_bible_left_hand"
+						"model": "bmc:custom_model_data/books/holy_bible_left_hand"
 					}
 				}
 			},
@@ -343,13 +343,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/satanic_bible"
+								"model": "bmc:custom_model_data/books/satanic_bible"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/satanic_bible_left_hand"
+						"model": "bmc:custom_model_data/books/satanic_bible_left_hand"
 					}
 				}
 			},
@@ -372,13 +372,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/id"
+								"model": "bmc:custom_model_data/documents/id"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/id_left_hand"
+						"model": "bmc:custom_model_data/documents/id_left_hand"
 					}
 				}
 			},
@@ -401,13 +401,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/letter_in_bottle"
+								"model": "bmc:custom_model_data/documents/letter_in_bottle"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/letter_in_bottle_left_hand"
+						"model": "bmc:custom_model_data/documents/letter_in_bottle_left_hand"
 					}
 				}
 			},
@@ -430,13 +430,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/license"
+								"model": "bmc:custom_model_data/documents/license"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/license_left_hand"
+						"model": "bmc:custom_model_data/documents/license_left_hand"
 					}
 				}
 			},
@@ -459,13 +459,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/magazine"
+								"model": "bmc:custom_model_data/books/magazine"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/magazine_left_hand"
+						"model": "bmc:custom_model_data/books/magazine_left_hand"
 					}
 				}
 			},
@@ -488,13 +488,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/manifesto"
+								"model": "bmc:custom_model_data/books/manifesto"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/manifesto_left_hand"
+						"model": "bmc:custom_model_data/books/manifesto_left_hand"
 					}
 				}
 			},
@@ -517,13 +517,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/medical_file"
+								"model": "bmc:custom_model_data/documents/medical_file"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/medical_file_left_hand"
+						"model": "bmc:custom_model_data/documents/medical_file_left_hand"
 					}
 				}
 			},
@@ -546,13 +546,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/newspaper"
+								"model": "bmc:custom_model_data/books/newspaper"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/newspaper_left_hand"
+						"model": "bmc:custom_model_data/books/newspaper_left_hand"
 					}
 				}
 			},
@@ -575,13 +575,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/necronomicon"
+								"model": "bmc:custom_model_data/books/necronomicon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/necronomicon_left_hand"
+						"model": "bmc:custom_model_data/books/necronomicon_left_hand"
 					}
 				}
 			},
@@ -604,13 +604,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/notepad"
+								"model": "bmc:custom_model_data/documents/notepad"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/notepad_left_hand"
+						"model": "bmc:custom_model_data/documents/notepad_left_hand"
 					}
 				}
 			},
@@ -633,13 +633,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/old_book"
+								"model": "bmc:custom_model_data/books/old_book"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/old_book_left_hand"
+						"model": "bmc:custom_model_data/books/old_book_left_hand"
 					}
 				}
 			},
@@ -662,13 +662,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/passport"
+								"model": "bmc:custom_model_data/documents/passport"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/passport_left_hand"
+						"model": "bmc:custom_model_data/documents/passport_left_hand"
 					}
 				}
 			},
@@ -691,13 +691,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/passport_sssp"
+								"model": "bmc:custom_model_data/documents/passport_sssp"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/passport_sssp_left_hand"
+						"model": "bmc:custom_model_data/documents/passport_sssp_left_hand"
 					}
 				}
 			},
@@ -720,13 +720,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/pirate_map"
+								"model": "bmc:custom_model_data/documents/pirate_map"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/pirate_map_left_hand"
+						"model": "bmc:custom_model_data/documents/pirate_map_left_hand"
 					}
 				}
 			},
@@ -749,13 +749,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/scroll"
+								"model": "bmc:custom_model_data/documents/scroll"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/scroll_left_hand"
+						"model": "bmc:custom_model_data/documents/scroll_left_hand"
 					}
 				}
 			},
@@ -778,13 +778,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/written_book/vexing_chant"
+								"model": "bmc:custom_model_data/books/vexing_chant"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/written_book/vexing_chant_left_hand"
+						"model": "bmc:custom_model_data/books/vexing_chant_left_hand"
 					}
 				}
 			}

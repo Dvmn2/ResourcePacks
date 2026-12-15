@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/spyglass/magnifying_glass"
+					"model": "bmc:custom_model_data/optics/magnifying_glass"
 				}
 			},
 			{
@@ -29,7 +29,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/telescope_left_hand"
+								"model": "bmc:custom_model_data/optics/telescope_left_hand"
 							}
 						},
 						{
@@ -38,13 +38,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/telescope_icon"
+								"model": "bmc:custom_model_data/optics/telescope_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/telescope"
+						"model": "bmc:custom_model_data/optics/telescope"
 					}
 				}
 			},
@@ -63,13 +63,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/binoculars_icon"
+								"model": "bmc:custom_model_data/optics/binoculars_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/binoculars"
+						"model": "bmc:custom_model_data/optics/binoculars"
 					}
 				}
 			},
@@ -88,13 +88,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/camera_icon"
+								"model": "bmc:custom_model_data/optics/camera_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/camera"
+						"model": "bmc:custom_model_data/optics/camera"
 					}
 				}
 			},
@@ -113,13 +113,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/lorgnette_icon"
+								"model": "bmc:custom_model_data/optics/lorgnette_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/lorgnette"
+						"model": "bmc:custom_model_data/optics/lorgnette"
 					}
 				}
 			},
@@ -138,13 +138,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/old_bottle_icon"
+								"model": "bmc:custom_model_data/optics/old_bottle_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/old_bottle"
+						"model": "bmc:custom_model_data/optics/old_bottle"
 					}
 				}
 			},
@@ -163,13 +163,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/photocamera_icon"
+								"model": "bmc:custom_model_data/optics/photocamera_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/photocamera"
+						"model": "bmc:custom_model_data/optics/photocamera"
 					}
 				}
 			},
@@ -188,13 +188,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/pirate_spyglass_icon"
+								"model": "bmc:custom_model_data/optics/pirate_spyglass_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/pirate_spyglass"
+						"model": "bmc:custom_model_data/optics/pirate_spyglass"
 					}
 				}
 			},
@@ -213,13 +213,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/spyglass/video_camera_icon"
+								"model": "bmc:custom_model_data/optics/video_camera_icon"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/spyglass/video_camera"
+						"model": "bmc:custom_model_data/optics/video_camera"
 					}
 				}
 			}

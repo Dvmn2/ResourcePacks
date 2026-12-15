@@ -1,7 +1,0 @@
-{
-  "parent": "ksepsp:item/source_models/4xhand",
-  "textures": {
-    "layer0": "ksepsp:item/infested_spear",
-    "particle": "ksepsp:item/infested_spear"
-  }
-}

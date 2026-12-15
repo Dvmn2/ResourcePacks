@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/uniforms/turtle_chest",
+    "particle": "bmc:equipment/uniforms/turtle_chest"
+  }
+}

@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/cassette_13"
+					"model": "bmc:custom_model_data/music/discs/cassette_13"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/cd_13"
+					"model": "bmc:custom_model_data/music/discs/cd_13"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/lullaby_medallion_13"
+					"model": "bmc:custom_model_data/music/discs/lullaby_medallion_13"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/music_disc/key_13"
+					"model": "bmc:custom_model_data/music/discs/key_13"
 				}
 			}
 		],

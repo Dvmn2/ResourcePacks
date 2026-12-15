@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/old_soldier_jacket",
-    "particle": "bmc:equipment/chestplate/old_soldier_jacket"
-  }
-}

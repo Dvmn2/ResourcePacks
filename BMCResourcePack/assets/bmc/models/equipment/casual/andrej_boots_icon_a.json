@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/casual/andrej_boots_icon_a",
+    "particle": "bmc:equipment/casual/andrej_boots_icon_a"
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "ksepsp:item/source_models/4xhand",
-  "textures": {
-    "layer0": "ksepsp:item/netherite_battle_hammer",
-    "particle": "ksepsp:item/netherite_battle_hammer"
-  }
-}

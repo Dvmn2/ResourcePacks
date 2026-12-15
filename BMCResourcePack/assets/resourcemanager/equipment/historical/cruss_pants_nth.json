@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "leggings",
+    "material": "netherite"
+  },
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "bmc:historical/cruss_pants_nth"
+      }
+    ]
+  }
+}

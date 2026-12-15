@@ -13,11 +13,11 @@
 					"property": "minecraft:using_item",
 					"on_false": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/battalion_backup"
+						"model": "bmc:custom_model_data/weapons/battalion_backup"
 					},
 					"on_true": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/tooting_battalion_backup"
+						"model": "bmc:custom_model_data/weapons/tooting_battalion_backup"
 					}
 				}
 			},
@@ -31,11 +31,11 @@
 					"property": "minecraft:using_item",
 					"on_false": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/fanfare"
+						"model": "bmc:custom_model_data/weapons/fanfare"
 					},
 					"on_true": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/tooting_fanfare"
+						"model": "bmc:custom_model_data/weapons/tooting_fanfare"
 					}
 				}
 			},

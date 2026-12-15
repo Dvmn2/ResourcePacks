@@ -1,0 +1,7 @@
+{
+  "parent": "bmc:custom_model_data/source_models/2xhand",
+  "textures": {
+    "layer0": "bmc:custom_model_data/weapons/golden_battle_hammer",
+    "particle": "bmc:custom_model_data/weapons/golden_battle_hammer"
+  }
+}

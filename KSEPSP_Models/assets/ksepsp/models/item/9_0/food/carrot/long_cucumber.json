@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/long_cucumber",
-    "particle": "ksepsp:item/long_cucumber"
-  }
-}

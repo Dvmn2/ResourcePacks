@@ -4,8 +4,8 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/written_book/license",
-		"particle": "bmc:custom_model_data/written_book/license"
+		"0": "bmc:custom_model_data/documents/license",
+		"particle": "bmc:custom_model_data/documents/license"
 	},
 	"elements": [
 		{

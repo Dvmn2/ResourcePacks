@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/turtle_chest",
-    "particle": "armor:item/turtle_chest"
-  }
-}

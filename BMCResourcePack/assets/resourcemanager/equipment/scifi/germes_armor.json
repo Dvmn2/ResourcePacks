@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "boots",
+    "material": "iron"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:scifi/germes_armor"
+      }
+    ]
+  }
+}

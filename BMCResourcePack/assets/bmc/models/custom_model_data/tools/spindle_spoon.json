@@ -1,7 +1,0 @@
-{
-  "parent": "bmc:custom_model_data/source_models/1xhand",
-  "textures": {
-    "layer0": "bmc:custom_model_data/tools/spindle_spoon",
-    "particle": "bmc:custom_model_data/tools/spindle_spoon"
-  }
-}

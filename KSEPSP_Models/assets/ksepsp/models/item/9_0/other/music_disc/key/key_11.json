@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/key_11",
-    "particle": "ksepsp:item/key_11"
-  }
-}

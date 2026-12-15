@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "armor:item/berlin_chest",
-    "particle": "armor:item/berlin_chest"
-  }
-}

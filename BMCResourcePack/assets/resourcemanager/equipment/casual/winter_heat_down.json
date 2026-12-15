@@ -1,0 +1,16 @@
+{
+  "resourcemanager": {
+    "type": "boots",
+    "material": "leather"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:casual/winter_heat_down",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      }
+    ]
+  }
+}

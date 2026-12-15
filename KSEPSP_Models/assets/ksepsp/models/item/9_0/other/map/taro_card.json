@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/taro_card",
-    "particle": "ksepsp:item/taro_card"
-  }
-}

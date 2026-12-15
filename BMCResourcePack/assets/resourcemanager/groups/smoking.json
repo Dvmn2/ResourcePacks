@@ -1,0 +1,11 @@
+{
+  "name": "Smoking",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:flint_and_steel",
+    "custom_model_data": "Lighter"
+  },
+  "items": [
+    "bmc:custom_model_data/smoking/*"
+  ]
+}

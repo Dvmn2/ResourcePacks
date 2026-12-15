@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/cloth_block_armor_red_jacket",
-    "particle": "bmc:equipment/chestplate/cloth_block_armor_red_jacket"
-  }
-}

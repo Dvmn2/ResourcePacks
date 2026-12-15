@@ -5,7 +5,7 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/potions/teapot",
+		"0": "bmc:custom_model_data/drinks/teapot",
 		"particle": "bmc:custom_model_data/furniture/plate_particle"
 	},
 	"elements": [

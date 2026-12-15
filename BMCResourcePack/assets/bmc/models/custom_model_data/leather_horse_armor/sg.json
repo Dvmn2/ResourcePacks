@@ -1,8 +1,0 @@
-{
-  "parent": "bmc:custom_model_data/leather_horse_armor/electric_guitar",
-  "textures": {
-    "layer0": "bmc:custom_model_data/leather_horse_armor/sg_overlay",
-    "layer1": "bmc:custom_model_data/leather_horse_armor/sg",
-    "particle": "bmc:custom_model_data/leather_horse_armor/sg_overlay"
-  }
-}

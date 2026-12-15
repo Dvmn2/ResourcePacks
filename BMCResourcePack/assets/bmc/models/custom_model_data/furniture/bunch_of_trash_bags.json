@@ -6,8 +6,8 @@
     32
   ],
   "textures": {
-    "0": "bmc:custom_model_data/bundle/trash_bag",
-    "particle": "bmc:custom_model_data/bundle/trash_bag"
+    "0": "bmc:custom_model_data/bags/trash_bag",
+    "particle": "bmc:custom_model_data/bags/trash_bag"
   },
   "elements": [
     {

@@ -1,0 +1,11 @@
+{
+  "name": "Drinks",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:potion",
+    "custom_model_data": "Beer"
+  },
+  "items": [
+    "bmc:custom_model_data/drinks/*"
+  ]
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/spectral_arrow/bullet_and_glowstone_dust",
-    "particle": "bmc:custom_model_data/spectral_arrow/bullet_and_glowstone_dust"
-  }
-}

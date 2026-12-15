@@ -1,0 +1,11 @@
+{
+  "name": "Optics",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:spyglass",
+    "custom_model_data": "Binoculars"
+  },
+  "items": [
+    "bmc:custom_model_data/optics/*"
+  ]
+}

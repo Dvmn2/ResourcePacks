@@ -1,0 +1,11 @@
+{
+  "name": "Sport",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:snowball",
+    "custom_model_data": "Baseball"
+  },
+  "items": [
+    "bmc:custom_model_data/sport/*"
+  ]
+}

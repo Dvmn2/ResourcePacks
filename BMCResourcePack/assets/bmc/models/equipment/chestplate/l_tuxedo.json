@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/chestplate/l_tuxedo",
-    "layer1": "bmc:equipment/chestplate/l_tuxedo_overlay",
-    "particle": "bmc:equipment/chestplate/l_tuxedo"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bmc:equipment/helmet/medical_licence",
-    "particle": "bmc:equipment/helmet/medical_licence"
-  }
-}

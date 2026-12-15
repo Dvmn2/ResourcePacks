@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/petrol_canister",
-    "particle": "ksepsp:item/petrol_canister"
-  }
-}

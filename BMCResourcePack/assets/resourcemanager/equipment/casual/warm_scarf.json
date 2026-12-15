@@ -1,0 +1,13 @@
+{
+  "resourcemanager": {
+    "type": "chestplate",
+    "material": "iron"
+  },
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "bmc:casual/warm_scarf"
+      }
+    ]
+  }
+}

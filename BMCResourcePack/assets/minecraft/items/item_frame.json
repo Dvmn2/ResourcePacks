@@ -5,7 +5,7 @@
         "component": "entity_data",
         "on_true": {
             "type": "minecraft:model",
-            "model": "bmc:custom_model_data/item_frame/superglue"
+            "model": "bmc:custom_model_data/tools/superglue"
         },
         "on_false": {
             "type": "minecraft:condition",
@@ -13,7 +13,7 @@
             "component": "minecraft:custom_data",
             "on_true": {
                 "type": "minecraft:model",
-                "model": "bmc:custom_model_data/item_frame/superglue"
+                "model": "bmc:custom_model_data/tools/superglue"
             },
             "on_false": {
                 "type": "minecraft:model",

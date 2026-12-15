@@ -23,7 +23,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/cloche"
+								"model": "bmc:custom_model_data/food/cloche"
 							}
 						},
 						{
@@ -38,7 +38,7 @@
 									"models": [
 										{
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/bundle/cloche_open_back"
+											"model": "bmc:custom_model_data/food/cloche_open_back"
 										},
 										{
 											"type": "minecraft:bundle/selected_item"
@@ -47,14 +47,14 @@
 								},
 								"on_false": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/cloche_item"
+									"model": "bmc:custom_model_data/food/cloche_item"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/cloche_left_hand"
+						"model": "bmc:custom_model_data/food/cloche_left_hand"
 					}
 				}
 			},
@@ -79,7 +79,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/pack_of_cigarettes"
+								"model": "bmc:custom_model_data/smoking/pack_of_cigarettes"
 							}
 						}
 					],
@@ -91,20 +91,20 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/pack_of_cigarettes_item_open_back"
+									"model": "bmc:custom_model_data/smoking/pack_of_cigarettes_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
 								},
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/pack_of_cigarettes_item_open_front"
+									"model": "bmc:custom_model_data/smoking/pack_of_cigarettes_item_open_front"
 								}
 							]
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/pack_of_cigarettes_item"
+							"model": "bmc:custom_model_data/smoking/pack_of_cigarettes_item"
 						}
 					}
 				}
@@ -128,7 +128,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/cigarette_case"
+								"model": "bmc:custom_model_data/smoking/cigarette_case"
 							}
 						},
 						{
@@ -138,7 +138,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/cigarette_case_left_hand"
+								"model": "bmc:custom_model_data/smoking/cigarette_case_left_hand"
 							}
 						}
 					],
@@ -150,7 +150,7 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/cigarette_case_item_open_back"
+									"model": "bmc:custom_model_data/smoking/cigarette_case_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
@@ -159,7 +159,7 @@
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/cigarette_case_item"
+							"model": "bmc:custom_model_data/smoking/cigarette_case_item"
 						}
 					}
 				}
@@ -183,7 +183,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/book_with_recess"
+								"model": "bmc:custom_model_data/bags/book_with_recess"
 							}
 						},
 						{
@@ -198,7 +198,7 @@
 									"models": [
 										{
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/bundle/book_with_recess_item_open_back"
+											"model": "bmc:custom_model_data/bags/book_with_recess_item_open_back"
 										},
 										{
 											"type": "minecraft:bundle/selected_item"
@@ -207,14 +207,14 @@
 								},
 								"on_false": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/book_with_recess_item"
+									"model": "bmc:custom_model_data/bags/book_with_recess_item"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/book_with_recess_left_hand"
+						"model": "bmc:custom_model_data/bags/book_with_recess_left_hand"
 					}
 				}
 			},
@@ -239,7 +239,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/bindle"
+								"model": "bmc:custom_model_data/bags/bindle"
 							}
 						}
 					],
@@ -251,7 +251,7 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/bindle_item_open_back"
+									"model": "bmc:custom_model_data/bags/bindle_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
@@ -260,7 +260,7 @@
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/bindle_item"
+							"model": "bmc:custom_model_data/bags/bindle_item"
 						}
 					}
 				}
@@ -286,7 +286,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/trash_bag"
+								"model": "bmc:custom_model_data/bags/trash_bag"
 							}
 						}
 					],
@@ -298,20 +298,20 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/trash_bag_item_open_back"
+									"model": "bmc:custom_model_data/bags/trash_bag_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
 								},
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/trash_bag_item_open_front"
+									"model": "bmc:custom_model_data/bags/trash_bag_item_open_front"
 								}
 							]
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/trash_bag_item"
+							"model": "bmc:custom_model_data/bags/trash_bag_item"
 						}
 					}
 				}
@@ -337,7 +337,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/medpack"
+								"model": "bmc:custom_model_data/medicine/medpack"
 							}
 						}
 					],
@@ -349,20 +349,20 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/medpack_item_open_back"
+									"model": "bmc:custom_model_data/medicine/medpack_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
 								},
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/medpack_item_open_front"
+									"model": "bmc:custom_model_data/medicine/medpack_item_open_front"
 								}
 							]
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/medpack_item"
+							"model": "bmc:custom_model_data/medicine/medpack_item"
 						}
 					}
 				}
@@ -386,7 +386,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/pizza_box"
+								"model": "bmc:custom_model_data/food/pizza_box"
 							}
 						},
 						{
@@ -401,7 +401,7 @@
 									"models": [
 										{
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/bundle/pizza_box_item_open_back"
+											"model": "bmc:custom_model_data/food/pizza_box_item_open_back"
 										},
 										{
 											"type": "minecraft:bundle/selected_item"
@@ -410,14 +410,14 @@
 								},
 								"on_false": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/pizza_box_item"
+									"model": "bmc:custom_model_data/food/pizza_box_item"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/pizza_box_left_hand"
+						"model": "bmc:custom_model_data/food/pizza_box_left_hand"
 					}
 				}
 			},
@@ -440,7 +440,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/alien_pizza_box"
+								"model": "bmc:custom_model_data/food/alien_pizza_box"
 							}
 						},
 						{
@@ -455,7 +455,7 @@
 									"models": [
 										{
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/bundle/alien_pizza_box_item_open_back"
+											"model": "bmc:custom_model_data/food/alien_pizza_box_item_open_back"
 										},
 										{
 											"type": "minecraft:bundle/selected_item"
@@ -464,14 +464,14 @@
 								},
 								"on_false": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/alien_pizza_box_item"
+									"model": "bmc:custom_model_data/food/alien_pizza_box_item"
 								}
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/alien_pizza_box_left_hand"
+						"model": "bmc:custom_model_data/food/alien_pizza_box_left_hand"
 					}
 				}
 			},
@@ -496,7 +496,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/wallet"
+								"model": "bmc:custom_model_data/bags/wallet"
 							}
 						}
 					],
@@ -508,7 +508,7 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/wallet_item_open_back"
+									"model": "bmc:custom_model_data/bags/wallet_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
@@ -517,7 +517,7 @@
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/wallet_item"
+							"model": "bmc:custom_model_data/bags/wallet_item"
 						}
 					}
 				}
@@ -543,7 +543,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/backpack"
+								"model": "bmc:custom_model_data/bags/backpack"
 							}
 						}
 					],
@@ -555,20 +555,20 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/backpack_item_open_back"
+									"model": "bmc:custom_model_data/bags/backpack_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
 								},
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/backpack_item_open_front"
+									"model": "bmc:custom_model_data/bags/backpack_item_open_front"
 								}
 							]
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/backpack_item"
+							"model": "bmc:custom_model_data/bags/backpack_item"
 						}
 					}
 				}
@@ -594,7 +594,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/quiver"
+								"model": "bmc:custom_model_data/bags/quiver"
 							}
 						}
 					],
@@ -606,20 +606,20 @@
 							"models": [
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/quiver_item_open_back"
+									"model": "bmc:custom_model_data/bags/quiver_item_open_back"
 								},
 								{
 									"type": "minecraft:bundle/selected_item"
 								},
 								{
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/bundle/quiver_item_open_front"
+									"model": "bmc:custom_model_data/bags/quiver_item_open_front"
 								}
 							]
 						},
 						"on_false": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/bundle/quiver_item"
+							"model": "bmc:custom_model_data/bags/quiver_item"
 						}
 					}
 				}
@@ -637,7 +637,7 @@
 						"models": [
 							{
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/matchbox_item_open_back"
+								"model": "bmc:custom_model_data/smoking/matchbox_item_open_back"
 							},
 							{
 								"type": "minecraft:bundle/selected_item"
@@ -646,7 +646,7 @@
 					},
 					"on_false": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/matchbox_item"
+						"model": "bmc:custom_model_data/smoking/matchbox_item"
 					}
 				}
 			},
@@ -663,7 +663,7 @@
 						"models": [
 							{
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/bundle/palette_open_back"
+								"model": "bmc:custom_model_data/tools/palette_open_back"
 							},
 							{
 								"type": "minecraft:bundle/selected_item"
@@ -672,7 +672,7 @@
 					},
 					"on_false": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/bundle/palette"
+						"model": "bmc:custom_model_data/tools/palette"
 					}
 				}
 			}

@@ -1,0 +1,11 @@
+{
+  "name": "Furniture",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:armor_stand",
+    "custom_model_data": "Hat Rack"
+  },
+  "items": [
+    "bmc:custom_model_data/furniture/*"
+  ]
+}

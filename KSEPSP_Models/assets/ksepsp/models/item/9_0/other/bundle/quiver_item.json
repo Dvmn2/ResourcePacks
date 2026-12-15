@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "ksepsp:item/quiver_item",
-    "particle": "ksepsp:item/quiver_item"
-  }
-}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bmc:equipment/historical/bushidou",
+    "particle": "bmc:equipment/historical/bushidou"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "bmc:custom_model_data/music/instruments/electric_guitar",
+  "textures": {
+    "layer0": "bmc:custom_model_data/music/instruments/headless_guitar_overlay",
+    "layer1": "bmc:custom_model_data/music/instruments/headless_guitar",
+    "particle": "bmc:custom_model_data/music/instruments/headless_guitar_overlay"
+  }
+}
