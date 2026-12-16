@@ -4,8 +4,8 @@
 		32
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/documents/folder",
-		"particle": "bmc:custom_model_data/documents/folder"
+		"0": "bmc:custom_model_data/books/folder",
+		"particle": "bmc:custom_model_data/books/folder"
 	},
 	"elements": [
 		{

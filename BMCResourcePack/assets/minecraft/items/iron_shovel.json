@@ -21,7 +21,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/plastic_spoon"
+					"model": "bmc:custom_model_data/service/plastic_spoon"
 				}
 			},
 			{
@@ -51,7 +51,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/spatula"
+					"model": "bmc:custom_model_data/service/spatula"
 				}
 			},
 			{

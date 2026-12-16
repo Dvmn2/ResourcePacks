@@ -1,0 +1,11 @@
+{
+  "name": "Guns",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:bow",
+    "custom_model_data": "Pistol"
+  },
+  "items": [
+    "bmc:custom_model_data/guns/*"
+  ]
+}

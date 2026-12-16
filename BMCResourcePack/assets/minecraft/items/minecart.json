@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/blu_dispenser"
+					"model": "bmc:custom_model_data/military/blu_dispenser"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/blu_teleporter"
+					"model": "bmc:custom_model_data/military/blu_teleporter"
 				}
 			},
 			{
@@ -30,7 +30,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/red_dispenser"
+					"model": "bmc:custom_model_data/military/red_dispenser"
 				}
 			},
 			{
@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/red_teleporter"
+					"model": "bmc:custom_model_data/military/red_teleporter"
 				}
 			}
 		],

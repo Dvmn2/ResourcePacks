@@ -1,7 +1,0 @@
-{
-  "parent": "bmc:custom_model_data/source_models/2xhand",
-  "textures": {
-    "layer0": "bmc:custom_model_data/weapons/ladle",
-    "particle": "bmc:custom_model_data/weapons/ladle"
-  }
-}

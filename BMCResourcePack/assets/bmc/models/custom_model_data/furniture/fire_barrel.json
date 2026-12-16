@@ -4,8 +4,8 @@
 		48
 	],
 	"textures": {
-		"0": "bmc:custom_model_data/furniture/gunpowder_barrel",
-		"particle": "bmc:custom_model_data/furniture/gunpowder_barrel"
+		"0": "bmc:custom_model_data/military/gunpowder_barrel",
+		"particle": "bmc:custom_model_data/military/gunpowder_barrel"
 	},
 	"elements": [
 		{

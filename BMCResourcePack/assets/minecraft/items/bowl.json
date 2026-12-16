@@ -24,13 +24,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/tools/pot"
+								"model": "bmc:custom_model_data/service/pot"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/tools/pot_item"
+						"model": "bmc:custom_model_data/service/pot_item"
 					}
 				}
 			}

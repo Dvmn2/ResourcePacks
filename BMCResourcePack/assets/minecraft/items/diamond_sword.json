@@ -51,7 +51,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/frying_pan"
+					"model": "bmc:custom_model_data/service/frying_pan"
 				}
 			},
 			{
@@ -61,7 +61,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/wrench"
+					"model": "bmc:custom_model_data/tools/wrench"
 				}
 			},
 			{
@@ -1165,7 +1165,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/cleaver"
+					"model": "bmc:custom_model_data/service/cleaver"
 				}
 			},
 			{
@@ -1295,7 +1295,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/guitar_pick"
+					"model": "bmc:custom_model_data/music/instruments/guitar_pick"
 				}
 			},
 			{
@@ -1415,7 +1415,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/surgical_knife"
+					"model": "bmc:custom_model_data/medicine/surgical_knife"
 				}
 			},
 			{
@@ -1435,7 +1435,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/ladle"
+					"model": "bmc:custom_model_data/service/ladle"
 				}
 			},
 			{
@@ -1485,7 +1485,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/plastic_knife"
+					"model": "bmc:custom_model_data/service/plastic_knife"
 				}
 			},
 			{
@@ -1515,7 +1515,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/rolling_pin"
+					"model": "bmc:custom_model_data/service/rolling_pin"
 				}
 			},
 			{
@@ -1585,7 +1585,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/violin_bow"
+					"model": "bmc:custom_model_data/music/instruments/violin_bow"
 				}
 			},
 			{
@@ -1615,7 +1615,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/pipe_wrench"
+					"model": "bmc:custom_model_data/tools/pipe_wrench"
 				}
 			},
 			{

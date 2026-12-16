@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "bmc:custom_model_data/furniture/camera_film",
-    "particle": "bmc:custom_model_data/furniture/camera_film"
+    "layer0": "bmc:custom_model_data/tech/camera_film",
+    "particle": "bmc:custom_model_data/tech/camera_film"
   }
 }

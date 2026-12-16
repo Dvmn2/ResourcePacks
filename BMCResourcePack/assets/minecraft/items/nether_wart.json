@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/food/teabag"
+					"model": "bmc:custom_model_data/service/teabag"
 				}
 			}
 		],

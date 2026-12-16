@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/frag_grenade"
+					"model": "bmc:custom_model_data/guns/frag_grenade"
 				}
 			},
 			{
@@ -50,7 +50,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/stielhandgranate"
+					"model": "bmc:custom_model_data/guns/stielhandgranate"
 				}
 			}
 		],

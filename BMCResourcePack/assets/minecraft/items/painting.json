@@ -111,7 +111,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/finch2"
+					"model": "bmc:custom_model_data/military/finch2"
 				}
 			},
 			{

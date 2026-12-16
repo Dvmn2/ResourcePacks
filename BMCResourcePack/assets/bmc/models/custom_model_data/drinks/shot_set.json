@@ -4,7 +4,7 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"0": "bmc:custom_model_data/drinks/vodka_on_table",
-		"1": "bmc:custom_model_data/furniture/beer_set",
+		"1": "bmc:custom_model_data/service/beer_set",
 		"particle": "bmc:custom_model_data/drinks/vodka_on_table"
 	},
 	"elements": [

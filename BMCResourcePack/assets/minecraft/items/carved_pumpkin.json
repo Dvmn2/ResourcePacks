@@ -11,7 +11,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/hats/albatross"
+					"model": "bmc:custom_model_data/military/albatross"
 				}
 			},
 			{
@@ -21,7 +21,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/hats/dodo"
+					"model": "bmc:custom_model_data/military/dodo"
 				}
 			},
 			{
@@ -41,7 +41,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/hats/i_15"
+					"model": "bmc:custom_model_data/military/i_15"
 				}
 			},
 			{
@@ -71,7 +71,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/hats/skimmer"
+					"model": "bmc:custom_model_data/military/skimmer"
 				}
 			},
 			{
@@ -81,7 +81,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/hats/sopwith_camel"
+					"model": "bmc:custom_model_data/military/sopwith_camel"
 				}
 			},
 			{

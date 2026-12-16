@@ -171,7 +171,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/curie"
+					"model": "bmc:custom_model_data/music/instruments/curie"
 				}
 			},
 			{
@@ -181,7 +181,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/dean_ml"
+					"model": "bmc:custom_model_data/music/instruments/dean_ml"
 				}
 			},
 			{
@@ -191,7 +191,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/the_true_axe"
+					"model": "bmc:custom_model_data/music/instruments/the_true_axe"
 				}
 			},
 			{
@@ -201,7 +201,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/ural"
+					"model": "bmc:custom_model_data/music/instruments/ural"
 				}
 			},
 			{
@@ -271,7 +271,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/bonesaw"
+					"model": "bmc:custom_model_data/medicine/bonesaw"
 				}
 			},
 			{

@@ -1,8 +1,8 @@
 {
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "bmc:custom_model_data/furniture/camera",
-		"particle": "bmc:custom_model_data/furniture/camera"
+		"0": "bmc:custom_model_data/tech/camera",
+		"particle": "bmc:custom_model_data/tech/camera"
 	},
 	"elements": [
 		{

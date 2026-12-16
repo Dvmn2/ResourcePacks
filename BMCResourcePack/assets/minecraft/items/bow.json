@@ -14,27 +14,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/famas_pulling_0"
+								"model": "bmc:custom_model_data/guns/famas_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/famas_pulling_1"
+								"model": "bmc:custom_model_data/guns/famas_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/famas_pulling_2"
+								"model": "bmc:custom_model_data/guns/famas_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/famas"
+						"model": "bmc:custom_model_data/guns/famas"
 					}
 				}
 			},
@@ -51,27 +51,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_0"
+								"model": "bmc:custom_model_data/guns/gauss_gun_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_0"
+								"model": "bmc:custom_model_data/guns/gauss_gun_pulling_0"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gauss_gun_pulling_2"
+								"model": "bmc:custom_model_data/guns/gauss_gun_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/gauss_gun"
+						"model": "bmc:custom_model_data/guns/gauss_gun"
 					}
 				}
 			},
@@ -85,27 +85,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tec_9_pulling_0"
+								"model": "bmc:custom_model_data/guns/tec_9_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tec_9_pulling_1"
+								"model": "bmc:custom_model_data/guns/tec_9_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tec_9_pulling_2"
+								"model": "bmc:custom_model_data/guns/tec_9_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/tec_9"
+						"model": "bmc:custom_model_data/guns/tec_9"
 					}
 				}
 			},
@@ -119,27 +119,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_0"
+								"model": "bmc:custom_model_data/guns/v_stickybomb_launcher_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_1"
+								"model": "bmc:custom_model_data/guns/v_stickybomb_launcher_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher_pulling_2"
+								"model": "bmc:custom_model_data/guns/v_stickybomb_launcher_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/v_stickybomb_launcher"
+						"model": "bmc:custom_model_data/guns/v_stickybomb_launcher"
 					}
 				}
 			},
@@ -156,27 +156,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_0"
+								"model": "bmc:custom_model_data/guns/stickybomb_launcher_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_1"
+								"model": "bmc:custom_model_data/guns/stickybomb_launcher_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/stickybomb_launcher_pulling_2"
+								"model": "bmc:custom_model_data/guns/stickybomb_launcher_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/stickybomb_launcher"
+						"model": "bmc:custom_model_data/guns/stickybomb_launcher"
 					}
 				}
 			},
@@ -193,20 +193,20 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/minigun_pulling_0"
+								"model": "bmc:custom_model_data/guns/minigun_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/minigun_pulling_1"
+								"model": "bmc:custom_model_data/guns/minigun_pulling_1"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/minigun"
+						"model": "bmc:custom_model_data/guns/minigun"
 					}
 				}
 			},
@@ -223,27 +223,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_0"
+								"model": "bmc:custom_model_data/guns/flamethrower_pulling_0"
 							}
 						},
 						{
 							"threshold": 7,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_1"
+								"model": "bmc:custom_model_data/guns/flamethrower_pulling_1"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethrower_pulling_2"
+								"model": "bmc:custom_model_data/guns/flamethrower_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/flamethrower"
+						"model": "bmc:custom_model_data/guns/flamethrower"
 					}
 				}
 			},
@@ -260,27 +260,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pistol_pulling_0"
+								"model": "bmc:custom_model_data/guns/pistol_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pistol_pulling_1"
+								"model": "bmc:custom_model_data/guns/pistol_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pistol_pulling_2"
+								"model": "bmc:custom_model_data/guns/pistol_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/pistol"
+						"model": "bmc:custom_model_data/guns/pistol"
 					}
 				}
 			},
@@ -297,27 +297,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/76gunn_pulling_0"
+								"model": "bmc:custom_model_data/guns/76gunn_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/76gunn_pulling_1"
+								"model": "bmc:custom_model_data/guns/76gunn_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/76gunn_pulling_2"
+								"model": "bmc:custom_model_data/guns/76gunn_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/76gunn"
+						"model": "bmc:custom_model_data/guns/76gunn"
 					}
 				}
 			},
@@ -334,27 +334,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak_pulling_0"
+								"model": "bmc:custom_model_data/guns/ak_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak_pulling_1"
+								"model": "bmc:custom_model_data/guns/ak_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak_pulling_2"
+								"model": "bmc:custom_model_data/guns/ak_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/ak"
+						"model": "bmc:custom_model_data/guns/ak"
 					}
 				}
 			},
@@ -371,27 +371,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak74_pulling_0"
+								"model": "bmc:custom_model_data/guns/ak74_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak74_pulling_1"
+								"model": "bmc:custom_model_data/guns/ak74_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/ak74_pulling_2"
+								"model": "bmc:custom_model_data/guns/ak74_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/ak74"
+						"model": "bmc:custom_model_data/guns/ak74"
 					}
 				}
 			},
@@ -408,27 +408,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/lewis_pulling_0"
+								"model": "bmc:custom_model_data/guns/lewis_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/lewis_pulling_1"
+								"model": "bmc:custom_model_data/guns/lewis_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/lewis_pulling_2"
+								"model": "bmc:custom_model_data/guns/lewis_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/lewis"
+						"model": "bmc:custom_model_data/guns/lewis"
 					}
 				}
 			},
@@ -445,27 +445,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/shausha_pulling_0"
+								"model": "bmc:custom_model_data/guns/shausha_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/shausha_pulling_1"
+								"model": "bmc:custom_model_data/guns/shausha_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/shausha_pulling_2"
+								"model": "bmc:custom_model_data/guns/shausha_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/shausha"
+						"model": "bmc:custom_model_data/guns/shausha"
 					}
 				}
 			},
@@ -482,27 +482,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+								"model": "bmc:custom_model_data/guns/deagle_pulling"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+								"model": "bmc:custom_model_data/guns/deagle_pulling"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/deagle_pulling"
+								"model": "bmc:custom_model_data/guns/deagle_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/deagle"
+						"model": "bmc:custom_model_data/guns/deagle"
 					}
 				}
 			},
@@ -519,27 +519,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/malorian_pulling_0"
+								"model": "bmc:custom_model_data/guns/malorian_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/malorian_pulling_1"
+								"model": "bmc:custom_model_data/guns/malorian_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/malorian_pulling_2"
+								"model": "bmc:custom_model_data/guns/malorian_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/malorian"
+						"model": "bmc:custom_model_data/guns/malorian"
 					}
 				}
 			},
@@ -556,27 +556,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/exp_pulling_0"
+								"model": "bmc:custom_model_data/guns/exp_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/exp_pulling_1"
+								"model": "bmc:custom_model_data/guns/exp_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/exp_pulling_2"
+								"model": "bmc:custom_model_data/guns/exp_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/exp"
+						"model": "bmc:custom_model_data/guns/exp"
 					}
 				}
 			},
@@ -593,27 +593,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethr_pulling_0"
+								"model": "bmc:custom_model_data/guns/flamethr_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethr_pulling_1"
+								"model": "bmc:custom_model_data/guns/flamethr_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flamethr_pulling_2"
+								"model": "bmc:custom_model_data/guns/flamethr_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/flamethr"
+						"model": "bmc:custom_model_data/guns/flamethr"
 					}
 				}
 			},
@@ -630,27 +630,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_0"
+								"model": "bmc:custom_model_data/guns/flint_pistol_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_1"
+								"model": "bmc:custom_model_data/guns/flint_pistol_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/flint_pistol_pulling_2"
+								"model": "bmc:custom_model_data/guns/flint_pistol_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/flint_pistol"
+						"model": "bmc:custom_model_data/guns/flint_pistol"
 					}
 				}
 			},
@@ -667,27 +667,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/quick_pulling_0"
+								"model": "bmc:custom_model_data/guns/quick_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/quick_pulling_1"
+								"model": "bmc:custom_model_data/guns/quick_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/quick_pulling_2"
+								"model": "bmc:custom_model_data/guns/quick_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/quick"
+						"model": "bmc:custom_model_data/guns/quick"
 					}
 				}
 			},
@@ -704,27 +704,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_0"
+								"model": "bmc:custom_model_data/guns/gravitygun_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_1"
+								"model": "bmc:custom_model_data/guns/gravitygun_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gravitygun_pulling_2"
+								"model": "bmc:custom_model_data/guns/gravitygun_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/gravitygun"
+						"model": "bmc:custom_model_data/guns/gravitygun"
 					}
 				}
 			},
@@ -741,27 +741,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_0"
+								"model": "bmc:custom_model_data/guns/gray_mouser_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_1"
+								"model": "bmc:custom_model_data/guns/gray_mouser_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gray_mouser_pulling_2"
+								"model": "bmc:custom_model_data/guns/gray_mouser_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/gray_mouser"
+						"model": "bmc:custom_model_data/guns/gray_mouser"
 					}
 				}
 			},
@@ -778,13 +778,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tact_luger_pulling"
+								"model": "bmc:custom_model_data/guns/tact_luger_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/tact_luger"
+						"model": "bmc:custom_model_data/guns/tact_luger"
 					}
 				}
 			},
@@ -801,13 +801,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/luger_pulling"
+								"model": "bmc:custom_model_data/guns/luger_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/luger"
+						"model": "bmc:custom_model_data/guns/luger"
 					}
 				}
 			},
@@ -824,27 +824,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/m16_pulling_0"
+								"model": "bmc:custom_model_data/guns/m16_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/m16_pulling_1"
+								"model": "bmc:custom_model_data/guns/m16_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/m16_pulling_2"
+								"model": "bmc:custom_model_data/guns/m16_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/m16"
+						"model": "bmc:custom_model_data/guns/m16"
 					}
 				}
 			},
@@ -861,27 +861,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_0"
+								"model": "bmc:custom_model_data/guns/magnet_pistol_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_1"
+								"model": "bmc:custom_model_data/guns/magnet_pistol_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/magnet_pistol_pulling_2"
+								"model": "bmc:custom_model_data/guns/magnet_pistol_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/magnet_pistol"
+						"model": "bmc:custom_model_data/guns/magnet_pistol"
 					}
 				}
 			},
@@ -898,27 +898,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_0"
+								"model": "bmc:custom_model_data/guns/laser_pistol_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_1"
+								"model": "bmc:custom_model_data/guns/laser_pistol_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/laser_pistol_pulling_2"
+								"model": "bmc:custom_model_data/guns/laser_pistol_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/laser_pistol"
+						"model": "bmc:custom_model_data/guns/laser_pistol"
 					}
 				}
 			},
@@ -935,27 +935,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mauser_pulling_0"
+								"model": "bmc:custom_model_data/guns/mauser_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mauser_pulling_1"
+								"model": "bmc:custom_model_data/guns/mauser_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mauser_pulling_2"
+								"model": "bmc:custom_model_data/guns/mauser_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/mauser"
+						"model": "bmc:custom_model_data/guns/mauser"
 					}
 				}
 			},
@@ -972,13 +972,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/megashark_pulling"
+								"model": "bmc:custom_model_data/guns/megashark_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/megashark"
+						"model": "bmc:custom_model_data/guns/megashark"
 					}
 				}
 			},
@@ -992,27 +992,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp18_pulling_0"
+								"model": "bmc:custom_model_data/guns/mp18_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp18_pulling_1"
+								"model": "bmc:custom_model_data/guns/mp18_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp18_pulling_2"
+								"model": "bmc:custom_model_data/guns/mp18_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/mp18"
+						"model": "bmc:custom_model_data/guns/mp18"
 					}
 				}
 			},
@@ -1026,27 +1026,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp40_pulling_0"
+								"model": "bmc:custom_model_data/guns/mp40_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp40_pulling_1"
+								"model": "bmc:custom_model_data/guns/mp40_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mp40_pulling_2"
+								"model": "bmc:custom_model_data/guns/mp40_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/mp40"
+						"model": "bmc:custom_model_data/guns/mp40"
 					}
 				}
 			},
@@ -1060,27 +1060,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_0"
+								"model": "bmc:custom_model_data/guns/sten_pr_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_1"
+								"model": "bmc:custom_model_data/guns/sten_pr_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_pr_pulling_2"
+								"model": "bmc:custom_model_data/guns/sten_pr_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/sten_pr"
+						"model": "bmc:custom_model_data/guns/sten_pr"
 					}
 				}
 			},
@@ -1097,27 +1097,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_0"
+								"model": "bmc:custom_model_data/guns/sten_gluh2_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_1"
+								"model": "bmc:custom_model_data/guns/sten_gluh2_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/sten_gluh2_pulling_2"
+								"model": "bmc:custom_model_data/guns/sten_gluh2_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/sten_gluh2"
+						"model": "bmc:custom_model_data/guns/sten_gluh2"
 					}
 				}
 			},
@@ -1147,13 +1147,13 @@
 										"threshold": 1,
 										"model": {
 											"type": "minecraft:model",
-											"model": "bmc:custom_model_data/weapons/portal_gun_pulling"
+											"model": "bmc:custom_model_data/guns/portal_gun_pulling"
 										}
 									}
 								],
 								"fallback": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/weapons/portal_gun"
+									"model": "bmc:custom_model_data/guns/portal_gun"
 								}
 							}
 						}
@@ -1166,13 +1166,13 @@
 								"threshold": 1,
 								"model": {
 									"type": "minecraft:model",
-									"model": "bmc:custom_model_data/weapons/portal_gun_pulling_off"
+									"model": "bmc:custom_model_data/guns/portal_gun_pulling_off"
 								}
 							}
 						],
 						"fallback": {
 							"type": "minecraft:model",
-							"model": "bmc:custom_model_data/weapons/portal_gun_off"
+							"model": "bmc:custom_model_data/guns/portal_gun_off"
 						}
 					}
 				}
@@ -1190,27 +1190,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pps_pulling_0"
+								"model": "bmc:custom_model_data/guns/pps_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pps_pulling_1"
+								"model": "bmc:custom_model_data/guns/pps_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pps_pulling_2"
+								"model": "bmc:custom_model_data/guns/pps_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/pps"
+						"model": "bmc:custom_model_data/guns/pps"
 					}
 				}
 			},
@@ -1227,13 +1227,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/colt_pulling"
+								"model": "bmc:custom_model_data/guns/colt_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/colt"
+						"model": "bmc:custom_model_data/guns/colt"
 					}
 				}
 			},
@@ -1250,13 +1250,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/pbpp_pulling"
+								"model": "bmc:custom_model_data/guns/pbpp_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/pbpp"
+						"model": "bmc:custom_model_data/guns/pbpp"
 					}
 				}
 			},
@@ -1273,27 +1273,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/makarov_pulling_0"
+								"model": "bmc:custom_model_data/guns/makarov_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/makarov_pulling_1"
+								"model": "bmc:custom_model_data/guns/makarov_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/makarov_pulling_2"
+								"model": "bmc:custom_model_data/guns/makarov_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/makarov"
+						"model": "bmc:custom_model_data/guns/makarov"
 					}
 				}
 			},
@@ -1310,13 +1310,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/usp_pulling"
+								"model": "bmc:custom_model_data/guns/usp_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/usp"
+						"model": "bmc:custom_model_data/guns/usp"
 					}
 				}
 			},
@@ -1333,27 +1333,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gvozd_pulling_0"
+								"model": "bmc:custom_model_data/guns/gvozd_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gvozd_pulling_1"
+								"model": "bmc:custom_model_data/guns/gvozd_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/gvozd_pulling_2"
+								"model": "bmc:custom_model_data/guns/gvozd_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/gvozd"
+						"model": "bmc:custom_model_data/guns/gvozd"
 					}
 				}
 			},
@@ -1370,27 +1370,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/drel_pulling_0"
+								"model": "bmc:custom_model_data/tools/drel_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/drel_pulling_1"
+								"model": "bmc:custom_model_data/tools/drel_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/drel_pulling_2"
+								"model": "bmc:custom_model_data/tools/drel_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/drel"
+						"model": "bmc:custom_model_data/tools/drel"
 					}
 				}
 			},
@@ -1407,27 +1407,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_0"
+								"model": "bmc:custom_model_data/guns/short_circuit_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_1"
+								"model": "bmc:custom_model_data/guns/short_circuit_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/short_circuit_pulling_2"
+								"model": "bmc:custom_model_data/guns/short_circuit_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/short_circuit"
+						"model": "bmc:custom_model_data/guns/short_circuit"
 					}
 				}
 			},
@@ -1444,27 +1444,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/smg_pulling_0"
+								"model": "bmc:custom_model_data/guns/smg_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/smg_pulling_1"
+								"model": "bmc:custom_model_data/guns/smg_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/smg_pulling_2"
+								"model": "bmc:custom_model_data/guns/smg_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/smg"
+						"model": "bmc:custom_model_data/guns/smg"
 					}
 				}
 			},
@@ -1481,13 +1481,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/bloods_pulling"
+								"model": "bmc:custom_model_data/guns/bloods_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/bloods"
+						"model": "bmc:custom_model_data/guns/bloods"
 					}
 				}
 			},
@@ -1504,13 +1504,13 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/overdose_pulling"
+								"model": "bmc:custom_model_data/guns/overdose_pulling"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/overdose"
+						"model": "bmc:custom_model_data/guns/overdose"
 					}
 				}
 			},
@@ -1527,27 +1527,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/syr_pulling_0"
+								"model": "bmc:custom_model_data/guns/syr_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/syr_pulling_1"
+								"model": "bmc:custom_model_data/guns/syr_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/syr_pulling_2"
+								"model": "bmc:custom_model_data/guns/syr_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/syr"
+						"model": "bmc:custom_model_data/guns/syr"
 					}
 				}
 			},
@@ -1564,27 +1564,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/moneaona_pulling_0"
+								"model": "bmc:custom_model_data/guns/moneaona_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/moneaona_pulling_1"
+								"model": "bmc:custom_model_data/guns/moneaona_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/moneaona_pulling_2"
+								"model": "bmc:custom_model_data/guns/moneaona_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/moneaona"
+						"model": "bmc:custom_model_data/guns/moneaona"
 					}
 				}
 			},
@@ -1601,27 +1601,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_0"
+								"model": "bmc:custom_model_data/guns/monenineoseven_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_1"
+								"model": "bmc:custom_model_data/guns/monenineoseven_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/monenineoseven_pulling_2"
+								"model": "bmc:custom_model_data/guns/monenineoseven_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/monenineoseven"
+						"model": "bmc:custom_model_data/guns/monenineoseven"
 					}
 				}
 			},
@@ -1638,27 +1638,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tommy_pulling_0"
+								"model": "bmc:custom_model_data/guns/tommy_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tommy_pulling_1"
+								"model": "bmc:custom_model_data/guns/tommy_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/tommy_pulling_2"
+								"model": "bmc:custom_model_data/guns/tommy_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/tommy"
+						"model": "bmc:custom_model_data/guns/tommy"
 					}
 				}
 			},
@@ -1672,27 +1672,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mac10_pulling_0"
+								"model": "bmc:custom_model_data/guns/mac10_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mac10_pulling_1"
+								"model": "bmc:custom_model_data/guns/mac10_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/mac10_pulling_2"
+								"model": "bmc:custom_model_data/guns/mac10_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/mac10"
+						"model": "bmc:custom_model_data/guns/mac10"
 					}
 				}
 			},
@@ -1706,27 +1706,27 @@
 							"threshold": 1,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/wx18n_pulling_0"
+								"model": "bmc:custom_model_data/guns/wx18n_pulling_0"
 							}
 						},
 						{
 							"threshold": 13,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/wx18n_pulling_1"
+								"model": "bmc:custom_model_data/guns/wx18n_pulling_1"
 							}
 						},
 						{
 							"threshold": 18,
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/wx18n_pulling_2"
+								"model": "bmc:custom_model_data/guns/wx18n_pulling_2"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/wx18n"
+						"model": "bmc:custom_model_data/guns/wx18n"
 					}
 				}
 			}

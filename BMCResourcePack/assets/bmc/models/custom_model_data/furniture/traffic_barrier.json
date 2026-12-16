@@ -4,8 +4,8 @@
 		48
 	],
 	"textures": {
-		"2": "bmc:custom_model_data/furniture/iron_hedgehog",
-		"particle": "bmc:custom_model_data/furniture/iron_hedgehog"
+		"2": "bmc:custom_model_data/military/iron_hedgehog",
+		"particle": "bmc:custom_model_data/military/iron_hedgehog"
 	},
 	"elements": [
 		{

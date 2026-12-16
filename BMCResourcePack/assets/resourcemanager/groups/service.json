@@ -1,0 +1,11 @@
+{
+  "name": "Service",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:iron_ingot",
+    "custom_model_data": "Teapot"
+  },
+  "items": [
+    "bmc:custom_model_data/service/*"
+  ]
+}

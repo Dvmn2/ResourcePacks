@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "bmc:custom_model_data/food/acacia_honey",
-    "particle": "bmc:custom_model_data/food/acacia_honey"
-  }
-}

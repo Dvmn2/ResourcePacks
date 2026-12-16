@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/food/eye"
+					"model": "bmc:custom_model_data/medicine/eye"
 				}
 			},
 			{
@@ -20,7 +20,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/food/brain"
+					"model": "bmc:custom_model_data/medicine/brain"
 				}
 			}
 		],

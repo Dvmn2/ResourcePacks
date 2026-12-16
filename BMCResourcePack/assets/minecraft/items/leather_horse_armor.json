@@ -484,7 +484,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/furniture/drum_set",
+					"model": "bmc:custom_model_data/music/instruments/drum_set",
 					"tints": [
 						{
 							"type": "minecraft:dye",

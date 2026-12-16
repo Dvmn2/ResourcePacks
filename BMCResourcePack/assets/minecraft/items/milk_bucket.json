@@ -23,13 +23,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/food/bottle_of_milk"
+								"model": "bmc:custom_model_data/drinks/bottle_of_milk"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/food/bottle_of_milk_item"
+						"model": "bmc:custom_model_data/drinks/bottle_of_milk_item"
 					}
 				}
 			},

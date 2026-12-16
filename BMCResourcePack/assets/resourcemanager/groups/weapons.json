@@ -2,8 +2,8 @@
   "name": "Weapons",
   "order": 100,
   "icon": {
-    "item": "minecraft:bow",
-    "custom_model_data": "Pistol"
+    "item": "minecraft:diamond_sword",
+    "custom_model_data": "Katana"
   },
   "items": [
     "bmc:custom_model_data/weapons/*"

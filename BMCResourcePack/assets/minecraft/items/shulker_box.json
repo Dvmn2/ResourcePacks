@@ -148,7 +148,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/toolbox"
+					"model": "bmc:custom_model_data/bags/toolbox"
 				}
 			},
 			{

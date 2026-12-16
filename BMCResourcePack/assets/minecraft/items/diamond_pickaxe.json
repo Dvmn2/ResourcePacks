@@ -181,7 +181,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/plastic_fork"
+					"model": "bmc:custom_model_data/service/plastic_fork"
 				}
 			},
 			{

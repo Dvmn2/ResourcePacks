@@ -10,7 +10,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/weapons/gas_grenade"
+					"model": "bmc:custom_model_data/guns/gas_grenade"
 				}
 			},
 			{
@@ -32,7 +32,7 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/molotov_cocktail"
+								"model": "bmc:custom_model_data/guns/molotov_cocktail"
 							}
 						},
 						{
@@ -41,13 +41,13 @@
 							],
 							"model": {
 								"type": "minecraft:model",
-								"model": "bmc:custom_model_data/weapons/molotov_cocktail_flame"
+								"model": "bmc:custom_model_data/guns/molotov_cocktail_flame"
 							}
 						}
 					],
 					"fallback": {
 						"type": "minecraft:model",
-						"model": "bmc:custom_model_data/weapons/molotov_cocktail_item"
+						"model": "bmc:custom_model_data/guns/molotov_cocktail_item"
 					}
 				}
 			}

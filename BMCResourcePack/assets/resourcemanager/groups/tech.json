@@ -1,0 +1,11 @@
+{
+  "name": "Tech",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:iron_ingot",
+    "custom_model_data": "Monitor"
+  },
+  "items": [
+    "bmc:custom_model_data/tech/*"
+  ]
+}

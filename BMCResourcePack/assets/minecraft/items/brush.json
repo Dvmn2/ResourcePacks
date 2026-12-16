@@ -31,7 +31,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/tools/fork"
+					"model": "bmc:custom_model_data/service/fork"
 				}
 			},
 			{

@@ -1,0 +1,11 @@
+{
+  "name": "Military",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:iron_ingot",
+    "custom_model_data": "Military Radiostation"
+  },
+  "items": [
+    "bmc:custom_model_data/military/*"
+  ]
+}

@@ -40,7 +40,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/trophies/copper_cup"
+					"model": "bmc:custom_model_data/accessories/copper_cup"
 				}
 			},
 			{
@@ -90,7 +90,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/trophies/gold_trophy"
+					"model": "bmc:custom_model_data/accessories/gold_trophy"
 				}
 			},
 			{
@@ -110,7 +110,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/trophies/golden_cup"
+					"model": "bmc:custom_model_data/accessories/golden_cup"
 				}
 			},
 			{
@@ -120,7 +120,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/accessories/golden_guitar_pick"
+					"model": "bmc:custom_model_data/music/instruments/golden_guitar_pick"
 				}
 			},
 			{
@@ -160,7 +160,7 @@
 				],
 				"model": {
 					"type": "minecraft:model",
-					"model": "bmc:custom_model_data/trophies/iron_cup"
+					"model": "bmc:custom_model_data/accessories/iron_cup"
 				}
 			},
 			{

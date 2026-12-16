@@ -4,8 +4,8 @@
     32
   ],
   "textures": {
-    "0": "bmc:custom_model_data/furniture/video_camera",
-    "particle": "bmc:custom_model_data/furniture/video_camera"
+    "0": "bmc:custom_model_data/tech/video_camera",
+    "particle": "bmc:custom_model_data/tech/video_camera"
   },
   "elements": [
     {
